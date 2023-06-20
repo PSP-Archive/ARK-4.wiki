@@ -6,9 +6,9 @@
     <tr>
         <td>
             <ol>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Home">HOME</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation">Installation</a></li>
-                <li>This is the second step</li>
-                <li>This is the third step</li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Credits">Credits</a></li>
             </ol>
         </td>
     </tr>
