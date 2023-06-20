@@ -1,4 +1,3 @@
-<h1>Credits</h1>
 <ul>
     <li>Acid_Snake</li>
     <li>Cypress</li>
