@@ -1,1 +1,1 @@
-<footer>&#169; <script>new Date().getYear()+1900;</script>ARK-4 Team</footer>
+<footer>&#169; 2023 ARK-4 Team</footer>
