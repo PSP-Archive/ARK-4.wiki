@@ -1,4 +1,3 @@
-# Welcome to the ARK-4 wiki!
+# <img src="res/LOGO.PNG" alt="ARK-4 Header" height="45" width="390"  style="margin-left: 30%;"/>
 
-
-<p>Let's get this started shall we?</p>
+<p style="text-align: center;"><em>Because when PRO-C or ME fails, we are here for <u style="color: red;">YOU</u></em></p>
