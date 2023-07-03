@@ -8,6 +8,10 @@
             <ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Home">Home</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation">Installation</a></li>
+                    <ol>
+                        <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">Installation on PSP</a></li>
+                        <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_Vita">Installation on Vita</a></li>
+                    </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Credits">Credits</a></li>
             </ol>
         </td>
