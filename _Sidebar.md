@@ -13,6 +13,7 @@
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_Vita">Installation on Vita</a></li>
                     </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Tutorials">Useful Tutorials</a></li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Contributions">Useful Tools</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Credits">Credits</a></li>
             </ol>
         </td>
