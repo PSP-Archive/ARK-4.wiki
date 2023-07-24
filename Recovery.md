@@ -2,7 +2,7 @@
 <p>There are various ways to recover from a bad installation, usually result of bad configuration or misbehaving plugins, which may lead to crashes and even bricks.
 </p>
 
-<h4>Recovery Menu</h4>
+#### Recovery Menu
 
 <p>
 This option allows you to boot up a Recovery App with settings and plugins completely disabled to prevent issues. You can use this app to change settings, plugins and use a file browser for various recovery operations.
@@ -11,7 +11,7 @@ The Recovery App is installed on Memory Stick located at /PSP/SAVEDATA/ARK_01234
 <p>
 To load into the Recovery App you must hold the R trigger while turning on the PSP console or running ARK Loader. You can also do the same when running any of the Bubbles on PS Vita, either Adrenaline or Standalone (except for ARK-X).
 
-<h4>Vanilla Mode</h4>
+#### Vanilla Mode
 
 </p>
 If the Recovery App is unavailable (i.e. Full Installations), or for a better/easier diagnostics, you can run ARK in Vanilla Mode, which temporarily disables settings and plugins when running ARK or booting any game.
@@ -23,7 +23,7 @@ To enable Vanilla Mode simply hold select and/or start during bootup or gameboot
 The effect of Vanilla Mode is temporary and goes away on the next game boot or reboot unless you enable it again.
 </p>
 
-<h4>Official Firmware (for PSP Permanent Installations)</h4>
+#### Official Firmware (for PSP Permanent Installations)
 
 For any PSP user that has a Permanent installation (i.e. Infinity or cIPL), you always have the option to boot the console in Official Firmware mode, which completely disables all Custom Firmware functionality until the next full reboot.
 Pandora or Baryon Sweeper (for PSP<p>)
