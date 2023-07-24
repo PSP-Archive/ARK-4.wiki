@@ -1,3 +1,4 @@
+
 <p>There are various ways to recover from a bad installation, usually result of bad configuration or misbehaving plugins, which may lead to crashes and even bricks.
 Recovery Menu</p>
 <p>
@@ -24,5 +25,5 @@ If the console is Bricked and none of the above helps recovering the system, the
 <p>
 You can find steps to install Despertar del Cementerio for Pandora models in this document.
 </p>
-<p>For Baryon Sweeper users, you can use this tutorial <a href="https://www.psx-place.com/threads/update-baryon-sweeper-unbrick-psp-1000-2000-3000-psp-slim-04g-07g-09g-psp-street-11g-model.32503/" target="_blank">here</a>
+<p>For Baryon Sweeper users, you can use this tutorial <a href="https://www.psx-place.com/threads/update-baryon-sweeper-unbrick-psp-1000-2000-3000-psp-slim-04g-07g-09g-psp-street-11g-model.32503" target="_blank">here</a>
 </p>
