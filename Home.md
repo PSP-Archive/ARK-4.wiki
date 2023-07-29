@@ -2,4 +2,4 @@
 
 <p style="text-align: center;"><em>Welcome to the d<u style="color: red;">ARK</u></em> side</p>
 
-<p style="font-weight:bold; text-decoration: underline; text-align:center;">Please utilize the Quick Links (On the right) refrences for all documentation purposes<p>
+<p style="font-weight:bold; text-decoration: underline; text-align:center;">Please utilize the `Quick Links` refrences for all documentation purposes<p>
