@@ -5,6 +5,8 @@
 
 2. Open ARK4.zip
 
+    1. If you do not have a zip program to extract zip files look into 7zip/peazip for Windows, or p7zip fro *nix.
+
 3. Connect PSP to PC
 
 4. Copy ARK_01234
