@@ -15,7 +15,7 @@ Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
 
 2. Connect PSP to PC
 
-3. Extract `ARK_newIPL` to `??0:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+3. Extract `ARK_newIPL` from within the PSP folder of ARK4.zip to `??0:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
 
 4. Safely unmount PSP from PC
 
