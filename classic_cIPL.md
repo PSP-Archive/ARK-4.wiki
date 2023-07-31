@@ -21,3 +21,15 @@
 7. Launch `ARK cIPL Flasher`
 
 8. Press the corresponding button in the installation page to install or remove the cIPL patch.
+
+9. Reboot your PSP afterward and verify you are still running ARK-4.
+
+    1. Go to `Settings`
+    
+    2. `System Settings`
+
+    3. `System Information`
+
+    4. `System Software` should report `ARK 4.20.XX cIPL`
+
+
