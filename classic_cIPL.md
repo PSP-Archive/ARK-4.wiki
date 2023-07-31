@@ -1,4 +1,4 @@
-<p>Works on all 1K and early 2K models (those compatible with Pandora) and <code>Testing Tool</code> firmware<b>ONLY</b></p>
+<p>Works on all 1K and early 2K models (those compatible with Pandora) and <code>Testing Tool</code> firmware<b> ONLY</b></p>
 <p>Does <b>NOT</b> work on <code>Development Tool</code> firmware</p>
 
 <p>Classic cIPL will not install if not compatible with your PSP model. If your PSP is not compatible you can instead install <a href="https://github.com/PSP-Archive/ARK-4/wiki/Infinity">Infinity</a></p>
