@@ -11,6 +11,7 @@
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">Installation on PSP</a></li>
                             <ol>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Infinity">Permanent CFW (Infinity)</a></li>
+                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/new_cIPL">Permanent CFW (New cIPL)</a></li>
                             </ol>
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_Vita">Installation on Vita</a></li>
                     </ol>

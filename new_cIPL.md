@@ -1,0 +1,63 @@
+<p>Works on all 1K, 2K and early 3K models (1g, 2g, 3g) <b>ONLY</b> and <b>ONLY</b> on 6.61.<br>
+Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
+
+<p><em>Unlike the classic cIPL, this method can not be easily uninstalled</em></p>
+
+<hr>
+
+<p>How to verify your model particually on 2K/3K models? There are 2 ways to find out.</p>
+
+<span><u><b>First way</b></u></span>
+
+<p>This will do both checking your PSP and Install if compatible</p>
+
+1. Open ARK4.zip unless already opened.
+
+2. Connect PSP to PC
+
+3. Extract `ARK_newIPL` to `??0:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+
+4. Safely unmount PSP from PC
+
+5. On PSP, go to Game
+
+6. Click on Memory Stick&#8482; 
+
+7. Launch `661 ARK cIPL Flasher`
+
+8. Press the corrisponding accept button to install.
+
+9. Reboot your PSP afterward and verify you are still running ARK-4.
+
+    1. Go to `Settings`
+    
+    2. `System Settings`
+
+    3. `System Information`
+
+    4. `System Software` should report `ARK 4.20.XX cIPL`
+
+
+
+<span><u><b>Second way</b></u></span>
+1. Make sure ARK-4 is running.
+
+2. Go to Settings on XMB
+
+3. Go to `Custom Firmware Settings`
+
+4. Enable `Hide MAC Address` to be the `XMB` option
+
+5. Press `Select` and press `Reset VSH`
+
+6. Once back on XMB go to Settings 
+
+7. Go down to `System Settings`
+
+8. Go down to `System Information`
+
+9. Your PSP Model will be listed in the MAC Address location
+
+    1. Example: `[ FW: 6.61 Model: 01g ]`
+
+
