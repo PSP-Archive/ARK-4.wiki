@@ -23,7 +23,7 @@ Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
 
 6. Click on Memory Stick&#8482; 
 
-7. Launch `661 ARK cIPL Flasher`
+7. Launch `6.61 ARK cIPL Flasher`
 
 8. Press the corrisponding accept button to install.
 
