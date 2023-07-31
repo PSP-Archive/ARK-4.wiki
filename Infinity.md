@@ -3,6 +3,8 @@
 
 <p style="color:#FF7F50;">If coming from another CFW it is <u><em>recommended</em></u> to use `chronoswitch` to revert back to 6.60/6.61 OFW (Offical Firmware) to simplify the process.</p>
 
+<hr/>
+
 1. Open ARK.zip file is not already opened from previous step.
 
 2. Connect PSP to PC
