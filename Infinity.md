@@ -1,7 +1,7 @@
 <p>After you have ARK-4 launched and already running and want to not have to re-run ARK Loader ever reboot there (depending on your model) multiple ways to have a Permanent CFW.</p>
 <p><u><b>This method works on all PSP Models</b></u></p>
 
-<p style="color:#FF7F50;">If coming from another CFW it is <u><em>recommended</em></u> to use `chronoswitch` to revert back to 6.60/6.61 OFW (Offical Firmware) to simplify the process.</p>
+<p style="color:#FF7F50;">If coming from another CFW it is <u><em>recommended</em></u> to use `chronoswitch` to revert back to 6.60/6.61 OFW (Official Firmware) to simplify the process.</p>
 
 <hr/>
 
@@ -31,7 +31,7 @@
 
 8. Click on Infinity
     
-    1. Install Infinty.
+    1. Install Infinity.
 
     2. Or if upgrading from a previous Infinity version, apply the update. 
 
@@ -47,4 +47,4 @@
 
 14. Either go to System Settings or press Select, you should see your running ARK-4
 
-15. You now have permenant CFW. This will be persistnece for ARK-4 updates so you can just update.
+15. You now have permanent CFW. This will be persistence for ARK-4 updates so you can just update.
