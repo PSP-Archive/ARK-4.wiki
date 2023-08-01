@@ -37,7 +37,7 @@ Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
 
     4. `System Software` should report `ARK 4.20.XX cIPL`
 
-
+# <img src="res/system_settings.png" alt="System Settings"/>
 
 <span><u><b>Second way</b></u></span>
 1. Make sure ARK-4 is running.

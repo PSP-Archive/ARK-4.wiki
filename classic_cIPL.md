@@ -32,4 +32,5 @@
 
     4. `System Software` should report `ARK 4.20.XX cIPL`
 
+# <img src="res/system_settings.png" alt="System Settings"/>
 
