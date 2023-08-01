@@ -60,4 +60,5 @@ Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
 
     1. Example: `[ FW: 6.61 Model: 01g ]`
 
+# <img src="res/system_settings_hidden_mac.bmp" alt="System Settins with hidden MAC"/>
 
