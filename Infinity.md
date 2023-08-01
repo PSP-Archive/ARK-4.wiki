@@ -43,8 +43,18 @@
 
 12. Press HOME and return to XMB
 
-13. Restart the PSP
+13. Reboot your PSP afterward and verify you are still running ARK-4.
 
-14. Either go to System Settings or press Select, you should see your running ARK-4
+    1. Go to `Settings`
+    
+    2. `System Settings`
 
-15. You now have permanent CFW. This will be persistence for ARK-4 updates so you can just update.
+    3. `System Information`
+
+    4. `System Software` should report <code>ARK 4.20.XX Infinity&#8734;</code>
+
+
+# <img src="res/system_settings_infinity.bmp" alt="System Settings with Infinity"/>
+
+
+14. You now have permanent CFW. This will be persistence for ARK-4 updates so you can just update.
