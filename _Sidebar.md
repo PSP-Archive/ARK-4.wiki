@@ -15,6 +15,9 @@
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/classic_cIPL">Permanent CFW (Classic cIPL)</a></li>
                             </ol>
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_Vita">Installation on Vita</a></li>
+                            <ol>
+                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/FastARK">Standalone via FastARK-4</a></li>
+                            </ol>
                     </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Recovery</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Tutorials">Useful Tutorials</a></li>
