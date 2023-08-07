@@ -3,10 +3,13 @@ Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
 
 <p><em>Unlike the classic cIPL, this method can not be easily uninstalled</em></p>
 
-<hr>
+<h3><u>Prerequisites</u></h3>
+<ul><li>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">these</a> steps before proceding</li></ul
 
-<p style="padding-top: 50px; padding-bottom: 50px;"><b>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">these</a> steps before proceding</b></p>
+<hr/>
 
+
+<h3><u>Setup & Install</u></h3>
 
 <p>How to verify your model particually on 2K/3K models? There are 2 ways to find out.</p>
 
