@@ -5,6 +5,9 @@ Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
 
 <hr>
 
+<p style="padding-top: 50px; padding-bottom: 50px;"><b>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">these</a> steps before proceding</b></p>
+
+
 <p>How to verify your model particually on 2K/3K models? There are 2 ways to find out.</p>
 
 <span><u><b>First way</b></u></span>

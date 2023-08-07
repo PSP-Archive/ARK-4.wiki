@@ -3,6 +3,8 @@
 
 <p style="color:#FF7F50;">If coming from another CFW it is <u><em>recommended</em></u> to use <a href="https://github.com/DaveeFTW/Chronoswitch/releases/tag/v7.0">Chronoswitch</a> to revert back to 6.60/6.61 OFW (Official Firmware) to simplify the process.</p>
 
+<p style="padding-top: 50px; padding-bottom: 50px;"><b>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">these</a> steps before proceding</b></p>
+
 <hr/>
 
 1. Open ARK.zip file is not already opened from previous step.
