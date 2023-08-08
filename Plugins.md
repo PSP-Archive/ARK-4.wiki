@@ -1,0 +1,85 @@
+<h5>There are 2 ways to install Plugins on ARK-4.</h5>
+
+<br/>
+
+<p><b>NOTE:</b> If coming from PRO/ME you can import your plugins from within the <code>Advanced VSH Menu</code><br/>the selection is called <code>Import Classic Plugins</code></p>
+
+<h3><u>First Method (Easiest)</u></h3>
+
+1. Connect your PSP/Vita to the computer
+
+2. Copy your PSP Plugin(s)
+
+    1. Copy your PSP Plugin to `??0:/SEPLUGINS/` if using a PSP (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+
+    2. if you are using a Vita copy your plugin to `ux0:pspemu/SEPLUGINS`
+
+3. Safely umount your PSP/Vita
+
+4. Boot into ARK-4 (if not already)
+
+5. Press `Select`
+
+6. Either choice
+
+    1. You can choose and boot into `Custom Launcher` option
+
+    2. You can choose and boot into `Recovery Menu` option
+
+7. Press <code>&#9651;</code> this will show the drop down menu. 
+
+8. Navigate to `Files` tab
+
+9. In the File Browser, navigate to `SEPLUGINS` folder.
+
+10. Press your corrispoiding accept key to install the plugin.
+
+11. You will get a menu that looks like this:
+
+<img src="res/Custom_Launcher_Install_Plugin.png" alt="Custom Launcher Install Plugin" />
+
+12. Depending on your plugin choose what section it applies to.
+
+    1. If the plugin is used in mutliple locations i.e: GAME and VSH. Just repeat step 10 and choose the other option and it will be for both options.
+
+13. You can either go to `XMB` or `Recovery Menu` to turn `On/Off` or `Uninstall` the Plugins.
+
+
+<br />
+
+
+<h3><u>Second Method (Advanced)</u></h3>
+
+<p><b>Video showing the setup as well <a href="https://www.youtube.com/watch?v=tDRINcqP7mQ&lc=Ugx3uSrR-eJ78FIM5T94AaABAg.9t9JsPjhLS49t9tE9OCmPh">here</a></b></p>
+
+1. Create a text file called `PLUGINS.TXT` in either `??0:/SEPLUGINS/` or `??0:/PSP/SAVEDATA/ARK_01234/`
+
+2. In your `PLUGINS.TXT` file you will use a Comma Seperated Value (CSV) format to include:
+    
+    1. runlevel
+
+    2. path
+
+    3. switch (on values include: 1, on, true, enabled) anything else will disable the plugin.
+
+3. some examples:
+
+    * game, ms0:/seplugins/cwcheat/cwcheat.prx, enabled
+
+    * pops, ms0:/seplugins/cdda_enabler.prx, 1
+    
+    * vsh, ms0:/seplugins/cxmb.prx, true
+    
+    * ULUS10041, ms0:/seplugins/lcscheatdevice.prx, on
+
+4. You can also enable plugins on more than one game
+    
+    * ULUS10041 ULES00502, ms0:/seplugins/cheatdevice_remastered.prx, on
+
+5. You can also disable plugins for certain games
+
+    * psp, ms0:/seplugins/cwcheat/cwcheat.prx, on     (this will enable on every PSP game)
+
+    * ULUS10041 ULES00502, ms0:/seplugins/cwcheat/cwcheat.prx, off  (This will filter out GTA LCS (US) and  GTA VCS (EU))
+
+
