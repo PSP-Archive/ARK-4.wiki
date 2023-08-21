@@ -1,8 +1,12 @@
 <p><b>Time Machine</b> allows you to boot 6.61 firmware and ARK-4 entirely from the Memory Stick&#8482;
 
-<b>Despetar del Cementerio</b> allows to revive a bricked PSP when used in combination with ad Pandora or Baryon Sweeper
+<b>Despetar del Cementerio</b> allows to revive a bricked PSP when used in combination with ad Pandora or Baryon Sweeper</p>
 
-You have to already be running <b>any</b> CFW to install DC-ARK.</p>
+<h3><u>Prerequisites</u></h3>
+
+ 1. You have to already be running <b>any</b> CFW to install DC-ARK.
+
+ 2. You have to have a compatible PSP for either a `Pandora` or `Baryon Sweeper` method.
 
 
 <h3><u>Setup & Install</u></h3>
