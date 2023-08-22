@@ -25,6 +25,7 @@
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Recovery</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Tutorials">Useful Tutorials</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Contributions">Useful Tools</a></li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Glossary">Glossary</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Credits">Credits</a></li>
             </ol>
         </td>
