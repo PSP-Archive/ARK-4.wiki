@@ -34,7 +34,7 @@
     </tr>
     <tr>
         <td>POPS</td>
-        <td>PlayStation One PlayStation</td>
+        <td>PlayStation One Portable Station</td>
     </tr>
     <tr>
         <td>UMD</td>
