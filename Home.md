@@ -23,6 +23,10 @@
         <td>Hombrew Enabler</td>
     </tr>
     <tr>
+        <td>pspemu</td>
+        <td>PlayStation Portable Emulation</td>
+    </tr>
+    <tr>
         <td>ECFW (eCFW)</td>
         <td>Custom Firmware for Vita's pspemu</td>
     </tr>
