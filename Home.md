@@ -23,6 +23,14 @@
         <td>Hombrew Enabler</td>
     </tr>
     <tr>
+        <td>IPL</td>
+        <td>Initial Program Loader</td>
+    </tr>
+    <tr>
+        <td>cIPL</td>
+        <td>Custom Initial Program Loader</td>
+    </tr>
+    <tr>
         <td>pspemu</td>
         <td>PlayStation Portable Emulation</td>
     </tr>
