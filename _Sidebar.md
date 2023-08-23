@@ -18,6 +18,7 @@
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_Vita">Installation on Vita</a></li>
                             <ol>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/FastARK">Standalone via FastARK-4</a></li>
+                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/ChovySign">Standalone via ChovySign</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Adrenaline">Adrenaline</a></li>
                             </ol>
                     </ol>
