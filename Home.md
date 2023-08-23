@@ -1,8 +1,9 @@
+
 # <img src="res/LOGO.GIF" alt="ARK-4 Header" width="390"  style="margin-left: 30%;"/>
 
 <p style="text-align: center;"><em>Welcome to the d<u style="color: red;">ARK</u></em> side</p>
 
-<p style="font-weight:bold; text-decoration: underline; text-align:center;">Please utilize the `Quick Links` references for all documentation purposes<p>
+<p style="font-weight:bold; text-decoration: underline; text-align:center;">Please utilize the <code style="font-weight: bold;">Quick Links</code> references for all documentation purposes<p>
 
 <table>
     <p><em>Some combos only work with permanent CFW</em></p>
