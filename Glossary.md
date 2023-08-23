@@ -44,3 +44,19 @@
         <td>FTP</td>
         <td>File Transfer Protocol</td>
     </tr>
+    <tr>
+        <td>XMB</td>
+        <td>Xross Media Bar</td>
+    </tr>
+    <tr>
+        <td>VSH</td>
+        <td>Visual SHell</td>
+    </tr>
+    <tr>
+        <td>RIF</td>
+        <td>Rights Information Files</td>
+    </tr>
+    <tr>
+        <td>QCMA</td>
+        <td>Qt Content Manager Assistant</td>
+    </tr>
