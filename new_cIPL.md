@@ -1,7 +1,7 @@
 <p>Works on all 1K, 2K and early 3K models (1g, 2g, 3g) <b>ONLY</b> and <b>ONLY</b> on 6.61.<br>
 Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
 
-<p><em>Unlike the classic cIPL, this method can not be easily uninstalled</em></p>
+<p><em>Unlike the classic cIPL, this method can not be easily uninstalled, to revert use ChronoSwitch to reinstall OFW (6.60 or 6.61)</em></p>
 
 <h3><u>Prerequisites</u></h3>
 <ul><li>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">these</a> steps before proceding</li></ul
