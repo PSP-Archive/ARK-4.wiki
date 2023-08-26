@@ -9,7 +9,7 @@ OFW way requires a official PSP License.</p>
 
 <p>
 
-1. Download the latest FastARK-4 (Previously called ArkFast) from <a href="https://github.com/Yoti/ArkFast-4/releases/latest">here</a>
+1. Download the latest FastARK-4 (Previously called ArkFast) from <a href="https://github.com/krazynez/FastARK-4/releases/latest">here</a>
 
 2. Go into VitaShell and either use USB Mode or FTP Mode to connect to PC
 
@@ -27,15 +27,11 @@ OFW way requires a official PSP License.</p>
 
 7. Launch FastARK-4
 
-8. Press `Start` to install `Sasuke Commander` minigame with `ARK`
+8. Press `Start` or `X` to install `Sasuke Commander` minigame with `ARK`
 
 9. If a PSP License is found it will let you pick on, if you wish to just use a fake license press `O`
 
-10. It will ask if you want to rebuild your database.
-
-    1. If you choose yes it will rebuild on next reboot.
-
-    2. If you choose no, you can just close FastARK-4 and see if it is showing up on the <code>LiveArea&#8482;</code>
+10. Once the Vita reboots it will finish installing ARK Bubble.
 
 11. Launch the new bubble called `ARK`
 
