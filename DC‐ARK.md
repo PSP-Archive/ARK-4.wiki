@@ -2,6 +2,13 @@
 
 <b>Despetar del Cementerio</b> allows to revive a bricked PSP when used in combination with ad Pandora or Baryon Sweeper</p>
 
+<p>
+<b>What is Time Machine and DCC?<br>
+Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to redirect flash access to ms allowing firmwares to be loaded off the Memory Stick
+<br>
+<b>DDC:</b> Uses Time Machine to load 6.61 off the Memory Stick, provides an interface that allows for various actions to be performed including flashing ARK CFW/OFW.
+</p>
+
 <h3><u>Prerequisites</u></h3>
 
  1. You have to already be running <b>any</b> CFW to install DC-ARK.

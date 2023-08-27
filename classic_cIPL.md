@@ -3,6 +3,14 @@
 
 <p>Classic cIPL will not install if not compatible with your PSP model. If your PSP is not compatible you can instead install <a href="https://github.com/PSP-Archive/ARK-4/wiki/Infinity">Infinity</a></p>
 
+<p><b>What is cIPL?</b>
+<br />
+Patches OFW IPL to allow loading of custom modules that provide a CFW. </br>
+Historically the only mechanism for loading a custom IPL was the so called "pandora block" a forged IPL block that appeared valid to the PSP. Only supported 01g/some 02g models.<br/>
+New mechanism is the "reset exploit" but as a side effect the pre-ipl is unmapped and requires additional patching to allow the OFW IPL to load/decrypt later stages successfully.
+</p>
+
+
 <h3><u>Prerequisites</u></h3>
 <ul><li>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation_on_PSP">these</a> steps before proceding</li></ul
 
