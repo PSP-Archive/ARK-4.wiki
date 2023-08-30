@@ -13,7 +13,7 @@ OFW way requires a official PSP License.</p>
 
 2. Go into VitaShell and either use USB Mode or FTP Mode to connect to PC
 
-3. Place FastARK.vpk in `downloads` folder 
+3. Place FastARK-4.vpk in `downloads` folder 
 
 4. Safely unmount/disconnect Vita from PC
 
