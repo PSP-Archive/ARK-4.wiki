@@ -2,7 +2,7 @@
 Works on OFW and Henkaku/h-encore or any native hack.<br/>
 OFW way requires a official PSP License.</p>
 
-<span></u><b><em>Recommended</em></b></u>: Download a PSP demo game from PSN (Ape Quest, Locoroco, etc) to have a vaild PSP license avaliable during installation.</span>
+<span></u><b><em>Recommended</em></b></u>: Download a PSP demo game from PSN (Ape Quest, Locoroco, etc) to have a valid PSP license available during installation.</span>
 
 <hr/>
 
@@ -27,7 +27,9 @@ OFW way requires a official PSP License.</p>
 
 7. Launch FastARK-4
 
-8. Press `Start` or `X` to install `Sasuke Commander` minigame with `ARK`
+8. Press the correlating button to install `Sasuke vs. Commander` minigame with `ARK`
+
+    1. Depending if you have a PSP GAME or not already installed. The button combo will be either `Start` or `X`
 
 9. If a PSP License is found it will let you pick on, if you wish to just use a fake license press `O`
 
