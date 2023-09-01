@@ -31,7 +31,7 @@ OFW way requires a official PSP License.</p>
 
     1. Depending if you have a PSP GAME or not already installed. The button combo will be either `Start` or `X`
 
-9. If a PSP License is found it will let you pick on, if you wish to just use a fake license press `O`
+9. If a PSP License is found it will let you select one to choose from with `X`, if you wish to just use a fake license press `O`
 
 10. Once the Vita reboots it will finish installing ARK Bubble.
 
