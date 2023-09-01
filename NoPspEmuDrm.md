@@ -40,8 +40,10 @@ ur0:tai/NoPspEmuDrm_user.suprx
 
 10. Press <code>&#9651;</code> then select <code>Refresh LiveArea&#8482;</code>
 
-11. Reboot Vita to implement the plugins.
+11. Safely unmount your Vita from your PC
 
-12. Launch Bubble called `ARK`
+12. Reboot Vita to implement the plugins.
+
+13. Launch Bubble called `ARK`
 
 
