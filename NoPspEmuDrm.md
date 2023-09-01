@@ -13,7 +13,7 @@ ur0:tai/NoPspEmuDrm_kern.skprx
 ur0:tai/NoPspEmuDrm_user.suprx
 ```
     
-<li>Download VitaShell <a href="https://github.com/LiEnby/VitaShell/releases/latest">here</a></li>
+<li>Download VitaShell <a href="https://github.com/KuromeSan/VitaShell/releases">here</a></li>
 
 </ul>
 
