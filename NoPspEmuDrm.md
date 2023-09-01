@@ -36,11 +36,11 @@ ur0:tai/NoPspEmuDrm_user.suprx
 
 8. Copy NPUZ01234 from `PSVita/Standalone/` into `ux0:pspemu/PSP/GAME/`
 
-9. In VitaShell make sure the top left says `home` under VitaShell X.XX
+9. Safely unmount your Vita from your PC
 
-10. Press <code>&#9651;</code> then select <code>Refresh LiveArea&#8482;</code>
+10. In VitaShell make sure the top left says `home` under VitaShell X.XX
 
-11. Safely unmount your Vita from your PC
+11. Press <code>&#9651;</code> then select <code>Refresh LiveArea&#8482;</code>
 
 12. Reboot Vita to implement the plugins.
 
