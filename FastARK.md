@@ -33,11 +33,11 @@ OFW way requires a official PSP License.</p>
 
 9. If a PSP License is found it will let you select one to choose from with `X`, if you wish to just use a fake license press `O`
 
-10. Once the Vita reboots it will finish installing ARK Bubble.
+10. Once the Vita reboots it will finish installing ARK Bubble after you unlock your Vita.
 
 11. Launch the new bubble called `ARK`
 
-12. You can just use the `Custom Launchers` updater to update ARK.
+12. You can just use the `Custom Launcher` updater to update ARK within the Network settings.
 
 </p>
 
