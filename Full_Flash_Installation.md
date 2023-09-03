@@ -10,9 +10,9 @@
 
 <h3><u>Setup & Install</u></h3>
 
-1. Download latest release <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">here</a>
+1. Download latest release <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">here</a> (Unless already downloaded)
 
-2. Open ARK4.zip
+2. Open ARK4.zip (Unless already opened/extracted)
 
     1. If you do not have a zip program to extract zip files look into 7zip/peazip for Windows, or p7zip for *nix.
 
