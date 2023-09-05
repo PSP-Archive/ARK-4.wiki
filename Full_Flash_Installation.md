@@ -1,6 +1,6 @@
 <p>Allows ARK-4 to be ran (almost) entirely from flash0, allowing you to remove the entire <code>ARK_01234</code> folder and/or the Memory Stick&#8482;</p>
 
-<p>Please note, ARK-4 will run in a Classic mode doing this if no <code>ARK_01234</code> or Memory Stick&#8482; are found. This is equivalent to other CFW's. ARK-4 in is will have a classic recovery menu, plugins and CFW settings. The only missing piece is the <code>Custom Launcher</code></p
+<p>Please note, ARK-4 will run in a Classic mode doing this if no <code>ARK_01234</code> or Memory Stick&#8482; are found. This is equivalent to other CFW's. ARK-4 in is will have a classic recovery menu, PRO Shell is used as a replacement for the default Custom Launcher, plugins and CFW settings.</p>
 
 <p>CFW Settings and other CFW files are installed in <code>??0:/SEPLUGINS/</code>, which is used as the default ARK path when no <code>SAVEDATA</code> folder is available.
 
