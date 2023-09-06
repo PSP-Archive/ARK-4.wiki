@@ -5,12 +5,12 @@
 
 ## Leda
 <p>Allows running various 1.50 homebrew (both user and kernel) directly from the XMB (or Launcher). Compatibility is not 100% but pretty close.</p>
-<p>Install it as a `homebrew` plugin. Works as a `game` plugin too but its only real usage is with homebrew.</p>
+<p>Install it as a <code>homebrew</code> plugin. Works as a <code>game</code> plugin too but its only real usage is with homebrew.</p>
 
 
 ## PopsLoader V3 and V4i
 <p>Different PSP Firmware versions had different compatibility with PS1 games. Popsloader was created so you can load older versions of the PS1 emulator, which is necessary for some games to load or work properly.</p>
-<p>This plugin should be enabled for `pops` (aka `ps1`) mode.</p>
+<p>This plugin should be enabled for <code>pops</code> (aka <code>ps1</code>) mode.</p>
 
 ## Custom Firmware Extender
 <p>An excellent plugin that enhances the capabilities of ARK, giving you access to an in-game menu with many important tools built-in.</p>
@@ -18,7 +18,7 @@
 
 ## PSPLink
 <p>Most important plugin for developers. PSPLink makes debugging of your plugins and homebrews much easier.</p>
-<p>Can be enabled everywhere. On PS1 games it is required to have `flash0:/kd/usb.prx` installed as a plugin (i.e. `ps1, flash0:/kd/usb.prx on`) before PSPLink itself.</p>
+<p>Can be enabled everywhere. On PS1 games it is required to have <code>flash0:/kd/usb.prx</code> installed as a plugin (i.e. <code>ps1, flash0:/kd/usb.prx on</code>) before PSPLink itself.</p>
 
 ## GTA LCS and VCS cheadevice (including the remastered version)
 <p>A must have plugin for every fan of GTA on the PSP console. Allows for cheats as well as mods.</p>
