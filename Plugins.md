@@ -4,6 +4,8 @@
 
 <p><b>NOTE:</b> If coming from PRO/ME you can import your plugins from within the <code>Advanced VSH Menu</code><br/>the selection is called <code>Import Classic Plugins</code></p>
 
+<p><b>Compatibility:</b> ARK should be compatible with every plugin made for PRO, with the exception of plugins that replace the VSH Menu (i.e. System Menu, Ultimate VSH Menu, etc). If you find a non-working plugin, please open an issue thread.
+
 <h3><u>First Method (Easiest)</u></h3>
 
 1. Connect your PSP/Vita to the computer
