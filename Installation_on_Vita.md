@@ -1,0 +1,1 @@
+Installation on PS Vita is similar to PSP with very minor differences in the process depending on which installation method you will use.
