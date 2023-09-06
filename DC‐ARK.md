@@ -1,6 +1,6 @@
 <p><b>Time Machine</b> allows you to boot 6.61 firmware and ARK-4 entirely from the Memory Stick&#8482;
 
-<b>Despetar del Cementerio</b> allows to revive a bricked PSP when used in combination with ad Pandora or Baryon Sweeper</p>
+<b>Despetar del Cementerio</b> allows to revive a bricked PSP when used in combination with a Pandora or Baryon Sweeper</p>
 
 <p>
 <b>What is Time Machine and DCC?<br>
