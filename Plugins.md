@@ -34,7 +34,7 @@
 
 9. In the File Browser, navigate to `SEPLUGINS` folder.
 
-10. Press your corrispoiding accept key to install the plugin.
+10. Press your corresponding accept key to install the plugin.
 
 11. You will get a menu that looks like this:
 
@@ -45,6 +45,49 @@
     1. If the plugin is used in mutliple locations i.e: GAME and VSH. Just repeat step 10 and choose the other option and it will be for both options.
 
 13. You can either go to `XMB` or `Recovery Menu` to turn `On/Off` or `Uninstall` the Plugins.
+
+
+<h3><u>Per-Game Plugin Install</u></h3>
+
+1. In Custom Launcher press `L` Trigger on the Game Icon you would like to add a plugin to.
+
+2. A menu will populate like this.
+
+<img src="res/plugins/arkMenu/view_options.bmp" width="375"/>
+
+3. Select `View info`
+
+4. Should display something like this.
+
+<img src="res/plugins/arkMenu/game_id.bmp" width="375"/>
+
+5. Select `Game ID` with your corresponding accept button.
+
+6. Press <code>&#9651;</code> and go to `Files` tab.
+
+7. Go to the plugin you wish to add to the game you selected.
+
+8. Select the plugin you should see a menu like this.
+
+<img src="res/plugins/arkMenu/game_id_plugin.bmp" width="375"/>
+
+9. Go down to `<GAME ID>` and select it.
+
+10. A OSK should show showing the Game ID already in the text area like this.
+
+<img src="res/plugins/arkMenu/psp_game_id_keyboard.bmp" width="375"/>
+
+11. Press `Start` to accept the GAME ID
+
+12. It will ask where to put your new plugin choice like this.
+
+<img src="res/plugins/arkMenu/plugin_install_path.bmp" width="375"/>
+
+13. Choose when path is your default location.
+
+14. Start your game and enjoy your Game Specific plugin ;-)
+
+15. How to disable you can just go the Plugins Manager on XMB or Recovery and disable the game specific plugin.
 
 
 <br />
