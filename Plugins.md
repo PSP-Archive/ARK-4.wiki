@@ -46,6 +46,8 @@
 
 13. You can either go to `XMB` or `Recovery Menu` to turn `On/Off` or `Uninstall` the Plugins.
 
+<br />
+
 
 <h3><u>Per-Game Plugin Install</u></h3>
 
