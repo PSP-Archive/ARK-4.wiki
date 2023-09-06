@@ -28,6 +28,11 @@
         <td>Reset/Power on/booting game</td>
     </tr>
     <tr>
+        <td>Select</td>
+        <td>Settings disabled</td>
+        <td>Reset/Power on/booting game</td>
+    </tr>
+    <tr>
         <td>R</td>
         <td>Boot Recovery</td>
         <td>Reset/Power on</td>
