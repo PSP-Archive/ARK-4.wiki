@@ -55,13 +55,13 @@
 
 2. A menu will populate like this.
 
-<img src="res/plugins/arkMenu/view_options.bmp" width="375"/>
+<img src="res/plugins/arkMenu/view_options.bmp" />
 
 3. Select `View info`
 
 4. Should display something like this.
 
-<img src="res/plugins/arkMenu/game_id.bmp" width="375"/>
+<img src="res/plugins/arkMenu/game_id.bmp" />
 
 5. Select `Game ID` with your corresponding accept button.
 
@@ -71,19 +71,19 @@
 
 8. Select the plugin you should see a menu like this.
 
-<img src="res/plugins/arkMenu/game_id_plugin.bmp" width="375"/>
+<img src="res/plugins/arkMenu/game_id_plugin.bmp" />
 
 9. Go down to `<GAME ID>` and select it.
 
 10. A OSK should show showing the Game ID already in the text area like this.
 
-<img src="res/plugins/arkMenu/psp_game_id_keyboard.bmp" width="375"/>
+<img src="res/plugins/arkMenu/psp_game_id_keyboard.bmp" />
 
 11. Press `Start` to accept the GAME ID
 
 12. It will ask where to put your new plugin choice like this.
 
-<img src="res/plugins/arkMenu/plugin_install_path.bmp" width="375"/>
+<img src="res/plugins/arkMenu/plugin_install_path.bmp" />
 
 13. Choose when path is your default location.
 
