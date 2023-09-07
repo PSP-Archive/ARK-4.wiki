@@ -75,21 +75,21 @@
 
 9. Go down to `<GAME ID>` and select it.
 
-10. A OSK should show showing the Game ID already in the text area like this.
+10. The OSK should have the Game ID already in the text area.
 
 <img src="res/plugins/arkMenu/psp_game_id_keyboard.bmp" />
 
 11. Press `Start` to accept the GAME ID
 
-12. It will ask where to put your new plugin choice like this.
+12. It will ask where to put your new plugin choice.
 
 <img src="res/plugins/arkMenu/plugin_install_path.bmp" />
 
-13. Choose when path is your default location.
+13. Choose when path is your default location. Generally /SEPLUGINS/.
 
-14. Start your game and enjoy your Game Specific plugin ;-)
+14. Start your game and to confirm the plugin is enabled.
 
-15. How to disable you can just go the Plugins Manager on XMB or Recovery and disable the game specific plugin.
+15. If you need the plugin to be disabled you can use the Plugin Manager in XMB or Recovery Menu.
 
 
 <br />
