@@ -7,8 +7,8 @@
 
 <ul>
     <li>On your PC Download <a href="https://silica.codes/SilicaAndPina/chovy-sign">ChovySign</a></li>
-    <li>On youre PC Download the latest ARK-4 version: <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">here</a>
-    <li>On youre PC Download the latest psvimgtool version: <a href="https://github.com/yifanlu/psvimgtools/releases/latest">here</a>
+    <li>On your PC Download the latest ARK-4 version: <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">here</a>
+    <li>On your PC Download the latest psvimgtool version: <a href="https://github.com/yifanlu/psvimgtools/releases/latest">here</a>
     <li>On your Vita download a PSP game/demo from the PSN, the free demo of Ape Quest or LocoRoco Midnight Carnival is recommneded.</li>
 </ul>
 
