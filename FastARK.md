@@ -6,7 +6,7 @@ Requires Henkaku to install and use.
 
 <p>
 
-1. If your console isn't activated with a `PSN` account, you need to install <a href="https://github.com/LiEnby/NoPspEmuDrm/releases">NoPspEmuDrm</a> (you can use `AutoPlugin`).
+1. It is recommended to install <a href="https://github.com/LiEnby/NoPspEmuDrm/releases">NoPspEmuDrm</a> (you can use `AutoPlugin`).
 
 2. Copy `FasterARK.vpk` from `Vita/Standalone/` folder anywhere on your vita and install using `VitaShell`.
 
