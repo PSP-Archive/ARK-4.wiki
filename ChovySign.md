@@ -58,9 +58,9 @@
 
     * command: `psvimg-create -n game -K YOUR_KEY game_dec game`
 
-17. Copy `ARK_01234` from the extracted zip file folder to the `NPUZ01234` folder.
+17. Copy `ARK_01234` from the extracted zip file folder to the `/Documents/PS Vita/PSAVEDATA/xxxxxxxxxxxxxxxx/` folder.
 
-18. Remove game_dec, then Refresh Database in the Content Manager settings (QCMA)
+18. Remove `game_dec`, then Refresh Database in the Content Manager settings (QCMA)
 
-19. Copy the modifed backup from the PC to the Vita with the Content Manager. If done succesfully you will see a diffrent icon called <em>ARK Loader</em>, if you rebuild the database in the recovery mode it will also change the bubble look.
+19. Copy the modifed backup and the ARK savedata folder from the PC to the Vita with the Content Manager. If done succesfully you will see a diffrent icon called <em>ARK Loader</em>, if you rebuild the database in the recovery mode it will also change the bubble look.
 
