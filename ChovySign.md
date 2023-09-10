@@ -52,7 +52,7 @@
 
     1. Copy the `PBOOT.PBP` to `game_dec/ux0_pspemu_temp_game_PSP_GAME_YYYYZZZZZ/`
 
-        1. If there already is a `PBOOT.PBP` overwrite it with Trinity's
+        1. If there already is a `PBOOT.PBP` overwrite it with ARK's.
 
 16. Now re-encrypt the backup, again <b>You <u>MUST</u> be located in the NPUZ01234 folder</b>
 
