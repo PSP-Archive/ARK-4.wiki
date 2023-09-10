@@ -48,7 +48,7 @@
 
     * command: `psvimg-extract -K YOUR_KEY_PROVIDED_BY_WEBSITE_LINK game/game.psvimg game_dec`
 
-15. Download <a href="https://github.com/TheOfficialFloW/Trinity/releases/download/v1.0/PBOOT.PBP">Trinity PBOOT.PBP</a>
+15. Use the `PBOOT.PBP` file provided in the `ARK` download under the `/Vita/Standalone/NPUZ01234/` folder.
 
     1. Copy the `PBOOT.PBP` to `game_dec/ux0_pspemu_temp_game_PSP_GAME_YYYYZZZZZ/`
 
