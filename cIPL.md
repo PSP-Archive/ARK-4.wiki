@@ -1,5 +1,10 @@
-<p>Works on all 1K, 2K and early 3K models (1g, 2g, 3g) <b>ONLY</b> and <b>ONLY</b> on 6.61.<br>
+<p>new cIPL: Works on 1g, 2g and 3g models (1K, 2K and early 3K) <b>ONLY</b> and <b>ONLY</b> on 6.61.<br>
 Does <b>NOT</b> work on Testing and Developement Tool firmwares.</p>
+
+<p>classic cIPL: Works on 1g, and early 2g (Pandora-compatible models) <b>ONLY</b on 6.60 or 6.61.<br>
+Works on Testing Tool firmware.</p>
+
+<p>DevTool cIPL: Works on DTP-T1000 devkit models <b>ONLY</b on 6.60 Development Tool firmware</p>
 
 <p><em>Unlike the classic cIPL, this method can not be easily uninstalled.<br>To revert the IPL to original use ChronoSwitch to reinstall OFW 6.61</em></p>
 
@@ -18,9 +23,31 @@ New mechanism is the "reset exploit" but as a side effect the pre-ipl is unmappe
 
 <h3><u>Setup & Install</u></h3>
 
-<p>How to verify your model particually on 2K/3K models? There are 2 ways to find out.</p>
+<p>How to verify your model?</p>
+1. Make sure ARK-4 is running.
 
-<span><u><b>First way</b></u></span>
+2. Go to Settings on XMB
+
+3. Go to `Custom Firmware Settings`
+
+4. Enable `Hide MAC Address` to be the `XMB` option
+
+5. Press `Select` and press `Reset VSH`
+
+6. Once back on XMB go to Settings 
+
+7. Go down to `System Settings`
+
+8. Go down to `System Information`
+
+9. Your PSP Model will be listed in the MAC Address location
+
+    1. Example: `[ FW: 6.61 Model: 01g ]`
+
+# <img src="res/system_settings_hidden_mac.bmp" alt="System Settins with hidden MAC"/>
+
+
+<span><u><b>Installation</b></u></span>
 
 <p>This will do both checking your PSP and Install if compatible</p>
 
@@ -28,7 +55,7 @@ New mechanism is the "reset exploit" but as a side effect the pre-ipl is unmappe
 
 2. Connect PSP to PC
 
-3. Extract `ARK_newIPL` from within the PSP folder of ARK4.zip to `??0:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+3. Extract either `ARK_newIPL`, `ARK_classicIPL` or `ARK_DevTool_cIPL` from within the PSP folder of ARK4.zip to `??0:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
 
 4. Safely unmount PSP from PC
 
@@ -52,26 +79,4 @@ New mechanism is the "reset exploit" but as a side effect the pre-ipl is unmappe
 
 # <img src="res/system_settings.png" alt="System Settings"/>
 
-<span><u><b>Second way</b></u></span>
-1. Make sure ARK-4 is running.
-
-2. Go to Settings on XMB
-
-3. Go to `Custom Firmware Settings`
-
-4. Enable `Hide MAC Address` to be the `XMB` option
-
-5. Press `Select` and press `Reset VSH`
-
-6. Once back on XMB go to Settings 
-
-7. Go down to `System Settings`
-
-8. Go down to `System Information`
-
-9. Your PSP Model will be listed in the MAC Address location
-
-    1. Example: `[ FW: 6.61 Model: 01g ]`
-
-# <img src="res/system_settings_hidden_mac.bmp" alt="System Settins with hidden MAC"/>
 
