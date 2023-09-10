@@ -9,10 +9,17 @@ Requires Henkaku to install and use.
 
 
 <p>
+<h3><u>Prerequisites</u></h3>
+
+<ul>
+    <li>On your PC Download the latest ARK-4 version: <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">here</a>
+</ul>
+
+<h3><u>Setup & Install</u></h3>
 
 1. It is recommended to install <a href="https://github.com/LiEnby/NoPspEmuDrm/releases">NoPspEmuDrm</a> (you can use <a href="https://github.com/ONElua/AutoPlugin2/releases/latest">AutoPlugin2</a>).
 
-2. Copy `FasterARK.vpk` from `Vita/Standalone/` folder anywhere on your vita and install using `VitaShell`.
+2. Copy `FasterARK.vpk` from `Vita/Standalone/` folder located in the `ARK4.zip` file anywhere on your vita and install using `VitaShell`.
 
 3. Open `FasterARK` and wait for the install process to finish. An `ARK` bubble will appear in `Live Area`.
 
