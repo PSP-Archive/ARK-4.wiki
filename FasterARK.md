@@ -17,7 +17,7 @@ Requires Henkaku to install and use.
 
 <h3><u>Setup & Install</u></h3>
 
-1. Download and install <a href="https://github.com/LiEnby/NoPspEmuDrm/releases">NoPspEmuDrm</a> (you can use <a href="https://github.com/ONElua/AutoPlugin2/releases/latest">AutoPlugin2</a>).
+1. Download and install <a href="https://github.com/LiEnby/NoPspEmuDrm/releases">NoPspEmuDrm by SilicaAndPina</a> (you can use <a href="https://github.com/ONElua/AutoPlugin2/releases/latest">AutoPlugin2</a>).
 
 2. Copy `FasterARK.vpk` from `Vita/Standalone/` folder located in the `ARK4.zip` file anywhere on your vita and install using `VitaShell`.
 
