@@ -3,7 +3,9 @@
 
 <p style="text-align: center;"><em>Welcome to the d<u style="color: red;">ARK</u></em> side</p>
 
-<p style="font-weight:bold; text-decoration: underline; text-align:center;">Please utilize the <code style="font-weight: bold;">Quick Links</code> references for all documentation purposes<p>
+<p style="font-weight:bold; text-decoration: underline; text-align:center;">Please utilize the <code style="font-weight: bold;">Quick Links</code> references for all documentation purposes</p>
+<p style="font-weight:bold; text-decoration: underline; text-align:center; color: blue;">Join the <a style="color: blue;" href="https://discord.gg/bePrj9W">PSP Homebrew Community Discord</a></p>
+<p style="font-size: 14px; text-align: center;">We are located in the <u>#ark-cfw channel</u></p>
 
 <table>
     <p><em>Some combos only work with permanent CFW</em></p>
