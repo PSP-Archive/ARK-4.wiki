@@ -18,7 +18,9 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 <h3><u>Setup & Install</u></h3>
 
-1. You must <b>FORMAT</b> the Memory Stick leaving enough space for the boot sector. You can use <a href="https://dlhb.gamebrew.org/psphomebrew/psptool.7z">PSP Tool</a> to do so.
+1. <b>RECOMMENED</b> The Memory Stick need to have enough space for the boot sector. You can use <a href="https://dlhb.gamebrew.org/psphomebrew/psptool.7z">PSP Tool</a> to do so.
+
+    <b>Note:</b> DC-ARK will error on writing ipl if you do not have enough space then this step will be <b>REQUIRED</b>
 
     <b>This will remove all data on your memory stick so <u>BACK IT UP FIRST!</u></b>
  
@@ -28,21 +30,27 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 2. Open ARK4.zip unless already opened.
 
-3. Connect PSP to PC
+3. Download [Sony PSP Update 6.61](http://du01.psp.update.playstation.org/update/psp/image/us/2014_1212_6be8878f475ac5b1a499b95ab2f7d301/EBOOT.PBP)
 
-4. Extract `DC-ARK` from within the PSP folder of ARK4.zip to `??:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+4. Rename it to `661.PBP`
 
-5. Safely unmount PSP from PC
+5. Connect PSP to PC
 
-6. On PSP, go to Game
+6. Put the `661.PBP` on the root of the Memory Stick.
 
-7. Click on Memory Stick&#8482; 
+7. Extract `DC-ARK` from within the PSP folder of ARK4.zip to `??:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
 
-8. Launch `ARK DC Installer`
+8. Safely unmount PSP from PC
 
-9. Press the corresponding button to install `DC-ARK` and create a Magic Memory Stick&#8482;
+9. On PSP, go to Game
 
-10. On compatible models, use the `Advanced VSH Menu` setting `Convert Battery` to create a `Pandora` battery.
+10. Click on Memory Stick&#8482; 
 
-11. Using either a `Pandora` or an `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio` using the button combo you choose at the end of the Installation process.
+11. Launch `ARK DC Installer`
+
+12. Press the corresponding button to install `DC-ARK` and create a Magic Memory Stick&#8482;
+
+13. On compatible models, use the `Advanced VSH Menu` setting `Convert Battery` to create a `Pandora` battery.
+
+14. Using either a `Pandora` or an `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio` using the button combo you choose at the end of the Installation process.
 
