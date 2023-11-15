@@ -21,7 +21,7 @@ New mechanism is the "reset exploit" but as a side effect the pre-ipl is unmappe
 
 2. Connect PSP to PC
 
-3. Extract either `ARK_cIPL` from within the PSP folder of ARK4.zip to `??0:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+3. Extract `ARK_cIPL` from within the PSP folder of ARK4.zip to `??0:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
 
 4. Safely unmount PSP from PC
 
