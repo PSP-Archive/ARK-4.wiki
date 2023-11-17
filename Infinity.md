@@ -39,7 +39,7 @@
     
     1. Install Infinity.
 
-    2. Or if upgrading from a previous Infinity version, apply the update. 
+    2. Or if upgrading from a previous Infinity version press right onces Infinity loads and update Infinity to 2.0.5.
 
 9. After your PSP reboots, rerun Infinity
 
