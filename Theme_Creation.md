@@ -1,0 +1,82 @@
+Prerequisites: 
+
+* <b>Python3 is required</b>
+
+* [Script to create THEME.ARK](https://github.com/PSP-Archive/ARK-4/blob/main/extras/menus/arkMenu/pkg.py)
+
+<b>Files needed</b>: Can be copied from another theme.
+
+- BOOT.MP3 (128k)
+
+- BOX.PNG (80X80)
+
+- BROWSER.PNG (100x100)
+
+- CHECK.PNG (16x16)
+
+- DEFBG.PNG (480x272)
+
+- EXIT.PNG (100x100)
+
+- FILE.PNG (16X16 )
+
+- FOLDER.PNG (16x16)
+
+- FTP.PNG (100x100)
+
+- GAME.PNG (100x100)
+
+- ISO.PNG (16X16)
+
+- LOADING.PNG (480x272)
+
+- MUSIC.PNG (16X16)
+
+- NOICON.PNG (16X16)
+
+- PBP.PNG (16x16)
+
+- PICTURE.PNG (16X16 )
+
+- PLUGINS.PNG (100x100)
+
+- PRX.PNG (16X16)
+
+- SETTINGS.PNG (100x100)
+
+- SOUND.MP3 (128k)
+
+- PLUGINS (16x16)
+
+- SPRITE.PNG (22x22)
+
+- TXT.PNG (16X16)
+
+- UNCHECK.PNG (16x16)
+
+- WAIT.PNG (16X16)
+
+- ZIP.PNG (16x16)
+
+
+### Steps
+1. On your PC create a folder named `themes` 
+
+2. create an folder with the name of your theme i.e ("my_theme")
+
+3. Inside your themes folder create an folder called `resources`
+
+4. All all files .MP3 and .PNG
+
+5. Double click on the `pkg.py` script 
+
+6. Verify that it generated a THEME.ARK file
+
+7. Place the `THEME.ARK` from your PC on your PSP/Vita in the `ARK_01234` folder 
+
+8. You can either restart `Custom Launcher` or `Recovery` to see your new theme. Or if you are already in `Custom Launcher` or `Recovery`
+you can click the `THEME.ARK` located in `ARK_01234` and install it. 
+
+
+
+Thanks to `BLOC 15` for this data that was used. 
