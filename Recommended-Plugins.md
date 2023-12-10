@@ -40,6 +40,7 @@
 <p>A cheat device compatible with every game. Requires an updated cheat database to recognize most games.</p>
 <p>Can be enabled on every game, but should be disabled for GTA games where their specific cheatdevice is prefered.</p>
 <p><a href="https://drive.google.com/open?id=1-PF-CmVGVvW5i-IXFxan4HLXZP8bUrm1">Download CWCheat Here</a></p> 
+<p><a href="https://github.com/Saramagrean/CWCheat-Database-Plus-">Download latest cheat database Here</a></p>
 
 ## pspstates kai
 <p>Implements the use of savestates on PSP. Lets you save your game at any point and go back to it whenever.</p>
