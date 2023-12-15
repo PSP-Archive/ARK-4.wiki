@@ -12,7 +12,7 @@
 
 2. Copy your PSP Plugin(s)
 
-    1. Copy your PSP Plugin to `??0:/SEPLUGINS/` if using a PSP (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+    1. Copy your PSP Plugin to `/SEPLUGINS` if using a PSP.
 
     2. if you are using a Vita copy your plugin to `ux0:pspemu/SEPLUGINS`
 
