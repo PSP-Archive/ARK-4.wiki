@@ -1,8 +1,39 @@
-
 ## CXMB
 <p>One of the most important plugins for customization. With this plugin you can install custom XMB themes made by the community.</p>
 <p>It can only be installed on the XMB, it doesn't work on Custom Launcher (which uses its own separate themes).</p>
 <p><a href="https://dlhb.gamebrew.org/psphomebrew/cxmbuniversal.7z">Download CXMB Here</a></p> 
+
+## NPloader PSP
+<p>NPloader (DLC loader) is a plugin that can directly read and load DLC (EDATA/PGD/SPRX) files in their decrypted form, so you don't need to reactivate your PSN account and/or switch between them while using your purchased DLC from different regions. Furthermore, it can read both decrypted/encrypted files. </p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/nploader.rar">Download NPloader PSP Here</a>
+
+## ScanLine PSP
+<p>This is a simple tool to create a scanline effect for PSP games and homebrew, giving it a retro arcade game aesthetic.</p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/scanlinepsp.7z">Download ScanLine PSP Here</a></p>
+
+## npdrm_free
+<p>A PSP/ePSP plugin to run official NPDRM PS1/PSP content without need of a valid .rif license or act.dat.</p>
+<p><a href="https://github.com/qwikrazor87/npdrm_free/files/2140724/npdrm_free_v7.2.zip">Download npdrm_free Here</a></p>
+
+## PRXshot PSP
+<p>Prxshot is a screenshot plugin that doesn't need to pause the game to take the capture (useful for online gaming) and classifies the images by games using their names and icons.</p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/prxshot.7z">Download PRXshot PSP Here</a></p>
+
+## PSPconsole MOD
+<p>PSPconsole is a multipurpose plugin that you can access directly on the XMB menu. It allows you to manage files, sort games/homebrew, calculator, alarm clock, play some minigames and a few other things.</p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/pspconsolemod.7z">Download PSPconsole Mod PSP Here</a></p>
+
+## TempAR PSP
+<p>TempAR is a complete rewrite of the popular PSP cheat device NitePR/MKULTRA, with additional features and improvements created by raing3.</p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/tempar.rar">Download TempAR PSP here</a></p>
+
+## ISOChanger
+<p>ISO Change is a plugin that is able to switch between emulated UMDs and ISO image files. It can be used for games utilizing multiple UMDs, without changing discs.</p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/isochange.rar">Download ISOChanger Here</a></p>
+
+## FuSa SD PSP
+<p>FuSa SD is a plugin that allows you to play PSP games on any TV over any cables, all works at a full-screen aspect ratio.</p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/fusasd.7z">Download FusA SD Here</a></p>
 
 ## Leda
 <p>Allows running various 1.50 homebrew (both user and kernel) directly from the XMB (or Launcher). Compatibility is not 100% but pretty close.</p>
