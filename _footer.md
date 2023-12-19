@@ -1,1 +1,1 @@
-<footer>&#169; 2023 ARK-4 Team</footer>
+<footer>&#127279; 2023 ARK-4 Team</footer>
