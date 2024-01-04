@@ -14,13 +14,17 @@
 
 1. Open ARK4.zip unless already opened.
 
-2. Go into VitaShell and either use USB Mode or FTP Mode to connect to PC
+2. Go into VitaShell and either use USB Mode or FTP Mode to connect to PC.
 
 3. Copy `ARK_01234` folder to `ux0:pspemu/PSP/SAVEDATA/`
 
-4. Copy `K.BIN` from `PSVita/Adrenaline` located in the zip file to `ux0:pspemu/PSP/SAVEDATA/ARK_01234`
+4. Copy `ARK_Loader` folder to `ux0:pspemu/PSP/GAME/`
 
-5. Copy `ARK_Loader` folder to `ux0:pspemu/PSP/GAME/`
+5. Close VitaShell.
+
+6. Launch Adrenaline.
+
+7. Launch `ARK Loader` within Adrenaline.
 
 <h3><u>Optional</u></h3>
 
