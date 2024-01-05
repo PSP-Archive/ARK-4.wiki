@@ -22,7 +22,7 @@
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Adrenaline">Adrenaline</a></li>
                             </ol>
                     </ol>
-                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/custom_launcher">Custom Launcher (ARK Menu)</a></li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom_Launcher">Custom Launcher (ARK Menu)</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Recovery</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom_Firmware_Settings">Custom Firmware Settings</a></li>
                 <ol>
