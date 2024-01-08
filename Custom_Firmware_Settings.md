@@ -3,6 +3,95 @@
 You can use the XMB and/or the Recovery Menu to easily handle CFW settings. Depending on your region you might have them in `Game` or `Extras` category.
 However if you prefer you can also manually handle the settings yourself.
 
+#### Settings and what they do (Some settings are model specific and will only show on models that it supports)
+<table>
+<tr style="text-align: center;">
+    <th>Name</th>
+    <th>Description</th>
+<tr>
+<tr>
+    <td>USB Charge</td>
+    <td>Allows charging via in all runlevels (PSP MUST BE ON).</td>
+<tr>
+    <td>Overclock</td>
+    <td>Sets the CPU to 333MHz and BUS to 166MHz.</td>
+</tr>
+<tr>
+    <td>Overclock</td>
+    <td>Sets the CPU to 333MHz and BUS to 166MHz.</td>
+</tr>
+<tr>
+    <td>Power Save</td>
+    <td>Sets the CPU to 133MHz and the BUS to 66MHz.</td>
+</tr>
+<tr>
+    <td>Balanced Energy Mode</td>
+    <td>Forces the CPU clock to 222MHz and the BUS to 111MHz.</td>
+</tr>
+<tr>
+    <td>Autoboot Launcher</td>
+    <td>Boot into Custom Launcher (ARK Menu) instead of XMB.</td>
+</tr>
+<tr>
+    <td>Disable PSP Go Pause</td>
+    <td>Disables the pause game feature.</td>
+</tr>
+<tr>
+    <td>Force Extra Memory</td>
+    <td>Enables high memory on all models besides 1K.</td>
+</tr>
+<tr>
+    <td>Memory Stick Speedup</td>
+    <td>Allows caching to speed reading from Memory Stick.</td>
+</tr>
+<tr>
+    <td>Inferno Cache</td> 
+    <td>Enableds cache for Inferno Driver, imporiving performance in some games.</td> 
+</tr>
+<tr>
+    <td>Old Plugins on PSP Go</td>
+    <td>Enables old plugins support on PSP Go (redirects ms0 to ef0)</td>
+</tr>
+<tr>
+    <td>Skip Sony Logos</td>
+    <td>Skips Coldboot and Gameboot logos</td>
+</tr>
+<tr>
+    <td>Hide PIC0 and PIC1</td>
+    <td>Removes displaying PIC0 and PIC1 on XMB allowing quicker response time.</td>
+</tr>
+<tr>
+    <td>Prevent hibernation deletion on PSP Go</td>
+    <td>Prevent user from deleting hiberation file.</td>
+</tr>
+<tr>
+    <td>Hide MAC Address</td>
+    <td>Hide MAC Address, will instead display base firmware, Model and Generation.</td>
+</tr>
+<tr>
+    <td>Hide DLC</td>
+    <td>Hide DLC from showing up as duplicate games.</td>
+</tr>
+<tr>
+    <td>Turn off LEDs</td>
+    <td>Turns off LEDs to save some power and/or not be blidning at night.</td>
+</tr>
+<tr>
+    <td>Disable UMD Drive</td>
+    <td>Disables the UMD Drive to prevent homebrew from using it consuming power.</td>
+</tr>
+<tr>
+    <td>Disable Analog Stick</td>
+    <td>Disables the Analog Stick.... yep.</td>
+</tr>
+<tr>
+    <td>Custom App</td>
+    <td>Can boot your favorite <code>EBOOT.PBP</code> located in <code>ms0:/PSP/APP/</code></td>
+</tr>
+
+
+</table>
+
 ### Game Section
 
 ![XMB Custom Firmware Settings GAME](.res/screenshots/xmb_cfw_settings_game.bmp "XMB Custom Firmware Settings GAME")
