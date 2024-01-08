@@ -17,10 +17,6 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Sets the CPU to 333MHz and BUS to 166MHz.</td>
 </tr>
 <tr>
-    <td>Overclock</td>
-    <td>Sets the CPU to 333MHz and BUS to 166MHz.</td>
-</tr>
-<tr>
     <td>Power Save</td>
     <td>Sets the CPU to 133MHz and the BUS to 66MHz.</td>
 </tr>
@@ -46,7 +42,7 @@ However if you prefer you can also manually handle the settings yourself.
 </tr>
 <tr>
     <td>Inferno Cache</td> 
-    <td>Enableds cache for Inferno Driver, imporiving performance in some games.</td> 
+    <td>Enables cache for Inferno Driver, improving performance in some games.</td> 
 </tr>
 <tr>
     <td>Old Plugins on PSP Go</td>
@@ -62,7 +58,7 @@ However if you prefer you can also manually handle the settings yourself.
 </tr>
 <tr>
     <td>Prevent hibernation deletion on PSP Go</td>
-    <td>Prevent user from deleting hiberation file.</td>
+    <td>Prevent user from deleting hibernation file.</td>
 </tr>
 <tr>
     <td>Hide MAC Address</td>
@@ -74,7 +70,7 @@ However if you prefer you can also manually handle the settings yourself.
 </tr>
 <tr>
     <td>Turn off LEDs</td>
-    <td>Turns off LEDs to save some power and/or not be blidning at night.</td>
+    <td>Turns off LEDs to save some power and/or not be blinding at night.</td>
 </tr>
 <tr>
     <td>Disable UMD Drive</td>
