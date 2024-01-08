@@ -79,9 +79,9 @@ However if you prefer you can also manually handle the settings yourself.
 
 <table>
 <tr>
-<tr>
-    <td colspan="2" style="text-align: center; font-weight: bold;">PSP Go Specific Settings</tr>
+    <th colspan="2" style="text-align: center;">PSP Go Specific Settings</th>
 </tr>
+<tr>
     <th>Name</th>
     <th>Description</th>
 <tr>
