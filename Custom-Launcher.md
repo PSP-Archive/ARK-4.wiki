@@ -39,4 +39,4 @@ Some of its features include:
 
 You can however change it to whatever you please. You can change the theme used by both the custom launcher and recovery menu by replacing THEME.ARK with your own.
 
-[Guide on creating your own THEME.ARK](https://github.com/PSP-Archive/ARK-4/wiki/Theme_Creation).
+[Guide on creating your own THEME.ARK](https://github.com/PSP-Archive/ARK-4/wiki/Theme-Creation).
