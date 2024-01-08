@@ -28,10 +28,7 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Autoboot Launcher</td>
     <td>Boot into Custom Launcher (ARK Menu) instead of XMB.</td>
 </tr>
-<tr>
-    <td>Disable PSP Go Pause</td>
-    <td>Disables the pause game feature.</td>
-</tr>
+
 <tr>
     <td>Force Extra Memory</td>
     <td>Enables high memory on all models besides 1K.</td>
@@ -44,10 +41,7 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Inferno Cache</td> 
     <td>Enables cache for Inferno Driver, improving performance in some games.</td> 
 </tr>
-<tr>
-    <td>Old Plugins on PSP Go</td>
-    <td>Enables old plugins support on PSP Go (redirects ms0 to ef0)</td>
-</tr>
+
 <tr>
     <td>Skip Sony Logos</td>
     <td>Skips Coldboot and Gameboot logos</td>
@@ -56,10 +50,7 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Hide PIC0 and PIC1</td>
     <td>Removes displaying PIC0 and PIC1 on XMB allowing quicker response time.</td>
 </tr>
-<tr>
-    <td>Prevent hibernation deletion on PSP Go</td>
-    <td>Prevent user from deleting hibernation file.</td>
-</tr>
+
 <tr>
     <td>Hide MAC Address</td>
     <td>Hide MAC Address, will instead display base firmware, Model and Generation.</td>
@@ -84,8 +75,27 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Custom App</td>
     <td>Can boot your favorite <code>EBOOT.PBP</code> located in <code>ms0:/PSP/APP/</code></td>
 </tr>
+</table>
 
-
+<table>
+<tr>
+<tr>
+    <td colspan="2" style="text-align: center; font-weight: bold;">PSP Go Specific Settings</tr>
+</tr>
+    <th>Name</th>
+    <th>Description</th>
+<tr>
+    <td>Disable PSP Go Pause</td>
+    <td>Disables the pause game feature.</td>
+</tr>
+<tr>
+    <td>Prevent hibernation deletion on PSP Go</td>
+    <td>Prevent user from deleting hibernation file.</td>
+</tr>
+<tr>
+    <td>Old Plugins on PSP Go</td>
+    <td>Enables old plugins support on PSP Go (redirects ms0 to ef0)</td>
+</tr>
 </table>
 
 ### Game Section
