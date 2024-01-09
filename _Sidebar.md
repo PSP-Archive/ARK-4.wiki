@@ -25,6 +25,9 @@
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Legacy-Exploits">Legacy Exploits</a></li>
                     </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings">Custom Firmware Settings</a></li>
+                <ol>
+                   <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/settings">SETTINGS.TXT</a></li>
+                </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Launcher">Custom Launcher (ARK Menu)</a></li>
                 <ol>
                     <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Themes">Themes</a></li>
@@ -33,10 +36,7 @@
                 </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Recovery</a></li>
                 <ol>
-                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Classic Recovery Menu</a></li>
-                </ol>
-                <ol>
-                   <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/settings">SETTINGS.TXT</a></li>
+                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Classic-Recovery-Menu">Classic Recovery Menu</a></li>
                 </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Advanced-VSH-Menu">Advanced VSH Menu</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Plugins">Plugins</a></li>
