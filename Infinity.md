@@ -1,7 +1,7 @@
 <p>After you have ARK-4 launched and already running and want to not have to re-run ARK Loader ever reboot there (depending on your model) multiple ways to have a Permanent CFW.</p>
 <p><u><b>This method works on all PSP Models</b></u></p>
 
-<p style="color:#FF7F50;">If coming from another CFW it is <u><em>recommended</em></u> to use <a href="https://github.com/DaveeFTW/Chronoswitch/releases/tag/v7.0">Chronoswitch</a> to revert back to 6.60/6.61 OFW (Official Firmware) to simplify the process.</p>
+<p style="color:#FF7F50;">If coming from another CFW it is <u><em>recommended</em></u> to use <a href="https://github.com/TheZett/Chronoswitch/releases/tag/v7.2">Chronoswitch</a> to revert back to 6.60/6.61 OFW (Official Firmware) to simplify the process.</p>
 
 <h3><u>Prerequisites</u></h3>
 <ul><li>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-PSP">these</a> steps before proceding</li></ul
