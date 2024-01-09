@@ -27,9 +27,9 @@
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings">Custom Firmware Settings</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Launcher">Custom Launcher (ARK Menu)</a></li>
                 <ol>
-                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Theme-Creation">Themes</a></li>
+                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Themes">Themes</a></li>
                     <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Theme-Creation">Theme Creation</a></li>
-                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Theme-Creation">Other Launchers</a></li>
+                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Other-Launchers">Other Launchers</a></li>
                 </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Recovery</a></li>
                 <ol>
