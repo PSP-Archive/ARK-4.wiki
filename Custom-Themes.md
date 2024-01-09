@@ -5,72 +5,72 @@ You can install themes within Custom Launcher (and Recovery Menu). Just place th
 
 Theme: ARK_Revamped
 
-![ARK_Revamped](.github/wallpapers/ARK_Revamped.png "ARK_Revamped")
+![ARK_Revamped](.res/wallpapers/ARK_Revamped.png "ARK_Revamped")
 
 Theme: Red 
 
-![Red](.github/wallpapers/red.png "Red")
+![Red](.res/wallpapers/red.png "Red")
 
 Theme: Ubuntu 
 
-![Ubuntu](.github/wallpapers/Ubuntu.png "Ubuntu")
+![Ubuntu](.res/wallpapers/Ubuntu.png "Ubuntu")
 
 Theme: Peace Walker 
 
-![Peace Walker](.github/wallpapers/peacewalker.png "Peace Walker")
+![Peace Walker](.res/wallpapers/peacewalker.png "Peace Walker")
 
 Theme: Matrix
 
-![Matrix](.github/wallpapers/matrix.png "Matrix")
+![Matrix](.res/wallpapers/matrix.png "Matrix")
 
 Theme: Material Dark
 
-![Material Dark](.github/wallpapers/materialdark.png "Material Dark")
+![Material Dark](.res/wallpapers/materialdark.png "Material Dark")
 
 Theme: GX Classic
 
-![GX Classic](.github/wallpapers/gxclassic.png "GX Classic")
+![GX Classic](.res/wallpapers/gxclassic.png "GX Classic")
 
 Theme: Jurassic Park
 
-![Jurassic Park](.github/wallpapers/Jurassic_Park.png "Jurassic Park")
+![Jurassic Park](.res/wallpapers/Jurassic_Park.png "Jurassic Park")
 
 Theme: Classic
 
-![Classic](.github/wallpapers/classic.png "Classic")
+![Classic](.res/wallpapers/classic.png "Classic")
 
 Theme: Blue 2
 
-![Blue 2](.github/wallpapers/blue2.png "Blue 2")
+![Blue 2](.res/wallpapers/blue2.png "Blue 2")
 
 Theme: Blue
 
-![Blue](.github/wallpapers/blue.png "Blue")
+![Blue](.res/wallpapers/blue.png "Blue")
 
 Theme: Black
 
-![Black](.github/wallpapers/black.png "Black")
+![Black](.res/wallpapers/black.png "Black")
 
 Theme: BadgerOS_Sprunk
 
-![BadgerOS_Sprunk](.github/wallpapers/badgerOS_sprunk.png "BadgerOS_Sprunk")
+![BadgerOS_Sprunk](.res/wallpapers/badgerOS_sprunk.png "BadgerOS_Sprunk")
 
 Theme: BadgerOS
 
-![BadgerOS](.github/wallpapers/badgerOS.png "BadgerOS")
+![BadgerOS](.res/wallpapers/badgerOS.png "BadgerOS")
 
 Theme: CyanogenPSP
 
-![CyanogenPSP](.github/wallpapers/CyanogenPSP.png "CyanogenPSP")
+![CyanogenPSP](.res/wallpapers/CyanogenPSP.png "CyanogenPSP")
 
 Theme: Windows 7
 
-![Windows7](.github/wallpapers/Windows7.png "Windows7")
+![Windows7](.res/wallpapers/Windows7.png "Windows7")
 
 Theme: Windows XP
 
-![WindowsXP](.github/wallpapers/WindowsXP.png "WindowsXP")
+![WindowsXP](.res/wallpapers/WindowsXP.png "WindowsXP")
 
 Theme: Yokai
 
-![Yokai](.github/wallpapers/yokai.png "yokai")
+![Yokai](.res/wallpapers/yokai.png "yokai")
