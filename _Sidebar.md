@@ -24,12 +24,17 @@
                             </ol>
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Legacy-Exploits">Legacy Exploits</a></li>
                     </ol>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings">Custom Firmware Settings</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Launcher">Custom Launcher (ARK Menu)</a></li>
                 <ol>
+                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Theme-Creation">Themes</a></li>
                     <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Theme-Creation">Theme Creation</a></li>
+                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Theme-Creation">Other Launchers</a></li>
                 </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Recovery</a></li>
-                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings">Custom Firmware Settings</a></li>
+                <ol>
+                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recovery">Classic Recovery Menu</a></li>
+                </ol>
                 <ol>
                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/settings">SETTINGS.TXT</a></li>
                 </ol>
@@ -47,7 +52,7 @@
                 </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Contributions">Useful Tools</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Glossary">Glossary</a></li>
-                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Credits">Credits</a></li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Credits">History & Credits</a></li>
             </ol>
         </td>
     </tr>
