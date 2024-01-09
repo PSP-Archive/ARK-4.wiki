@@ -29,8 +29,7 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Boot into Custom Launcher (ARK Menu) instead of XMB.</td>
 </tr>
 
-<tr>
-    <td>Force Extra Memory</td>
+<tr> <td>Force Extra Memory</td>
     <td>Enables high memory on all models besides 1K.</td>
 </tr>
 <tr>
