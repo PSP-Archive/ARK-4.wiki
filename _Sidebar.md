@@ -39,9 +39,6 @@
                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/settings">SETTINGS.TXT</a></li>
                 </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Advanced-VSH-Menu">Advanced VSH Menu</a></li>
-                <ol>
-                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/VSHMenu-Flash">Installing VSH Menu to Flash</a></li>
-                </ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Plugins">Plugins</a></li>
                 <ol>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Recommended-Plugins">Recommended Plugins</a></li>
