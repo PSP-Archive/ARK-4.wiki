@@ -39,17 +39,31 @@
     
     1. Install Infinity.
 
-    2. Or if upgrading from a previous Infinity version press right onces Infinity loads and update Infinity to 2.0.5.
+    2. <b>If upgrading from a previous Infinity version press right (DPAD) onces Infinity loads and update Infinity to 2.0.5.</b>
 
-9. After your PSP reboots, rerun Infinity
+### Note: there is two ways to run Infinity if it crashes use the following.
 
-10. Click left on the DPAD
+#### ARK Loader before Infinity
+1. After your PSP reboots, run ARK Loader again.
 
-11. Go down to ARK-4 option and press X
+2. Once back on XMB rerun Infinity
 
-12. Press HOME and return to XMB
+3. If Infinity loads your good to continue to Step 9.
 
-13. Reboot your PSP afterward and verify you are still running ARK-4.
+#### Infinity from OFW
+1. After your PSP reboots, run Infinity.
+
+2. Once Infinity loads continue to Step 9.
+
+<br>
+
+9. Click left on the DPAD
+
+10. Go down to ARK-4 option and press X
+
+11. Press HOME and return to XMB
+
+12. Reboot your PSP afterward and verify you are still running ARK-4.
 
     1. Go to `Settings`
     
@@ -63,4 +77,4 @@
 # <img src="res/system_settings_infinity.bmp" alt="System Settings with Infinity"/>
 
 
-14. You now have permanent CFW. This will be persistence for ARK-4 updates so you can just update.
+13. You now have permanent CFW. This will be persistence for ARK-4 updates so you can just update.
