@@ -46,7 +46,7 @@
 #### ARK Loader before Infinity
 1. After your PSP reboots, run ARK Loader again.
 
-2. Once back on XMB rerun Infinity
+2. Once back on XMB rerun Infinity holding Start while it boots (Prevents Plugins from messing Infinity up)
 
 3. If Infinity loads your good to continue to Step 9.
 
