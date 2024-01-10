@@ -33,7 +33,7 @@
 
 ## FuSa SD PSP
 <p>FuSa SD is a plugin that allows you to play PSP games on any TV over any cables, all works at a full-screen aspect ratio.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/fusasd.7z">Download FusA SD Here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/fusasdmod.7z">Download FusA SD Here</a></p>
 
 ## Leda
 <p>Allows running various 1.50 homebrew (both user and kernel) directly from the XMB (or Launcher). Compatibility is not 100% but pretty close.</p>
