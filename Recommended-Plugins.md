@@ -7,6 +7,23 @@
 <p>NPloader (DLC loader) is a plugin that can directly read and load DLC (EDATA/PGD/SPRX) files in their decrypted form, so you don't need to reactivate your PSN account and/or switch between them while using your purchased DLC from different regions. Furthermore, it can read both decrypted/encrypted files. </p>
 <p><a href="https://dlhb.gamebrew.org/psphomebrew/nploader.rar">Download NPloader PSP Here</a>
 
+
+## NPloader mod
+<p>Allows direct reading and loading of DLC (EDATA/PGD/SPRX) files in either their encrypted or decrypted form, so you don't need to reactivate your account and/or switch between them while using your purchased DLC from different regions. You can mix decrypted/encrypted files without problem too, the plugin takes care of that.
+
+<b>Now you can place your DLC folders in a custom location.</b>
+</p>
+<p><a href="https://github.com/lusid1/nploader_mod/releases/tag/v1.0">Download NPloader mod Here</a>
+
+
+## Custom Home Mod PSP
+<p>CustomHOME, or Custom Home, is a plugin that makes Home menu more convenient, it replaces the classic Home menu for a menu with more functions and is developed by ABCanG (aka abcang1015).
+
+This was submitted to the PSP Genesis Competition 2011. 
+
+Custom Home MOD is a modification to the plugin CustomHome, originally developed by Abcang. This mod version is written by suloku and majority of the changes are attributed to optimization.</p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/customhomemod.7z">Download Custom Home Mod PSP Here</a></p>
+
 ## ScanLine PSP
 <p>This is a simple tool to create a scanline effect for PSP games and homebrew, giving it a retro arcade game aesthetic.</p>
 <p><a href="https://dlhb.gamebrew.org/psphomebrew/scanlinepsp.7z">Download ScanLine PSP Here</a></p>
