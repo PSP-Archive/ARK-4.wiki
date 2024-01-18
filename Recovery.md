@@ -6,7 +6,9 @@
 <p>
 This option allows you to boot up a Recovery App with settings and plugins completely disabled to prevent issues. You can use this app to change settings, plugins and use a file browser for various recovery operations.
 
-The Recovery App is installed on Memory Stick located at /PSP/SAVEDATA/ARK_01234/RECOVERY.PBP and can be changed to just about any homebrew in PBP format.
+By default ARK uses a classic text-based recovery menu, but it can optionally use any external app for recovery.
+
+The Recovery App can be installed on Memory Stick located at `/PSP/SAVEDATA/ARK_01234/RECOVERY.PBP` and it can be just about any homebrew in PBP format.
 
 To load into the Recovery App you must hold the R trigger while turning on the PSP console or running ARK Loader. You can also do the same when running any of the Bubbles on PS Vita, either Adrenaline or Standalone (except for ARK-X).
 </p>
@@ -14,7 +16,7 @@ To load into the Recovery App you must hold the R trigger while turning on the P
 ## Vanilla Mode
 
 <p>
-If the Recovery App is unavailable (i.e. Full Installations), or for a better/easier diagnostics, you can run ARK in Vanilla Mode, which temporarily disables settings and plugins when running ARK or booting any game.
+If the Recovery App is unavailable, or for a better/easier diagnostics, you can run ARK in Vanilla Mode, which temporarily disables settings and plugins when running ARK or booting any game.
 
 This will load the XMB as original as possible but you can still use features such as the VSH Menu or XMB Control (which will let you reconfigure all your settings and plugins), it also works for games.
 
