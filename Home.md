@@ -44,3 +44,8 @@
         <td>VSH Menu</td>
         <td>XMB/VSH</td>
     </tr>
+    <tr>
+        <td>L+R+Select</td>
+        <td>Force open VSH Menu</td>
+        <td>XMB/VSH</td>
+    </tr>
