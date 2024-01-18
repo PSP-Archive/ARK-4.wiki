@@ -20,6 +20,7 @@ Some of the features available in Advanced VSH Menu include:
 - Delete hibernation (PSP Go paused game).
 - Convert classic plugins to the new ARK format.
 - Boot Random ISO.
+- Hide entries using the `L` trigger, unhide all using `R` trigger.
 
 And more.
 
