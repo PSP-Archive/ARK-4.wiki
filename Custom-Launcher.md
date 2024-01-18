@@ -1,6 +1,8 @@
 #### Custom Launcher
 
 ARK comes prepacked with a very powerful launcher with a built-in file browser and highly customizable.
+It was primarily created for `PS Vita` standalone installations where the `XMB` is not available.
+It is however still very useful for `PSP` users, as it contains some important features that the `XMB` lacks.
 
 ![Launcher Game Menu](.res/screenshots/launcher_game_menu.png "Launcher Game Menu")
 
