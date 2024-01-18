@@ -71,8 +71,8 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Disables the Analog Stick.... yep.</td>
 </tr>
 <tr>
-    <td>Custom App</td>
-    <td>Can boot your favorite <code>EBOOT.PBP</code> located in <code>ms0:/PSP/APP/</code></td>
+    <td>QA Flags</td>
+    <td>Tricks the console into thinking it has the `QA Flags` enabled. This makes the `Debug` settings appear in the `XMB`. Though pretty much useless, it still looks cool.</td>
 </tr>
 </table>
 
