@@ -1,7 +1,4 @@
-When using a Full Installation on PSP and no Recovery App is available, ARK will load the Classic Recovery Menu from flash0, which includes `PRO Shell`, a minimalistic File Manager and Launcher.
-
-You can also force ARK to always use this Classic Recovery Menu by deleting the file `RECOVERY.PBP` from the `ARK_01234` savedata folder.
-
+When no external Recovery App is available, ARK will load the Classic Recovery Menu from flash0, which includes `PRO Shell`, a minimalistic File Manager and Launcher.
 
 ## Classic Recovery
 
