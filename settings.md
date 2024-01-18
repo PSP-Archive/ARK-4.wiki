@@ -24,7 +24,7 @@
  - `noled`: Turns off leds to save some power or not be so blinding at night.
  - `noumd`: Disables UMD Drive.
  - `noanalog`: Disables Analog Stick.
- - `customapp`: Displays Custom App on XMB to allow user to launch an EBOOT.PBP from `ms0:/PSP/APP/`
+ - `qaflags`: Allows the `Debug` settings to appear in the `XMB`.
 
 
 You can use the same runlevels as used in plugins to tell ARK when the settings take effect (all/always, umd, homebrew, game, pops, vsh).
