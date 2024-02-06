@@ -61,6 +61,9 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 ## PopsLoader V3 and V4i
 <p>Different PSP Firmware versions had different compatibility with PS1 games. Popsloader was created so you can load older versions of the PS1 emulator, which is necessary for some games to load or work properly.</p>
 <p>This plugin should be enabled for <code>pops</code> (aka <code>ps1</code>) mode.</p>
+
+<p>If using PopsLoader, it is recommneded to also install the <a href="https://github.com/ticky/cdda_enabler/releases/latest">CDDA Enabler</a> plugin.</p> 
+
 <p><a href="https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/popsloader/popsloader_v3.tar.gz">Download PopsLoader V3 Here</a></p> 
 <p><a href="https://archive.org/download/popsloader-v-4i/Popsloader_v4i.7z">Download PopsLoader V4i Here</a></p> 
 
@@ -112,12 +115,6 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>An important plugin these days of high capacity memory sticks that fit hundreds of games, way more than the PSP was supposed to handle with its limited memory. CGLite lets you organize your games in subfolders where you can more easily find them and have the XMB load them faster.</p>
 <p>This is an XMB only plugin, it does not apply to Custom Launcher.</p>
 <p><a href="https://github.com/ticky/game-categories-lite/releases/latest">Download Game Categories Lite Here</a></p> 
-
-
-## CDDA Enabler
-<p>The original versions of the PS1 emulator had support for CDDA (CD direct audio), used by some PS1 games. It was however disabled in later versions of the emulator (as CDDA tracks were converted to AT3 in official eboots). This plugin brings back CDDA functionality on newer PS1 emulator.</p>
-<p>This plugin is for PS1 games only and can be installed alongside PopsLoader.</p>
-<p><a href="https://github.com/ticky/cdda_enabler/releases/latest">Download CDDA Enabler Here</a></p> 
 
 ## PRO Online
 <p>An important plugin that brings back Online functionality to the PSP on many games.</p>
