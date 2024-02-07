@@ -1,4 +1,4 @@
-  PS1 Loader
+## PS1 Loader
 
 NOTE: this is the manual installation method, for an automatic and easier install use `FasterARK` instead: https://github.com/PSP-Archive/ARK-4/wiki/FasterARK
 
