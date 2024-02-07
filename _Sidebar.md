@@ -16,10 +16,11 @@
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Full-Flash-Installation">Full Flash Installation</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK">Time Machine and Despertar del Cementerio</a></li>
                             </ol>
-                        <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-Vita">Installation on Vita</a></li>
+                        <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-Vita">Installation on PS Vita</a></li>
                             <ol>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/FasterARK">Standalone via FasterARK</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/ChovySign">Standalone via ChovySign</a></li>
+                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/ARK%E2%80%90X-PS1-Loader">ARK-X PS1 Loader</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Adrenaline">Adrenaline</a></li>
                             </ol>
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Legacy-Exploits">Legacy Exploits</a></li>
