@@ -20,13 +20,7 @@
 
 4. Boot into ARK-4 (if not already)
 
-5. Press `Select`
-
-6. Either choice
-
-    1. You can choose and boot into `Custom Launcher` option
-
-    2. You can choose and boot into `Recovery Menu` option
+5. Go to `Extras` secion if your region has it. If not go to the`Game` section then choose and boot into `Custom Launcher`
 
 7. Press <code>&#9651;</code> this will show the drop down menu. 
 
