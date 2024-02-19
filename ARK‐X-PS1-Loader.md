@@ -1,4 +1,15 @@
-## PS1 Loader
+# PS1 Loader
+
+## Features
+
+Allow booting up custom `PS1` game images in `EBOOT.PBP` format, either `PSN` or `PSX2PSP`.
+Has limited plugin functionality, with `cwcheat` being the main working plugin. Other plugins might work but are untested.
+
+The main launcher is called `xMenu` and is heavily limited in functionality, being only capable of scanning `PS1` games and launching them, with bare minimum customization.
+
+It requires `taiHEN` plugins to run on later firmwares, though it can be chainloaded from a crafted `PS1` savedata on official firmware 3.20 or below.
+
+## Manual Install
 
 NOTE: this is the manual installation method, for an automatic and easier install use `FasterARK` instead: https://github.com/PSP-Archive/ARK-4/wiki/FasterARK
 
