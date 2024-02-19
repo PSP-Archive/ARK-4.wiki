@@ -5,7 +5,11 @@
 Allow booting up custom `PS1` game images in `EBOOT.PBP` format, either `PSN` or `PSX2PSP`.
 Has limited plugin functionality, with `cwcheat` being the main working plugin. Other plugins might work but are untested.
 
+![2024-02-19_21-16-21](https://github.com/PSP-Archive/ARK-4/assets/21104159/bac90cf8-92e1-4e43-ae7c-cf95cdfc8aa4)
+
 The main launcher is called `xMenu` and is heavily limited in functionality, being only capable of scanning `PS1` games and launching them, with bare minimum customization.
+
+![2024-02-19_21-16-55](https://github.com/PSP-Archive/ARK-4/assets/21104159/5e1b5943-e98d-44e6-ab71-9f5451b62817)
 
 It requires `taiHEN` plugins to run on later firmwares, though it can be chainloaded from a crafted `PS1` savedata on official firmware 3.20 or below.
 
