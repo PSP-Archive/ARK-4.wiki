@@ -48,6 +48,7 @@
                 <ol>
                     <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Updater">UPDATER.TXT</a></li>
                 </ol>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Development">Development</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Contributions">Useful Tools</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Glossary">Glossary</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Credits">History & Credits</a></li>
