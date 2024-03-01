@@ -25,6 +25,11 @@
         <td>Anytime (ARK-X)</td>
     </tr>
     <tr>
+        <td>L1+R1+Down+Start</td>
+        <td>Custom Launcher</td>
+        <td>Anytime (ARK-X VitaTV)</td>
+    </tr>
+    <tr>
         <td>HOME</td>
         <td>Boot OFW</td>
         <td>Reset/Power on</td>
