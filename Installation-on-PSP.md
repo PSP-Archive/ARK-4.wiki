@@ -33,3 +33,4 @@
 
 10. Once done loading it will boot into ARK-4. Congratulations you have ARK-4 running (semi-permanent), if you reboot your PSP you will have to relaunch ARK Loader to launch ARK-4 again. 
 
+<h6><b><em>Note: For permanent CFW, depending on your PSP Model you can choose to install <a href="https://github.com/PSP-Archive/ARK-4/wiki/Infinity">Infinity 2.0.5</a> or <a href="https://github.com/PSP-Archive/ARK-4/wiki/cIPL">cIPL</a>. It is recommended to also do the <a href="https://github.com/PSP-Archive/ARK-4/wiki/Full-Flash-Installation">Full Flash Installation</a> on 1K,2K and 3K devices.</em></b></h6>
