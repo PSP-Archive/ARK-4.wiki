@@ -1,6 +1,7 @@
 ## CXMB
 <p>One of the most important plugins for customization. With this plugin you can install custom XMB themes made by the community.</p>
 <p>It can only be installed on the XMB, it doesn't work on Custom Launcher (which uses its own separate themes).</p>
+<p>This plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
 <p><a href="https://dlhb.gamebrew.org/psphomebrew/cxmbuniversal.7z">Download CXMB Here</a></p> 
 
 ## NPloader PSP
