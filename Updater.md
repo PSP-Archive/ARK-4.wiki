@@ -3,13 +3,13 @@
 <p><em><b>NOTE:</b></em> There are a few locations depending on install type of where this file will be located.</p>
 
 
-    1. Normal install: <code>/PSP/SAVEDATA/ARK_01234/UPDATER.TXT</code>
+1. Normal install: <code>/PSP/SAVEDATA/ARK_01234/UPDATER.TXT</code>
 
 
-    2. Full Installation: <code>flash1:/UPDATER.TXT</code> 
+2. Full Installation: <code>flash1:/UPDATER.TXT</code> 
 
 
-    3. Time Machine installation: <code>ms0:/TM/DCARK/ARK_01234/UPDATER.TXT</code> 
+3. Time Machine installation: <code>ms0:/TM/DCARK/ARK_01234/UPDATER.TXT</code> 
 
 
 ## Stable Updates
