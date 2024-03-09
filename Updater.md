@@ -22,6 +22,6 @@
 <p>The Official Server is <a href="http://ark-4.ddns.net/test">http://ark-4.ddns.net/test</a>.</p>
 
 <p>It will always update to the latest pre-release.</p>
-
+This server will always report a new update even if there isn't one.
 
 
