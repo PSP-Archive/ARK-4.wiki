@@ -2,16 +2,15 @@
 
 <p><em><b>NOTE:</b></em> There are a few locations depending on install type of where this file will be located.</p>
 
-1. <b>PSP</b>
 
-    1. Normal install : <code>??0:/PSP/SAVEDATA/ARK_01234/UPDATER.TXT</code>(`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
+    1. Normal install: <code>/PSP/SAVEDATA/ARK_01234/UPDATER.TXT</code>
 
 
-    2. Full Installation install : <code>flash1:/UPDATER.TXT</code> 
+    2. Full Installation: <code>flash1:/UPDATER.TXT</code> 
 
-2. <b>Vita</b>
 
-    1. `ux0:pspemu/PSP/SAVEDATA/ARK_01234/UPDATER.TXT`
+    3. Time Machine installation: <code>ms0:/TM/DCARK/ARK_01234/UPDATER.TXT</code> 
+
 
 ## Stable Updates
 
@@ -22,7 +21,7 @@
 
 <p>The Official Server is <a href="http://ark-4.ddns.net/test">http://ark-4.ddns.net/test</a>.</p>
 
-<p>This makes is alway going to say there is a new release to do the version check.</p>
+<p>It will always update to the latest pre-release.</p>
 
 
 
