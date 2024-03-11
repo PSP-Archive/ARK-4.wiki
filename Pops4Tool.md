@@ -4,6 +4,11 @@ The PS1 emulator for PSP (`pops`) is not available in neither `Testing Tool` nor
 
 With `Pops4Tool` you can re-enable `PS1` functionality on these firmwares, in combination with `Popsloader`, you can play `PS1` games on these devices.
 
+## Requirements
+- Requires latest `ARK`.
+- Requires `PopsLoader` plugin (`V3` or `V4i`).
+- Recommended `CDDA Enabler` plugin.
+
 ## Installation via USB Device
 
 - Open `Advanced VSH Menu`, set `USB Device` to `Flash0` and disable `USB Readonly`.
