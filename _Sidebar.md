@@ -15,6 +15,7 @@
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/cIPL">Permanent CFW (cIPL)</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Full-Flash-Installation">Full Flash Installation</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK">Time Machine and Despertar del Cementerio</a></li>
+                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Pops4Tool">Pops4Tool</a></li>
                             </ol>
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-Vita">Installation on PS Vita</a></li>
                             <ol>
