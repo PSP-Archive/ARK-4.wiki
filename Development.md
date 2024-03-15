@@ -24,7 +24,7 @@
 
 
 ## Extra Custom Firmware Modules
-- `idsRegeneration`: used by `Despertar del Cementerio` to restoge `idStorage`. Also used by `PSP` compat layer to change `UMD` keys for region free playback.
+- `idsRegeneration`: used by `Despertar del Cementerio` to restore `idStorage`. Also used by `PSP` compat layer to change `UMD` keys for region free playback.
 - `IPL Update`: used by `cIPL` installer to flash custom IPL.
 - `Kbooti Update`: used by `cIPL` installer to flash custom IPL on DevKits.
 - `kpspident`: used by `cIPL` installer to identify features of the `PSP` system its running on.
