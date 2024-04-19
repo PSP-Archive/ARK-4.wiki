@@ -2,7 +2,6 @@
 
 <img src=".res/DC-ARK-Maker.png" alt="DC-ARK-Maker" width="300" style="margin-left: 5%;"/>
 
-
 #### Prerequisites 
 
 1. Download [ARK-4]('https://github.com/PSP-Archive/ARK-4/releases/latest')
