@@ -16,7 +16,7 @@
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Full-Flash-Installation">Full Flash Installation</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK">Time Machine and Despertar del Cementerio</a></li>
                                     <ol>
-                                        <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker.md">DC-ARK-Maker (MagicMemoryCreator)</a></li>
+                                        <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker">DC-ARK-Maker (MagicMemoryCreator)</a></li>
                                     </ol>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Pops4Tool">Pops4Tool</a></li>
                             </ol>
