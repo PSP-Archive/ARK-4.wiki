@@ -11,7 +11,7 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 <h3><u>Prerequisites</u></h3>
 
- 1. This method only works for non-GO models. For GO models (05g) use [DC-ARK-Maker]("https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker")
+ 1. This method only works for non-GO models. For GO models (05g) use <a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker">DC-ARK-Maker</a>
 
  2. You have to already be running <b>any</b> CFW to install DC-ARK.
 
