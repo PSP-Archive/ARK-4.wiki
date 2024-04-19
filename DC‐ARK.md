@@ -11,9 +11,11 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 <h3><u>Prerequisites</u></h3>
 
- 1. You have to already be running <b>any</b> CFW to install DC-ARK.
+ 1. This method only works for non-GO models. For GO models (05g) use [DC-ARK-Maker]("https://github.com/PSP-Archive/ARK-4/wiki/DC-ARK-Maker")
 
- 2. You have to have a compatible PSP for either a `Pandora` or `Baryon Sweeper` method.
+ 2. You have to already be running <b>any</b> CFW to install DC-ARK.
+
+ 3. You have to have a `Pandora battery` or `Baryon Sweeper` to use this.
 
 
 <h3><u>Setup & Install</u></h3>
@@ -59,5 +61,5 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 13. On compatible models, use the `Advanced VSH Menu` setting `Convert Battery` to create a `Pandora` battery.
 
-14. Using either a `Pandora` or an `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio` using the button combo you choose at the end of the Installation process.
+14. Using either a `Pandora` or an `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio`.
 
