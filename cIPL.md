@@ -43,6 +43,6 @@ New mechanism is the "reset exploit" but as a side effect the pre-ipl is unmappe
 
     4. `System Software` should report `ARK 4.20.XX cIPL`
 
-# <img src="res/system_settings.png" alt="System Settings"/>
+# <img src=".res/system_settings.bmp" alt="System Settings"/>
 
 

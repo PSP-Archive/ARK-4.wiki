@@ -74,7 +74,7 @@
     4. `System Software` should report <code>ARK 4.20.XX Infinity&#8734;</code>
 
 
-# <img src="res/system_settings_infinity.bmp" alt="System Settings with Infinity"/>
+# <img src=".res/system_settings_infinity.bmp" alt="System Settings with Infinity"/>
 
 
 13. You now have permanent CFW. This will be persistence for ARK-4 updates so you can just update.

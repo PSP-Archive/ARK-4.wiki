@@ -32,7 +32,7 @@
 
 11. You will get a menu that looks like this:
 
-<img src="res/Custom_Launcher_Install_Plugin.png" alt="Custom Launcher Install Plugin" />
+<img src=".res/Custom_Launcher_Install_Plugin.png" alt="Custom Launcher Install Plugin" />
 
 12. Depending on your plugin choose what section it applies to.
 
@@ -49,13 +49,13 @@
 
 2. A menu will populate like this.
 
-<img src="res/plugins/arkMenu/view_options.bmp" />
+<img src=".res/plugins/arkMenu/view_options.bmp" />
 
 3. Select `View info`
 
 4. Should display something like this.
 
-<img src="res/plugins/arkMenu/game_id.bmp" />
+<img src=".res/plugins/arkMenu/game_id.bmp" />
 
 5. Select `Game ID` with your corresponding accept button.
 
@@ -65,19 +65,19 @@
 
 8. Select the plugin you should see a menu like this.
 
-<img src="res/plugins/arkMenu/game_id_plugin.bmp" />
+<img src=".res/plugins/arkMenu/game_id_plugin.bmp" />
 
 9. Go down to `<GAME ID>` and select it.
 
 10. The OSK should have the Game ID already in the text area.
 
-<img src="res/plugins/arkMenu/psp_game_id_keyboard.bmp" />
+<img src=".res/plugins/arkMenu/psp_game_id_keyboard.bmp" />
 
 11. Press `Start` to accept the GAME ID
 
 12. It will ask where to put your new plugin choice.
 
-<img src="res/plugins/arkMenu/plugin_install_path.bmp" />
+<img src=".res/plugins/arkMenu/plugin_install_path.bmp" />
 
 13. Choose when path is your default location. Generally /SEPLUGINS/.
 
