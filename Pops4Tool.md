@@ -4,6 +4,8 @@ The PS1 emulator for PSP (`pops`) is not available in neither `Testing Tool` nor
 
 Using `Pops4Tool`, in combination with `Popsloader`, you can re-enable `PS1` functionality on these firmwares.
 
+Note: it is however recommended to install and boot DC-ARK on these models, as it will allow you to boot retail 6.61 CFW from memory stick, which will in turn give you full pops compatibility.
+
 ## Requirements
 - Requires latest `ARK`.
 - Requires `PopsLoader` plugin (`V3` or `V4i`).
