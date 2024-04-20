@@ -50,6 +50,11 @@
         <td>Reset/Power on</td>
     </tr>
     <tr>
+        <td>L</td>
+        <td>Boot DC-ARK</td>
+        <td>Reset/Power on (PSP with new cIPL)</td>
+    </tr>
+    <tr>
         <td>Select</td>
         <td>VSH Menu</td>
         <td>XMB/VSH</td>
