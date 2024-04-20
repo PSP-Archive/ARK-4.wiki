@@ -19,11 +19,11 @@
 
 4. Depending on your OS this command may change:
 
-    1. Windows users typically will want `python.exe -m pip install requirements.txt`
+    1. Windows users typically will want `python.exe -m pip install -r requirements.txt`
     
         1. in some cases I have also seen `py` or even `python3.exe` depends on how python was installed
 
-    2. Linux/MacOS users will use `python3 -m pip install requirements.txt`
+    2. Linux/MacOS users will use `python3 -m pip install -r requirements.txt`
 
 5. Ideally it is **highly recommended** to format your memory stick on a PSP/PC to have a clean device to work with. 
 
