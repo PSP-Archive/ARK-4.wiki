@@ -4,7 +4,7 @@
 
 #### Prerequisites 
 
-1. Download [ARK-4]('https://github.com/PSP-Archive/ARK-4/releases/latest')
+1. Download <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">ARK-4</a>
 
 2. **If you have multiple adapters in your PC please unplug all but 1 to use for this.**
 
