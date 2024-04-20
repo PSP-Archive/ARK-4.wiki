@@ -1,4 +1,4 @@
-<p>ARK_cIPL: Works on 1g, 2g, 3g models (1K, 2K and early 3K), Testing Tool Firmware, DTP-T1000 devkit models<br>
+<p>ARK_cIPL: Works on every retail model (1K, 2K, 3K, Go and Street), testkits/CEX2DEX with 6.60 Testing Tool Firmware, and DTP-T1000 devkit models on 6.60 Development Tool Firmware<br>
 
 <p><b>What is cIPL?</b>
 <br />
