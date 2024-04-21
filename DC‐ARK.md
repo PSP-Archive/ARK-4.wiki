@@ -11,11 +11,9 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 <h3><u>Prerequisites</u></h3>
 
- 1. This method only works for non-GO models. For GO models (05g) use <a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker">DC-ARK-Maker</a>
+ 1. You have to already be running <b>any</b> CFW to install DC-ARK.
 
- 2. You have to already be running <b>any</b> CFW to install DC-ARK.
-
- 3. You have to have a `Pandora battery` or `Baryon Sweeper` to use this.
+ 2. You have to have a `Pandora battery` or `Baryon Sweeper` to use this.
 
 
 <h3><u>Setup & Install</u></h3>
