@@ -31,16 +31,17 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 2. Open ARK4.zip unless already opened.
 
 3. Download [Sony PSP Update 6.61](http://du01.psp.update.playstation.org/update/psp/image/us/2014_1212_6be8878f475ac5b1a499b95ab2f7d301/EBOOT.PBP)
-<!--
+
     1. PSP GO users Download [Sony PSP Update 6.61](http://du01.psp.update.playstation.org/update/psp/image2/us/2014_1212_fd0f7d0798b4f6e6d32ef95836740527/EBOOT.PBP) here.
--->
 
 
 4. Rename it to `661.PBP`
 
+    1. PSP GO users rename it to `661GO.PBP`
+
 5. Connect PSP to PC
 
-6. Put the `661.PBP` on the root of the Memory Stick.
+6. Put the `661.PBP` or `661GO.PBP` on the root of the Memory Stick.
 <!--
 7. Extract `DC-ARK` from within the PSP folder of ARK4.zip to `??:/PSP/GAME/` (`??` means depending on if you are using a PSP GO `ef0` or any other model `ms0`)
 -->
