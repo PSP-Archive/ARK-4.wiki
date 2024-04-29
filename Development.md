@@ -43,9 +43,11 @@
 
 
 ## Loaders
-- `Live`: relies on priviledge escalation via exploits to load Custom Firmware from Official Firmware. Does not do any permanent changes to the system.
+- `Live`: relies on priviledge escalation via exploits to load Custom Firmware from Official Firmware. Does not do any permanent changes to the system. Needs to be combined with a binloader (i.e. signed EBOOT.PBP or savedata exploit).
+- `Signed Loader`: a specially crafted `EBOOT.PBP` for PSP that can load ARK Live.
 - `Vita Bubble`: specially crafted files for PS Vita that allows loading ARK directly from Live Area.
 - `FinalSpeed`: an installer for ARK Live on PSP that allows booting up ARK from the Extras section in the XMB. Based on DarkSpeed and LightSpeed for PRO and ME respectively.
+- `Savedata Exploits`: an obsolete method; you can load ARK using handcrafted savedata in exploitable games.
 - `Infinity`: a perma-patch exploit for 6.60 firmware that works on every PSP model.
 - `Classic cIPL`: the original Custom IPL for Pandora-compatible models.
 - `New IPL`: a new implementation of the Custom IPL making use the reset and double xor exploits.
