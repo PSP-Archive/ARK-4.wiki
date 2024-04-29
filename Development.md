@@ -5,7 +5,7 @@
 - `LCFW`: Live Custom Firmware. Custom Firwmare that does not persist after a cold reboot.
 - `eCFW`: Emulator Custom Firmware. Custom Firmware for the Vita's PSP Emulator.
 - `ePSP`: Original, unpatched, PSP Emulator for Vita.
-- `ePSX`: Original, unpatched, PSP Emulator for Vita in POPS mode.
+- `ePSX`: Original, unpatched, PSP Emulator for Vita in POPS mode (PS1 Emulator).
 - `vPSP`: Adrenaline-patched PSP Emulator for Vita.
 - `cIPL`: Custom IPL for PSP. Allows the Custom Firmware to be loaded on bootup along with the original fiwmare.
 - `Perma-Patch`: an exploit that can be executed during the boot-up sequence of the console, allowing to reboot into an `LCFW` immediately, essentially achieving the same as `cIPL` but generally slower to execute.
@@ -15,7 +15,7 @@
 ## Core Custom Firmware Modules
 
 - `SystemControl`: the heart of the Custom Fiwmare. Provides patches for unsigned code execution and the API that serves the rest of the CFW.
-- `Compat Layer`: a module that extends and fixes CFW functionality to add specific compatibility. Core compat modules are `psp`, `vita`, `vitapops` and `pentazemin`. Other compat layers exist such as `tmctrl` (from `Time Machine`) and `popscore` (from `PopsLoader`).
+- `Compat Layer`: a module that extends and fixes CFW functionality to add specific compatibility. Core compat modules are `psp`, `vita`, `vitapops` and `pentazemin`. Other compat layers exist from external tools such as `InfinityControl` (from `Infinity 2` perma-patch), `TMControl` (from `Time Machine`) and `PopsCore` (from `PopsLoader`).
 - `VshControl`: module that handles the main patches for `VSH` (XMB) to allow booting homebrew and ISO files.
 - `Stargate`: module that handles anti-CFW protection in games, also fixes bugs in some games.
 - `Inferno`: the custom ISO driver with support for compressed formats.
