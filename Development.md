@@ -48,4 +48,4 @@
 - `Classic cIPL`: the original Custom IPL for Pandora-compatible models.
 - `New IPL`: a new implementation of the Custom IPL making use the reset and double xor exploits.
 - `Despertar del Cementerio`/`Time Machine`: allows booting the entire firmware (CFW included) directly from Memory Stick.
-- `Payloadex/Rebootex`: not a loader in itself, but a crucial part of most loaders. Handles the actual injection of the CFW in the re/boot process. Payloadex is used by cIPL, while Rebootex is used by both Live loaders and the compat layer. Infinity does not use it.
+- `Payloadex/Rebootex`: not a loader in itself, but a crucial part of most loaders. Handles the actual injection of the CFW in the re/boot process. Payloadex is used by cIPL, while Rebootex is used by Live loaders and the compat layer during a reboot. Infinity does not use it as it contains its own.
