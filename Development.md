@@ -36,7 +36,7 @@
 
 ## Menus
 - `arkMenu`: the main Custom Launcher, used on PS Vita as a replacement of the XMB in its absense or on PSP as an extension to the XMB.
-- `Recovery`: extremely simplistic menu that can be used to recovery the system from soft-bricks and bad configurations.
+- `Recovery`: extremely simplistic menu that can be used to recover the system from soft-bricks (i.e. bad CFW or plugin configuration).
 - `VSH Menu`: simple menu for the XMB that adds some extra functions.
 - `xMenu`: a Custom Launcher made specifically for PS1 games. Used on VitaPops (ARK-X).
 
