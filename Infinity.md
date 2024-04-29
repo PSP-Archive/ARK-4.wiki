@@ -1,3 +1,10 @@
+`IMPORTANT NOTE`: Infinity has been deprecated in favor of `cIPL` (https://github.com/PSP-Archive/ARK-4/wiki/cIPL).
+
+<br>
+<br>
+<br>
+<br>
+
 <p>After you have ARK-4 launched and already running and want to not have to re-run ARK Loader ever reboot there (depending on your model) multiple ways to have a Permanent CFW.</p>
 <p><u><b>This method works on all PSP Models</b></u></p>
 
