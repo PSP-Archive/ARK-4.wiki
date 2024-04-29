@@ -1,5 +1,6 @@
 ## Terminology
 
+- `OFW`: Official Firmware. The stock (unmodified) firmware of the PSP. Latest on PSP was `6.61`, though the firmware in Vita's PSP Emulator kept being updated beyond that.
 - `HEN`: Hombrew Enabler. Allows for unsigned homebrew to be run.
 - `CFW`: Custom Firmware. Extends the functionality of the original firmware.
 - `LCFW`: Live Custom Firmware. Custom Firwmare that does not persist after a cold reboot.
@@ -44,7 +45,7 @@
 
 ## Loaders
 - `Live`: relies on priviledge escalation via exploits to load Custom Firmware from Official Firmware. Does not do any permanent changes to the system. Needs to be combined with a binloader (i.e. signed EBOOT.PBP or savedata exploit).
-- `Signed Loader`: a specially crafted `EBOOT.PBP` for PSP that can load ARK Live.
+- `Signed Loader`: a specially crafted `EBOOT.PBP` for PSP that can load ARK Live on OFW.
 - `Vita Bubble`: specially crafted files for PS Vita that allows loading ARK directly from Live Area.
 - `FinalSpeed`: an installer for ARK Live on PSP that allows booting up ARK from the Extras section in the XMB. Based on DarkSpeed and LightSpeed for PRO and ME respectively.
 - `Savedata Exploits`: an obsolete method; you can load ARK using handcrafted savedata in exploitable games.
