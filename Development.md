@@ -44,6 +44,8 @@
 
 ## Loaders
 - `Live`: relies on priviledge escalation via exploits to load Custom Firmware from Official Firmware. Does not do any permanent changes to the system.
+- `Vita Bubble`: specially crafted files for PS Vita that allows loading ARK directly from Live Area.
+- `FinalSpeed`: an installer for ARK Live on PSP that allows booting up ARK from the Extras section in the XMB. Based on DarkSpeed and LightSpeed for PRO and ME respectively.
 - `Infinity`: a perma-patch exploit for 6.60 firmware that works on every PSP model.
 - `Classic cIPL`: the original Custom IPL for Pandora-compatible models.
 - `New IPL`: a new implementation of the Custom IPL making use the reset and double xor exploits.
