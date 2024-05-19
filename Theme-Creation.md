@@ -4,6 +4,8 @@ Prerequisites:
 
 * [Script to create THEME.ARK](https://github.com/PSP-Archive/ARK-4/blob/main/extras/menus/arkMenu/pkg.py)
 
+* <b>NOTE: Filenames/ext are case sensitive</b>
+
 <em><b>Note: If you are using Windows make sure you have show file extentions enabled</b></em>
 
 <b>Files needed</b>: Can be copied from another theme.
