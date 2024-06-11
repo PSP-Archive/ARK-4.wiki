@@ -5,12 +5,16 @@
         <th>Full Names</th>
     <tr>
     <tr>
+        <td>OFW</td>
+        <td>Official Firmware</td>
+    </tr>
+    <tr>
         <td>CFW</td>
         <td>Custom Firmware</td>
     </tr>
     <tr>
         <td>LCFW</td>
-        <td>Light Custom Firmware</td>
+        <td>Live Custom Firmware</td>
     </tr>
     <tr>
         <td>HEN</td>
@@ -26,15 +30,15 @@
     </tr>
     <tr>
         <td>pspemu</td>
-        <td>PlayStation Portable Emulation</td>
+        <td>PlayStation Portable Emulator (PS Vita)</td>
     </tr>
     <tr>
-        <td>ECFW (eCFW)</td>
+        <td>ECFW (eCFW, CEF)</td>
         <td>Custom Firmware for Vita's pspemu</td>
     </tr>
     <tr>
         <td>POPS</td>
-        <td>PlayStation One Portable Station</td>
+        <td>PlayStation One Portable Station (PS1 emulator for PSP/Vita)</td>
     </tr>
     <tr>
         <td>UMD</td>
