@@ -1,18 +1,3 @@
-## Terminology
-
-- `OFW`: Official Firmware. The stock (unmodified) firmware of the PSP. Latest on PSP was `6.61`, though the firmware in Vita's PSP Emulator kept being updated beyond that.
-- `HEN`: Hombrew Enabler. Allows for unsigned homebrew to be run.
-- `CFW`: Custom Firmware. Extends the functionality of the original firmware.
-- `LCFW`: Live Custom Firmware. Custom Firwmare that does not persist after a cold reboot.
-- `eCFW`: Emulator Custom Firmware. Custom Firmware for the Vita's PSP Emulator.
-- `ePSP`: Original, unpatched, PSP Emulator for Vita.
-- `ePSX`: Original, unpatched, PSP Emulator for Vita in POPS mode (PS1 Emulator).
-- `vPSP`: Adrenaline-patched PSP Emulator for Vita.
-- `cIPL`: Custom IPL for PSP. Allows the Custom Firmware to be loaded on bootup along with the original fiwmare.
-- `Perma-Patch`: an exploit that can be executed during the boot-up sequence of the console, allowing to reboot into an `LCFW` immediately, essentially achieving the same as `cIPL` but generally slower to execute.
-
-
-
 ## Core Custom Firmware Modules
 
 - `SystemControl`: the heart of the Custom Fiwmare. Provides patches for unsigned code execution and the API that serves the rest of the CFW.
