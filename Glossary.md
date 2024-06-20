@@ -84,3 +84,8 @@
         <td>QCMA</td>
         <td>Qt Content Manager Assistant</td>
     </tr>
+    <tr>
+        <td>??0</td>
+        <td>question marks could mean <code>ms</code> or <code>ef</code> depending on PSP model.</td>
+    </tr>
+</table>
