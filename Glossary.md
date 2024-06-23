@@ -21,6 +21,10 @@
         <td>Hombrew Enabler</td>
     </tr>
     <tr>
+        <td>CL</td>
+        <td>Custom Launcher</td>
+    </tr>
+    <tr>
         <td>IPL</td>
         <td>Initial Program Loader</td>
     </tr>
