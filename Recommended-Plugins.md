@@ -23,11 +23,11 @@
 This was submitted to the PSP Genesis Competition 2011. 
 
 Custom Home MOD is a modification to the plugin CustomHome, originally developed by Abcang. This mod version is written by suloku and majority of the changes are attributed to optimization.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/customhomemod.7z">Download Custom Home Mod PSP Here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/customhome_1.3.7.zip">Download Custom Home Mod PSP Here</a></p>
 
 ## ScanLine PSP
 <p>This is a simple tool to create a scanline effect for PSP games and homebrew, giving it a retro arcade game aesthetic.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/scanlinepsp.7z">Download ScanLine PSP Here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/scanline.zip">Download ScanLine PSP Here</a></p>
 
 ## npdrm_free
 <p>A PSP/ePSP plugin to run official NPDRM PS1/PSP content without need of a valid .rif license or act.dat.</p>
@@ -35,23 +35,23 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 
 ## PRXshot PSP
 <p>Prxshot is a screenshot plugin that doesn't need to pause the game to take the capture (useful for online gaming) and classifies the images by games using their names and icons.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/prxshot.7z">Download PRXshot PSP Here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/prxshot_0.4.0.zip">Download PRXshot PSP Here</a></p>
 
 ## PSPconsole MOD
 <p>PSPconsole is a multipurpose plugin that you can access directly on the XMB menu. It allows you to manage files, sort games/homebrew, calculator, alarm clock, play some minigames and a few other things.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/pspconsolemod.7z">Download PSPconsole Mod PSP Here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/pspconsole_v1.7neo_6xx.zip">Download PSPconsole Mod PSP Here</a></p>
 
 ## TempAR PSP
 <p>TempAR is a complete rewrite of the popular PSP cheat device NitePR/MKULTRA, with additional features and improvements created by raing3.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/tempar.rar">Download TempAR PSP here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/tempar_163.rar">Download TempAR PSP here</a></p>
 
 ## ISOChanger
 <p>ISO Change is a plugin that is able to switch between emulated UMDs and ISO image files. It can be used for games utilizing multiple UMDs, without changing discs.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/isochange.rar">Download ISOChanger Here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/isochange_v0.3.zip">Download ISOChanger Here</a></p>
 
-## FuSa SD PSP
+## FuSa SD mod PSP
 <p>FuSa SD is a plugin that allows you to play PSP games on any TV over any cables, all works at a full-screen aspect ratio.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/fusasdmod.7z">Download FusA SD Here</a></p>
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/fusa_sd_for_63X.zip">Download FusA SD Here</a></p>
 
 ## Leda
 <p>Allows running various 1.50 homebrew (both user and kernel) directly from the XMB (or Launcher). Compatibility is not 100% but pretty close.</p>
@@ -71,7 +71,7 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 ## Custom Firmware Extender
 <p>An excellent plugin that enhances the capabilities of ARK, giving you access to an in-game menu with many important tools built-in.</p>
 <p>Can be enabled on XMB and PSP games.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/customfirmwareextender.7z">Download Custom Firmware Extender Here</a></p> 
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/custom_firmware_extender_3.1.zip">Download Custom Firmware Extender Here</a></p> 
 
 ## PSPLink
 <p>Most important plugin for developers. PSPLink makes debugging of your plugins and homebrews much easier.</p>
@@ -84,8 +84,8 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>There exists a classic and a remastered version, we recommend the remastered version as it is more stable, has less bugs and new interesting cheats. You can install both but you can only have one enabled at a time.</p>
 <p>It is recommended to enable these plugins only on the specific GTA games where you'll be loading them using ARK's per-game plugins configuration.</p>
 <p>If you have cwcheat also installed and enabled, it is recommended to have it disabled for the specific GTA games that you'll be using with cheat device, you can use ARK's per-game plugins configuration.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/lcscheatdevice.rar">Download GTA LCS cheatdevice Here</a></p> 
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/vcscheatdevice.rar">Download GTA VCS cheatdevice Here</a></p> 
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/lcs_cheatdevice_v1.0g.zip">Download GTA LCS cheatdevice Here</a></p> 
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/gtavcscheatdevice.rar">Download GTA VCS cheatdevice Here</a></p> 
 <p><a href="https://github.com/Freakler/CheatDeviceRemastered/releases/latest">Download CheatDeviceRemastered Here</a></p> 
 
 ## CWCheat
@@ -98,7 +98,7 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>Implements the use of savestates on PSP. Lets you save your game at any point and go back to it whenever.</p>
 <p>Does not work on 1K models due to less RAM.</p>
 <p>Can be enabled for all games and homebrew.</p>
-<p><a href="https://www.gamebrew.org/wiki/PSPStates_Menu_Pict_Mod_PSP">Download PSPStates Kai Here</a></p> 
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/pspstates_menu_pict_mod_v0.6-lman.rar">Download PSPStates Kai Here</a></p> 
 
 ## XMB Item Hider v1.3fix
 <p>A highly configurable plugin that lets you customize the items loaded and displayed by the XMB.</p>
@@ -109,8 +109,8 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 ## DayViewer
 <p>Lets you display (and customize) information on the XMB such as date and time, battery percentage and other.</p>
 <p>The original plugin is for XMB only, but another plugin called dayviewer_game was made for games.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/dayviewer.7z">Download DayViewer Here</a></p> 
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/dayviewerforgame.7z">Download DayViewer_For Game Here</a></p> 
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/dayviewer_v7.zip">Download DayViewer Here</a></p> 
+<p><a href="https://dlhb.gamebrew.org/psphomebrew/dayviewerforgame.7z?k33p0fil35">Download DayViewer_For Game Here</a></p> 
 
 ## Game Categories Lite
 <p>An important plugin these days of high capacity memory sticks that fit hundreds of games, way more than the PSP was supposed to handle with its limited memory. CGLite lets you organize your games in subfolders where you can more easily find them and have the XMB load them faster.</p>
