@@ -2,7 +2,7 @@
 <p>One of the most important plugins for customization. With this plugin you can install custom XMB themes made by the community.</p>
 <p>It can only be installed on the XMB, it doesn't work on Custom Launcher (which uses its own separate themes).</p>
 <p>This plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/cxmbuniversal.7z">Download CXMB Here</a></p> 
+<p><a href="https://archive.org/details/cxmbuniversal.7z">Download CXMB Here</a></p> 
 
 ## NPloader PSP
 <p>NPloader (DLC loader) is a plugin that can directly read and load DLC (EDATA/PGD/SPRX) files in their decrypted form, so you don't need to reactivate your PSN account and/or switch between them while using your purchased DLC from different regions. Furthermore, it can read both decrypted/encrypted files. </p>
@@ -132,4 +132,4 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 ## ZeroVSH Patcher
 <p>A very powerful plugin that allows unlocking certain XMB features, most noticeable is being able to use PSP Go clock and calendar on non-Go models.</p>
 <p>Can only be enabled on XMB, does not work on Custom Launcher.</p>
-<p><a href="https://github.com/NightStar3/zerovsh-patcher/releases">Download ZeroVSH Patcher Here</a></p> 
+<p><a href="https://github.com/NightStar3/zerovsh-patcher/releases">Download ZeroVSH Patcher Here</a></p>
