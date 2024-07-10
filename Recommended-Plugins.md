@@ -6,7 +6,7 @@
 
 ## NPloader PSP
 <p>NPloader (DLC loader) is a plugin that can directly read and load DLC (EDATA/PGD/SPRX) files in their decrypted form, so you don't need to reactivate your PSN account and/or switch between them while using your purchased DLC from different regions. Furthermore, it can read both decrypted/encrypted files. </p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/nploader.rar">Download NPloader PSP Here</a>
+<p><a href="https://archive.org/download/nploader/nploader.rar">Download NPloader PSP Here</a>
 
 
 ## NPloader mod
