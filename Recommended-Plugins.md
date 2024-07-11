@@ -2,7 +2,7 @@
 <p>One of the most important plugins for customization. With this plugin you can install custom XMB themes made by the community.</p>
 <p>It can only be installed on the XMB, it doesn't work on Custom Launcher (which uses its own separate themes).</p>
 <p>This plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
-<p><a href="https://archive.org/download/cxmbuniversal.7z/cxmbuniversal.7z">Download CXMB Here</a></p> 
+<p><a href="https://wololo.net/talk/download/file.php?id=3995&sid=e959a08b2f9096913455fac40e7ef84c">Download CXMB Here</a></p> 
 
 ## NPloader PSP
 <p>NPloader (DLC loader) is a plugin that can directly read and load DLC (EDATA/PGD/SPRX) files in their decrypted form, so you don't need to reactivate your PSN account and/or switch between them while using your purchased DLC from different regions. Furthermore, it can read both decrypted/encrypted files. </p>
@@ -23,11 +23,11 @@
 This was submitted to the PSP Genesis Competition 2011. 
 
 Custom Home MOD is a modification to the plugin CustomHome, originally developed by Abcang. This mod version is written by suloku and majority of the changes are attributed to optimization.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/customhome_1.3.7.zip">Download Custom Home Mod PSP Here</a></p>
+<p><a href="https://archive.org/download/customhome_1.3.7/customhome_1.3.7.zip">Download Custom Home Mod PSP Here</a></p>
 
 ## ScanLine PSP
 <p>This is a simple tool to create a scanline effect for PSP games and homebrew, giving it a retro arcade game aesthetic.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/scanline.zip">Download ScanLine PSP Here</a></p>
+<p><a href="https://archive.org/download/scanline/scanline.zip">Download ScanLine PSP Here</a></p>
 
 ## npdrm_free
 <p>A PSP/ePSP plugin to run official NPDRM PS1/PSP content without need of a valid .rif license or act.dat.</p>
@@ -35,11 +35,11 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 
 ## PRXshot PSP
 <p>Prxshot is a screenshot plugin that doesn't need to pause the game to take the capture (useful for online gaming) and classifies the images by games using their names and icons.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/prxshot_0.4.0.zip">Download PRXshot PSP Here</a></p>
+<p><a href="https://archive.org/download/prxshot/prxshot.zip">Download PRXshot PSP Here</a></p>
 
 ## PSPconsole MOD
 <p>PSPconsole is a multipurpose plugin that you can access directly on the XMB menu. It allows you to manage files, sort games/homebrew, calculator, alarm clock, play some minigames and a few other things.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/pspconsole_v1.7neo_6xx.zip">Download PSPconsole Mod PSP Here</a></p>
+<p><a href="https://archive.org/download/pspconsole_v1.7neo_6xx/pspconsole_v1.7neo_6xx.zip">Download PSPconsole Mod PSP Here</a></p>
 
 ## TempAR PSP
 <p>TempAR is a complete rewrite of the popular PSP cheat device NitePR/MKULTRA, with additional features and improvements created by raing3.</p>
