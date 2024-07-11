@@ -43,11 +43,11 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 
 ## TempAR PSP
 <p>TempAR is a complete rewrite of the popular PSP cheat device NitePR/MKULTRA, with additional features and improvements created by raing3.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/tempar_163.rar">Download TempAR PSP here</a></p>
+<p><a href="https://github.com/raing3/tempar/releases/tag/v1.6.4">Download TempAR PSP here</a></p>
 
 ## ISOChanger
 <p>ISO Change is a plugin that is able to switch between emulated UMDs and ISO image files. It can be used for games utilizing multiple UMDs, without changing discs.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/isochange_v0.3.zip">Download ISOChanger Here</a></p>
+<p><a href="https://archive.org/download/isochange_v0.3/isochange_v0.3.zip">Download ISOChanger Here</a></p>
 
 ## FuSa SD mod PSP
 <p>FuSa SD is a plugin that allows you to play PSP games on any TV over any cables, all works at a full-screen aspect ratio.</p>
