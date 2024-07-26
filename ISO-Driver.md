@@ -12,7 +12,7 @@ Before ARK-4, several different versions of the `Inferno` driver were created fo
 - **`Inferno 1V`**: the original `Inferno` driver port for `PROVITA`, used up to `ARK-3`. It was a stripped down version of the one in PRO-C, minus the `Inferno Cache` since the Vita lacked the PSP Slim's extra RAM.
 - **`Inferno 1S`**: an experimental `Inferno 1V` fork that added support for Splitted ISO files (`SSO`), it was meant to improve the experience of transfering ISO files via `FTP`, it was scrapped and never used but source code can still be found in the original `ARK-1` repository under the name `inferno.new`.
 - **`Inferno 1D`**: a port of `Inferno 1` to the `ME CFW` with added support for the `DAX` file format. It uses two separate algorithms to handle `CSO` and `DAX`.
-- **`Inferno 1.5`**: available in `PRO-C2`, 1.5 is one of the greatest updates to a PSP ISO Driver ever made in regards to Compressed ISO reading speed. Thanks to the research of developer `Codestation`, we were able to figure out a new speedup hack that proved to be the biggest one yet. It uses the fact that whenever a game requests data, the compressed data is always going to be smaller than the requested data, thus the buffer given by the game can be used to read all the compressed data at once and process each block in place, thus hugely reducing the amount of IO calls to satisfy the data request (which for an ISO is only one IO call). During this research, Codestation also developed a lightweight version of `CSO` called `ZSO`, which is structurally identical to a `CSO` file but data is compressed using the `LZ4` instead of the standard `DEFLATE` algorithm, which offers the fastest decompression speed available, while being identical to `CSO` in its structure allowed the same algorithm to be used for both formats.
+- **`Inferno 1.5`**: available in `PRO-C2`, 1.5 is one of the greatest updates to a PSP ISO Driver ever made in regards to Compressed ISO reading speed. Thanks to the research of developer `Codestation`, we were able to figure out a new speedup hack that proved to be the biggest one yet. It uses the fact that whenever a game requests data, the compressed data is always going to be smaller than the requested data, thus the buffer given by the game can be used to read all the compressed data at once and process each block in place, thus hugely reducing the amount of IO calls to satisfy the data request (which for an ISO is only one IO call), to put it in technical forms, the algorithm went from having a linear O(n) complexity (where n = amount of IO calls) to having the same constant O(1) complexity as an ISO. During this research, Codestation also developed a lightweight version of `CSO` called `ZSO`, which is structurally identical to a `CSO` file but data is compressed using the `LZ4` instead of the standard `DEFLATE` algorithm, which offers the fastest decompression speed available, while being identical to `CSO` in its structure allowed the same algorithm to be used for both formats.
 - **`Inferno 1.5V`**: a stripped down version of the newly updated `Inferno 1.5` ported over to `Adrenaline`. It gets rid of `Inferno Cache` as it was considered unnecessary on PS Vita, and also removes support for `ZSO` format, while maintaining the speedup hacks for `CSO`.
 
 Now that we've covered the evolution of the `Inferno` Driver over the years, we can focus on all the changes done to it in `ARK-4` that justifies it being called `Inferno 2`.
@@ -23,3 +23,61 @@ Now that we've covered the evolution of the `Inferno` Driver over the years, we 
 - **`Improved Compressed ISO Read Speeds`**: not only is the algorithm written with efficiency in mind, it also implements a more aggressive form of the speedup hacks seen on `Inferno 1.5`.
 - **`Support for other compressed formats`**: the new reader was also made to be easily configurable and expandable to support other formats, having been given support for not only `CSO` and `ZSO` as seen on `Inferno 1.5`, but also adds support for `DAX` as seen on ME's Inferno update as well as early `SE/OE CFW`, as well as the rarely seen before `JSO` and `CSOv2` formats. The driver also supports different block sizes, with 2K and 8K being more common (the higher the block size, the better the compression, but also the more memory used by the driver and thus less available for plugins). All formats benefit equally of the speedup hacks, meaning that performance is mainly left on the decompression algorithm they use.
 - **`Improved Inferno Cache compatibility`**: issues between Inferno Cache and Force Extra RAM has been resolved, including being able to use it with PRO Online, as well as allowing the use of Inferno Cache on PS Vita and PSP 1K. The Cache size is no longer configurable, but it adjusts automatically depending on device/configuration, while also allowing for enough free space for other features or plugins.
+
+
+Regarding Compressed ISO formats, the new algorithm is the same for all of them, and the same speedup hacks apply, meaning that whichever format you want to use will depend on the compression algorithm of the format itself. The rule of thumb here is that the faster the algorithm, the less compressed data is, while higher compression algorithm offer worst performance.
+
+The Following table shows each format in relation to compression, speed and other variables, along with commentary.
+
+<table>
+    <tr style="text-align:center;">
+        <th>Format</th>
+        <th>Algorithm</th>
+        <th>Compression Ratio</th>
+        <th>Decompression Speed</th>
+        <th>Block Size</th>
+        <th>Comments</th>
+    </tr>
+    <tr>
+        <td>CSO</td>
+        <td>DEFLATE</td>
+        <td>Great</td>
+        <td>Slow</td>
+        <td>Any (2K is Standard)</td>
+        <td>Uses same de/compression algorithm as DAX, but a lighter structure. Traditionally this meant DAX was faster as it had to process less blocks than CSO, but this is no longer true with the new reader, thus they both perform the same regardless of block size. However this also means that standard 2K CSO is bigger than DAX, but CSO compressed using the same 8K block size as DAX actually produces a smaller image. Meaning that an 8K CSO is supperior to DAX in every way (this could be the reason DAX himself dropped support for DAX in favor of CSO, though the M33 driver never supported anything other than 2K CSO).</td>
+    </tr>
+    <tr>
+        <td>DAX</td>
+        <td>DEFLATE</td>
+        <td>Great</td>
+        <td>Slow</td>
+        <td>8K Only</td>
+        <td>See CSO</td>
+    </tr>
+    <tr>
+        <td>JSO</td>
+        <td>LZO or DEFLATE</td>
+        <td>Average</td>
+        <td>Good</td>
+        <td>Any</td>
+        <td>This format was created long ago as a response to the slow nature of unoptimized cso/dax readers of the time and combined technical aspects of both CSO and DAX while also adding its own unique features. It attempted to improve speed by adding support for LZO de/compression format, however this had relatively bad results since the main issue with speed on those old drivers was the heavily unoptimized IO calls. It supported either LZO or DEFLATE, but both couldn't be used at the same time on a single file.</td>
+    </tr>
+    <tr>
+        <td>ZSO</td>
+        <td>LZ4</td>
+        <td>Worst</td>
+        <td>Best</td>
+        <td>Any (2K is Standard)</td>
+        <td>This format was created as another late attempt at improving compressed ISO speeds, this time using the incredibly fast LZ4 de/compression algorithm. It was soon after discovered that it wasn't just the compression algorithm that affected the speed of CSO, but the main bottleneck was in the incredibly huge amount of IO calls being done for every single data request by the game (as opposed to a single IO call per data request on ISO). This meant that now standard CSO performs well enough for most cases.</td>
+    </tr>
+    <tr>
+        <td>CSOv2</td>
+        <td>LZ4 and DEFLATE</td>
+        <td>Good</td>
+        <td>Good</td>
+        <td>Any (8K is Standard)</td>
+        <td>An attempt at combining the good compression ratio of CSO with the great decompression speed of ZSO, it also has some technical aspects from JSO (such as multiple algorithm support and detection of non-compressed blocks). In this format each block is compressed with either algorithm, meaning that both algorithms are used at the same time throught the file.</td>
+    </tr>
+</table>
+
+Which algorithm to use largely depends on the use-case. If speed is you priority then ZSO and JSO are good options, while for space saving you can use CSO or DAX. The format can also depend on the game, with more intensive games benefiting more from faster decompression (such as ZSO with GTA games), while with other games the slower decompression only results in a bit more loading times but no difference in gameplay and thus CSO/DAX works fine (such as the case of Minis).
