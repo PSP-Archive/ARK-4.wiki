@@ -64,3 +64,4 @@
         <td>Force open VSH Menu</td>
         <td>XMB/VSH</td>
     </tr>
+</table>
