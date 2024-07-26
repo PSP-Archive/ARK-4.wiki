@@ -30,6 +30,10 @@
                             </ol>
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Legacy-Exploits">Legacy Exploits</a></li>
                     </ol>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Homebrew-Support">Homebrew Support</a></li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/ISO-Driver">ISO Driver</a></li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/">PS1 Playback</a></li>
+                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/">UMD Video</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings">Custom Firmware Settings</a></li>
                 <ol>
                    <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/settings">SETTINGS.TXT</a></li>
