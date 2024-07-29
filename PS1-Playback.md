@@ -33,3 +33,12 @@ Though Sony replaced CDDA with AT3, they didn't really remove the ability to pla
 A plugin known as `cdda_enabler` developed by `thefl0w` was released to re-enable CDDA functionality in the PS1 emulator, allowing games encoded with the older format to be playable with full working sound (whereas before they would produce no sound).
 
 The patch to re-enable CDDA has been added into ARK's `PopCorn` module (the custom PS1 driver), meaning that it is not necessary to use the `cdda_enabler` plugin on either PSP or PS Vita. However, when using `PopsLoader` on PSP it is necessary to also use `cdda_enabler` when running certain POPS versions as ARK's PopCorn module will have been replaced by the one in PopsLoader.
+
+
+
+## Custom Config
+
+The PS1 emulator for PSP/Vita (POPS) allows for custom configuration to be injected in the structure of the PBP, allowing per-game fixes.
+With ARK you can implement these custom patches in a single external file `CONFIG.PBP`, stored alongside the `EBOOT.PBP` without the need to be injected into it as the CFW will do that for you on-the-fly.
+
+For more information on research into POPS configuration files: https://gbatemp.net/threads/pops-on-psp-vita-config-research.607286/
