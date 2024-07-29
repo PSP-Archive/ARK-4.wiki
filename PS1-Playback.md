@@ -47,5 +47,5 @@ For more information on research into POPS configuration files: https://gbatemp.
 
 ## Anti-LibCrypt patch
 
-ARK contains a patch to defeat libcrypt protection for known games without requiring rebuilding the PBP.
+ARK contains a patch to defeat libcrypt protection for known games without requiring to rebuild the PBP.
 This patch is applied automatically on games detected to need it and does not require any configuration from the user.
