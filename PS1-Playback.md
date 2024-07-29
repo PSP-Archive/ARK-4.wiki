@@ -42,3 +42,10 @@ The PS1 emulator for PSP/Vita (POPS) allows for custom configuration to be injec
 With ARK you can implement these custom patches in a single external file `CONFIG.PBP`, stored alongside the `EBOOT.PBP` without the need to be injected into it as the CFW will do that for you on-the-fly.
 
 For more information on research into POPS configuration files: https://gbatemp.net/threads/pops-on-psp-vita-config-research.607286/
+
+
+
+## Anti-LibCrypt patch
+
+ARK contains a patch to defeat libcrypt protection for known games without requiring rebuilding the PBP.
+This patch is applied automatically on games detected to need it and does not require any configuration from the user.
