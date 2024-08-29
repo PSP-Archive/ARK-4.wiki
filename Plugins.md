@@ -36,7 +36,8 @@
 
 12. Depending on your plugin choose what section it applies to.
 
-    1. If the plugin is used in mutliple locations i.e: GAME and VSH. Just repeat step 10 and choose the other option and it will be for both options.
+    1. If the plugin is used in multiple locations i.e: GAME and VSH. Just repeat step 10 and choose the other option and it will be for both options.
+
     2. **DO NOT JUST CHOOSE** `always` if the plugin on older CFW uses GAME.TXT then select Game in the menu. If the plugin uses VSH.TXT on older CFW use `VSH (XMB)`. If you choose always you will most likely cause issues trying to load games, xmb, etc... *You have been warned*
 
 13. You can either go to `XMB` or `Recovery Menu` to turn `On/Off` or `Uninstall` the Plugins.
