@@ -1,4 +1,4 @@
-<p>Works on Official Firmware 2.10 up to 3.74. Does not require Henkaku/h-encore or any native hack, however you might need henkaku/h-encore to faciliate the installation process, but will not be needed afterwards.</p>
+<p>Works on Official Firmware 2.10 up to 3.74. Does not require Henkaku/h-encore or any native hack once installed, however you might need henkaku/h-encore to faciliate the installation process but will not be needed afterwards.</p>
 
 <p><em>Note: There may be some issues if you try using ChovySign while having DLC for the game installed.</em></p>
 
