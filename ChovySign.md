@@ -36,7 +36,7 @@
 
 10. Select the extracted ISO and Click "go"
 
-11. This will generate an installable `ARK Loader` in the Content Manager folder as `NPUZ01234` <br>(i.e `/Documents/PS Vita/PGAME/xxxxxxxxxxxxxxxx/NPUZ01234`)<br><b><em>Note: `xxxxxxxxxxxxxxxx` is a placeholder put remember the actual path.</em></b>
+11. This will generate an installable `ARK Loader` in the Content Manager folder as `NPUZ01234` <br>(i.e `/Documents/PS Vita/PGAME/xxxxxxxxxxxxxxxx/NPUZ01234`)<br><b><em>Note: `xxxxxxxxxxxxxxxx` is a placeholder but remember the actual path.</em></b>
 
 12. Insert the actual `xxxxxxxxxxxxxxxx` string from above <a href="http://cma.henkaku.xyz/">here</a>
     
