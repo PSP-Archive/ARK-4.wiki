@@ -3,6 +3,7 @@
 ## Features
 
 Allow booting up custom `PS1` game images in `EBOOT.PBP` format, either `PSN` or `PSX2PSP`/`pop-fe`.
+
 Has limited plugin functionality, with `cwcheat` being the main working plugin. Other plugins might work but are untested.
 
 ![2024-02-19_21-16-21](https://github.com/PSP-Archive/ARK-4/assets/21104159/bac90cf8-92e1-4e43-ae7c-cf95cdfc8aa4)
