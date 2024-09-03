@@ -26,8 +26,8 @@ Requires Henkaku to install and use.
 6. Use the `ARK-X` bubble for `PS1` games without any sound issues.
 
 7. Once `ARK` bubbles are installed, you can delete `FasterARK`.
-
-8. To use right analog stick (i.e. gta_remastered plugin) Download it from <a href="https://github.com/rereprep/ArkRightAnalog">ArkRightAnalog</a>
+ 
+8. The native Vita plugin `ArkRightAnalog` will also be installed to allow using the second analog stick.
 
 9. To `exit` from a game or homebrew back to the `custom launcher`, press `L+R+Down+Start` (`L2+R2+Down+Start` on `ARK-X`).
 
