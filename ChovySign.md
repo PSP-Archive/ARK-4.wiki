@@ -32,9 +32,9 @@
 
 8. Open ARK4.zip file and extract the contents to your PC. Remember where you extracted it to.
 
-9. Select the `ark_loader.iso` located in the extracted ARK4.zip in `/PSVita/Standalone`
+9. Extract/Convert the EBOOT.PBP in `/PSVita/PSPCFW/NPUZ01234` into an `ISO`. You can use `ChovySign` itself to do this.
 
-10. Click "go"
+10. Select the extracted ISO and Click "go"
 
 11. This will generate an installable `ARK Loader` in the Content Manager folder as `NPUZ01234` <br>(i.e `/Documents/PS Vita/PGAME/xxxxxxxxxxxxxxxx/NPUZ01234`)<br><b><em>Note: `xxxxxxxxxxxxxxxx` is a placeholder put remember the actual path.</em></b>
 
