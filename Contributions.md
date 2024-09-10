@@ -5,3 +5,5 @@
     - Convert common video formats to scale to PSP screen resolution
 - [ttf2pgf](https://github.com/PSP-Archive/ARK-4/tree/main/contrib/PC/ttf2pgf)
     - Convert TTF (True Type Fonts) to PGF format for native fonts for PSP
+- [pop-fe](https://github.com/sahlberg/pop-fe)
+    - Convert PS1 images to PSP format. Updated with new configuration files for better compatibility.
