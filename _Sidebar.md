@@ -11,7 +11,7 @@
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-PSP">Installation on PSP</a></li>
                             <ol>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Online-Installer">Online ARK-4 Installer for PSP</a></li>
-                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/cIPL">Permanent CFW (cIPL)</a></li>
+                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/cIPL">Permanent CFW (cIPL) (Recommended)</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Infinity">Permanent CFW (Infinity)</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Full-Flash-Installation">Full Flash Installation</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK">Time Machine and Despertar del Cementerio</a></li>
