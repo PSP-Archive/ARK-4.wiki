@@ -74,7 +74,44 @@ Prerequisites:
 
 5. Edit them all to create your theme.
 
-6. Double click on the `pkg.py` script. This script needs to be next to the `themes` folder.
+
+#### Sanity Check
+
+<b>Folder/File structure should look like this</b>
+
+```sh
+pkg.py
+themes/<THEME NAME>/
+└── resources
+    ├── BOOT.MP3
+    ├── BOX.PNG
+    ├── BROWSER.PNG
+    ├── CHECK.PNG
+    ├── DEFBG.PNG
+    ├── EXIT.PNG
+    ├── FILE.PNG
+    ├── FOLDER.PNG
+    ├── FTP.PNG
+    ├── GAME.PNG
+    ├── ISO.PNG
+    ├── LOADING.PNG
+    ├── MUSIC.PNG
+    ├── NOICON.PNG
+    ├── PBP.PNG
+    ├── PICTURE.PNG
+    ├── PLUGINS.PNG
+    ├── PRX.PNG
+    ├── SETTINGS.PNG
+    ├── SOUND.MP3
+    ├── SPRITE.PNG
+    ├── TXT.PNG
+    ├── UNCHECK.PNG
+    ├── WAIT.PNG
+    └── ZIP.PNG
+```
+
+
+6. Double click on the `pkg.py` script. This script needs to be next to the `themes` (folder as shown above).
 
 7. Verify that it generated a `THEME.ARK` file. Should be located inside the `themes` folder.
 
