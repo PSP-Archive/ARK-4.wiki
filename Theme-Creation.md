@@ -70,15 +70,17 @@ Prerequisites:
 
 3. Inside your themes folder create an folder called `resources`
 
-4. All all files .MP3 and .PNG
+4. Copy all files to resources.
 
-5. Double click on the `pkg.py` script 
+5. Edit them all to create your theme.
 
-6. Verify that it generated a THEME.ARK file
+6. Double click on the `pkg.py` script 
 
-7. Place the `THEME.ARK` from your PC on your PSP/Vita in the `ARK_01234` folder 
+7. Verify that it generated a THEME.ARK file
 
-8. You can either restart `Custom Launcher` or `Recovery` to see your new theme. Or if you are already in `Custom Launcher` or `Recovery`
+8. Place the `THEME.ARK` from your PC on your PSP/Vita in the `ARK_01234` folder 
+
+9. You can either restart `Custom Launcher` or `Recovery` to see your new theme. Or if you are already in `Custom Launcher` or `Recovery`
 you can click the `THEME.ARK` located in `ARK_01234` and install it. 
 
 
