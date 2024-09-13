@@ -66,9 +66,9 @@ Prerequisites:
 ### Steps
 1. On your PC create a folder named `themes` 
 
-2. create an folder with the name of your theme i.e ("my_theme")
+2. create an folder with the name of your theme i.e ("my_theme") inside the `themes` folder
 
-3. Inside your themes folder create an folder called `resources`
+3. Inside your "my_theme" folder create an folder called `resources`
 
 4. Copy all files to `resources`.
 
