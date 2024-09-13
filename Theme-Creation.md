@@ -111,7 +111,7 @@ themes/<THEME NAME>/
 ```
 
 
-6. Double click on the `pkg.py` script. This script needs to be next to the `themes` (folder as shown above).
+6. Double click on the `pkg.py` script. This script needs to be next to the `themes` folder (as shown above).
 
 7. Verify that it generated a `THEME.ARK` file. Should be located inside the `themes` folder.
 
