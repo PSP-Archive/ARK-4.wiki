@@ -70,7 +70,7 @@ Prerequisites:
 
 3. Inside your themes folder create an folder called `resources`
 
-4. Copy all files to resources.
+4. Copy all files to `resources`.
 
 5. Edit them all to create your theme.
 
