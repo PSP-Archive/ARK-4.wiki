@@ -74,9 +74,9 @@ Prerequisites:
 
 5. Edit them all to create your theme.
 
-6. Double click on the `pkg.py` script 
+6. Double click on the `pkg.py` script. This script needs to be next to the `themes` folder.
 
-7. Verify that it generated a THEME.ARK file
+7. Verify that it generated a THEME.ARK file. Should be located inside the `themes` folder.
 
 8. Place the `THEME.ARK` from your PC on your PSP/Vita in the `ARK_01234` folder 
 
