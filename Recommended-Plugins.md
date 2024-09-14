@@ -61,13 +61,13 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 ## FuSa SD mod PSP
 <p>FuSa SD is a plugin that allows you to play PSP games on any TV over any cables, all works at a full-screen aspect ratio.</p>
 <p>This plugin should be enabled for <code>GAME</code> mode <b>ONLY</b>.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/fusa_sd_for_63X.zip">Download FusA SD Here</a></p>
+<p><a href="https://archive.org/download/fusa_sd_for_63X/fusa_sd_for_63X.zip">Download FusA SD Here</a></p>
 
 ## Leda
 <p>Allows running various 1.50 homebrew (both user and kernel) directly from the XMB (or Launcher). Compatibility is not 100% but pretty close.</p>
 <p>Install it as a <code>homebrew</code> plugin. Works as a <code>game</code> plugin too but its only real usage is with homebrew.</p>
 <p>This plugin should be enabled for <code>HOMEBREW</code> mode <b>ONLY</b>.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/ledapsp.7z">Download LEDA Here</a></p> 
+<p><a href="https://archive.org/download/ledapsp.7z/ledapsp.7z">Download LEDA Here</a></p> 
 
 
 ## PopsLoader V3 and V4i
@@ -83,7 +83,7 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>An excellent plugin that enhances the capabilities of ARK, giving you access to an in-game menu with many important tools built-in.</p>
 <p>Can be enabled on XMB and PSP games.</p>
 <p>This plugin should be enabled for both <code>VSH</code> (aka <code>XMB</code>) and <code>GAME</code> mode <b>ONLY</b>.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/custom_firmware_extender_3.1.zip">Download Custom Firmware Extender Here</a></p> 
+<p><a href="https://archive.org/download/custom_firmware_extender_3.1/custom_firmware_extender_3.1.zip">Download Custom Firmware Extender Here</a></p> 
 
 ## PSPLink
 <p>Most important plugin for developers. PSPLink makes debugging of your plugins and homebrews much easier.</p>
@@ -97,8 +97,8 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>There exists a classic and a remastered version, we recommend the remastered version as it is more stable, has less bugs and new interesting cheats. You can install both but you can only have one enabled at a time.</p>
 <p>It is recommended to enable these plugins only on the specific GTA games where you'll be loading them using ARK's per-game plugins configuration.</p>
 <p>If you have cwcheat also installed and enabled, it is recommended to have it disabled for the specific GTA games that you'll be using with cheat device, you can use ARK's per-game plugins configuration.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/lcs_cheatdevice_v1.0g.zip">Download GTA LCS cheatdevice Here</a></p> 
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/gtavcscheatdevice.rar">Download GTA VCS cheatdevice Here</a></p> 
+<p><a href="https://archive.org/download/lcs_cheatdevice_v1.0g/lcs_cheatdevice_v1.0g.zip">Download GTA LCS cheatdevice Here</a></p> 
+<p><a href="https://archive.org/download/gtavcscheatdevice/gtavcscheatdevice.rar">Download GTA VCS cheatdevice Here</a></p> 
 <p><a href="https://github.com/Freakler/CheatDeviceRemastered/releases/latest">Download CheatDeviceRemastered Here</a></p> 
 
 <p>This plugin can be enabled for <code>GAME</code> mode, however you should really specify by </code>GAME ID</code>or any other runlevel.</p>
@@ -115,7 +115,7 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>Does not work on 1K models due to less RAM.</p>
 <p>Can be enabled for all games and homebrew.</p>
 <p>This plugin should be enabled for <code>GAME</code> mode <b>ONLY</b>.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/pspstates_menu_pict_mod_v0.6-lman.rar">Download PSPStates Kai Here</a></p> 
+<p><a href="https://archive.org/download/pspstates_menu_pict_mod_v0.6-lman_202409/pspstates_menu_pict_mod_v0.6-lman.rar">Download PSPStates Kai Here</a></p> 
 
 ## XMB Item Hider v1.3fix
 <p>A highly configurable plugin that lets you customize the items loaded and displayed by the XMB.</p>
@@ -129,8 +129,8 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>The original plugin is for XMB only, but another plugin called dayviewer_game was made for games.</p>
 <p><code>DayViewer</code> plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
 <p><code>DayViewer for Game</code> plugin should be enabled for <code>GAME</code> mode <b>ONLY</b>.</p>
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/dayviewer_v7.zip">Download DayViewer Here</a></p> 
-<p><a href="https://dlhb.gamebrew.org/psphomebrew/dayviewerforgame.7z?k33p0fil35">Download DayViewer_For Game Here</a></p> 
+<p><a href="https://archive.org/download/dayviewer_v7/dayviewer_v7.zip">Download DayViewer Here</a></p> 
+<p><a href="https://archive.org/download/dayviewerforgame.7z/dayviewerforgame.7z">Download DayViewer_For Game Here</a></p> 
 
 ## Game Categories Lite
 <p>An important plugin these days of high capacity memory sticks that fit hundreds of games, way more than the PSP was supposed to handle with its limited memory. CGLite lets you organize your games in subfolders where you can more easily find them and have the XMB load them faster.</p>
