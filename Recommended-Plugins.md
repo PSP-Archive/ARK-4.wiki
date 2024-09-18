@@ -4,12 +4,6 @@
 <p>This plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
 <p><a href="https://wololo.net/talk/download/file.php?id=3995&sid=e959a08b2f9096913455fac40e7ef84c">Download CXMB Here</a></p> 
 
-## NPloader PSP
-<p>NPloader (DLC loader) is a plugin that can directly read and load DLC (EDATA/PGD/SPRX) files in their decrypted form, so you don't need to reactivate your PSN account and/or switch between them while using your purchased DLC from different regions. Furthermore, it can read both decrypted/encrypted files. </p>
-<p><a href="https://archive.org/download/nploader/nploader.rar">Download NPloader PSP Here</a>
-<p>This plugin should be enabled for both <code>VSH</code> (aka <code>XMB</code>) and <code>GAME</code> mode <b>ONLY</b>.</p>
-
-
 ## NPloader mod
 <p>Allows direct reading and loading of DLC (EDATA/PGD/SPRX) files in either their encrypted or decrypted form, so you don't need to reactivate your account and/or switch between them while using your purchased DLC from different regions. You can mix decrypted/encrypted files without problem too, the plugin takes care of that.
 <p>This plugin should be enabled for both <code>VSH</code> (aka <code>XMB</code>) and <code>GAME</code> mode <b>ONLY</b>.</p>
@@ -18,6 +12,10 @@
 </p>
 <p><a href="https://github.com/lusid1/nploader_mod/releases/tag/v1.0">Download NPloader mod Here</a>
 
+## npdrm_free mod
+<p>A PSP/ePSP plugin to run official NPDRM PS1/PSP content without need of a valid .rif license or act.dat.</p>
+<p>This plugin should be enabled for both <code>VSH</code> (aka <code>XMB</code>) and <code>GAME</code> mode <b>ONLY</b>.</p>
+<p><a href="https://github.com/lusid1/npdrm_free_mod/releases/download/v7.3/npdrm_free_mod_v7.3.zip">Download npdrm_free Here</a></p>
 
 ## Custom Home Mod PSP
 <p>CustomHOME, or Custom Home, is a plugin that makes Home menu more convenient, it replaces the classic Home menu for a menu with more functions and is developed by ABCanG (aka abcang1015).
@@ -32,11 +30,6 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>This is a simple tool to create a scanline effect for PSP games and homebrew, giving it a retro arcade game aesthetic.</p>
 <p>This plugin should be enabled for either <code>VSH</code> (aka <code>XMB</code>) or <code>GAME</code> mode <b>ONLY</b>.</p>
 <p><a href="https://archive.org/download/scanline/scanline.zip">Download ScanLine PSP Here</a></p>
-
-## npdrm_free
-<p>A PSP/ePSP plugin to run official NPDRM PS1/PSP content without need of a valid .rif license or act.dat.</p>
-<p>This plugin should be enabled for both <code>VSH</code> (aka <code>XMB</code>) and <code>GAME</code> mode <b>ONLY</b>.</p>
-<p><a href="https://github.com/qwikrazor87/npdrm_free/files/2140724/npdrm_free_v7.2.zip">Download npdrm_free Here</a></p>
 
 ## PRXshot PSP
 <p>Prxshot is a screenshot plugin that doesn't need to pause the game to take the capture (useful for online gaming) and classifies the images by games using their names and icons.</p>
