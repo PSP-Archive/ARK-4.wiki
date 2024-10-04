@@ -43,7 +43,7 @@
 
 10. If you have a `GO` select `PSP GO Model (ONLY!)` now.
 
-11. Once you select one of these options you will see a format option appear ( **DO NOT USE IT** as it only works on Linux and is experimental for now )
+11. If you have a `1K (1000)` you can select the `1.50 Kernel Addon` Option. This will enable 1.50 Homebrew to work within DCARK. This is optional and not required for DCARK to work itself, only for 1.50 Homebrew within DCARK.
 
 12. Click `Run` Button it will show like this:
 
@@ -56,5 +56,5 @@
 
 14. Click `Exit`
 
-15. Launch `DC-ARK` on your PSP with a `Pandora Battery` or `Baryon Sweeper` which ever method your PSP supports.
+15. Launch `DC-ARK` on your PSP with a `Pandora Battery`, `Baryon Sweeper`, or `ARK-4 cIPL Left Trigger` which ever method your PSP/FW supports.
 
