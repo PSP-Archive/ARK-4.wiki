@@ -13,6 +13,7 @@
 <p><a href="https://github.com/lusid1/nploader_mod/releases/tag/v1.0">Download NPloader mod Here</a>
 
 ## npdrm_free mod
+<b>This does not handle encrypted DLC, you can use [Nploader mod](https://github.com/psp-Archive/aRK-4/wiki/Recommended-Plugins#nploader-mod) with this for encrypted DLC</b>
 <p>A PSP/ePSP plugin to run official NPDRM PS1/PSP content without need of a valid .rif license or act.dat.</p>
 <p>This plugin should be enabled for both <code>VSH</code> (aka <code>XMB</code>) and <code>GAME</code> mode <b>ONLY</b>.</p>
 <p><a href="https://github.com/lusid1/npdrm_free_mod/releases/download/v7.3/npdrm_free_mod_v7.3.zip">Download npdrm_free Here</a></p>
