@@ -2,6 +2,18 @@
 
 <img src=".res/DC-ARK-Maker.png" alt="DC-ARK-Maker" width="300" style="margin-left: 5%;"/>
 
+
+#### Options breakdown
+
+1. `Inject IPL (ONLY!)` : This only injects the IPL if you already have DCARK's TM folder you can use this. `Do not select this if its your first time using this.`
+
+2. `PSP GO Model (ONLY!)` : Kinda self explanatory but fret not, it will autodownload the PSP GO's firmware to dump.
+
+3. `1.50 Kernel Addon` : Will enable 1.50 homebrew to be played on PSP 1K's (ONLY!).
+
+4. `Legacy IPL ( 1000s and early 2000s Models ONLY! )` : This will add the classic TM IPL to allow multi booting CFW's. It is **recommended** to leave this disabled. 
+
+
 #### Prerequisites 
 
 1. Download <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">ARK-4</a>
@@ -15,7 +27,7 @@
 
 2. Install `python3` on your PC, make sure you add it to you path.
 
-3. Open a Termina/PowerShell/Command Prompt as Root/Administrator in the `MagicMemoryCreator` folder (probably will have to cd to the path as admin user)
+3. Open a Terminal/PowerShell/Command Prompt as Root/Administrator in the `MagicMemoryCreator` folder (probably will have to cd to the path as admin user)
 
 4. Depending on your OS this command may change:
 
@@ -27,7 +39,7 @@
 
 5. Ideally it is **highly recommended** to format your memory stick on a PSP/PC to have a clean device to work with. 
 
-6. **I will state `<PYTHON>` from now on as the way you have choosen which python binary from above.** ( i.e python.exe )
+6. **I will state `<PYTHON>` from now on as the way you have chosen which python binary from above.** ( i.e python.exe )
 
 7. Run `<PYTHON> main.py` as admin/root you will see the image that is shown above.
 
