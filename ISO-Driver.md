@@ -1,3 +1,5 @@
+## Introduction
+
 ARK-4 does not require any form of ISO Driver configuration, there are only two ISO Drivers available (`Inferno 2` and `Sony's NP9660`) which the CFW will automatically choose from depending on the format used.
 
 There are largely three types of formats: `PBP`, `ISO` and `CSO`, plus many alternatives/derivatives of `CSO`.
@@ -5,6 +7,8 @@ There are largely three types of formats: `PBP`, `ISO` and `CSO`, plus many alte
 For the `PBP` format, which is the Official Sony Format, the Original `Sony NP9660` driver is used. For all other `unofficial` formats, `Inferno 2` is used.
 
 The `Inferno 2` ISO driver is an evolution of the Inferno Driver found, among others, in the `PRO CFW`, for which `ARK` itself is an evolution of.
+
+## Evolution of Inferno ISO Driver
 
 Before ARK-4, several different versions of the `Inferno` driver were created for different purposes, lets look at all of them, and try to add a versioning system to them, so we can have an idea of the evolution of this driver. We will start with PRO-C, which we will call `Inferno 1`.
 
@@ -25,6 +29,8 @@ Now that we've covered the evolution of the `Inferno` Driver over the years, we 
 - **`Improved Inferno Cache compatibility`**: issues between Inferno Cache and Force Extra RAM has been resolved, including being able to use it with PRO Online, as well as allowing the use of Inferno Cache on PS Vita and PSP 1K. The Cache size is no longer configurable, but it adjusts automatically depending on device/configuration, while also allowing for enough free space for other features or plugins.
 
 
+## Compressed ISO Formats
+
 Regarding Compressed ISO formats, the new algorithm is the same for all of them, and the same speedup hacks apply, meaning that whichever format you want to use will depend on the compression algorithm of the format itself. The rule of thumb here is that the faster the algorithm, the less compressed data is, while higher compression algorithm offer worst performance.
 
 The Following table shows each format in relation to compression, speed and other variables, along with commentary.
@@ -36,6 +42,7 @@ The Following table shows each format in relation to compression, speed and othe
         <th>Compression Ratio</th>
         <th>Decompression Speed</th>
         <th>Block Size</th>
+        <th>Author</th>
         <th>Comments</th>
     </tr>
     <tr>
@@ -44,6 +51,7 @@ The Following table shows each format in relation to compression, speed and othe
         <td>Great</td>
         <td>Slow</td>
         <td>Any (2K is Standard)</td>
+        <th>Booster</th>
         <td>Uses same de/compression algorithm as DAX, but a lighter structure. While it supported any block size, the standard was 2K (it was also the only size allowed by compression tools, including the official one) in contrast to DAX's 8K. Traditionally this meant DAX was faster as it had to process less blocks than CSO, but this is no longer true with the new reader, thus they both perform the same regardless of block size. However this also means that standard 2K CSO is bigger than DAX, but CSO compressed using the same 8K block size as DAX actually produces a smaller image. Meaning that an 8K CSO is supperior to DAX in every way (this could be the reason DAX himself dropped support for DAX in favor of CSO, though the M33 driver never supported anything other than 2K CSO).</td>
     </tr>
     <tr>
@@ -52,7 +60,8 @@ The Following table shows each format in relation to compression, speed and othe
         <td>Great</td>
         <td>Slow</td>
         <td>8K Only</td>
-        <td>See CSO</td>
+        <td>Dark_Alex</td>
+        <td>A competing format of CSO, it uses a slightly different structure though the compression algorithm is the same. The original version did not allow for Non-Compressed sectors, a feature added on Version 1, though in a complicated and inefficient way. Though the format used to be faster than CSO, this was merely due to unoptimized IO access in the older drivers. Eventually support for the format was dropped with the M33 CFW.</td>
     </tr>
     <tr>
         <td>JSO</td>
@@ -60,6 +69,7 @@ The Following table shows each format in relation to compression, speed and othe
         <td>Average</td>
         <td>Good</td>
         <td>Any</td>
+        <td>Uncle Jam</td>
         <td>This format was created long ago as a response to the slow nature of unoptimized cso/dax readers of the time and combined technical aspects of both CSO and DAX while also adding its own unique features. It attempted to improve speed by adding support for LZO de/compression format, however this had relatively bad results since the main issue with speed on those old drivers was the heavily unoptimized IO calls. It supported either LZO or DEFLATE, but both couldn't be used at the same time on a single file.</td>
     </tr>
     <tr>
@@ -68,6 +78,7 @@ The Following table shows each format in relation to compression, speed and othe
         <td>Worst</td>
         <td>Best</td>
         <td>Any (2K is Standard)</td>
+        <td>Codestation</td>
         <td>This format was created as another late attempt at improving compressed ISO speeds, this time using the incredibly fast LZ4 de/compression algorithm. It was soon after discovered that it wasn't just the compression algorithm that affected the speed of CSO, but the main bottleneck was in the incredibly huge amount of IO calls being done for every single data request by the game (as opposed to a single IO call per data request on ISO). This meant that now standard CSO performs well enough for most cases.</td>
     </tr>
     <tr>
@@ -76,8 +87,29 @@ The Following table shows each format in relation to compression, speed and othe
         <td>Good</td>
         <td>Good</td>
         <td>Any (8K is Standard)</td>
+        <td>UnknownBrackets</td>
         <td>An attempt at combining the good compression ratio of CSO with the great decompression speed of ZSO, it also has some technical aspects from JSO (such as multiple algorithm support and detection of non-compressed blocks). In this format each block is compressed with either algorithm, meaning that both algorithms are used at the same time throught the file.</td>
     </tr>
 </table>
 
-Which algorithm to use largely depends on the use-case. If speed is your priority then ZSO and JSO are good options, while for space saving you can use CSO or DAX. The format can also depend on the game, with more intensive games benefiting more from faster decompression (such as ZSO with GTA games), while with other games the slower decompression only results in a bit more loading times but no difference in gameplay and thus CSO/DAX works fine (such as the case of Minis).
+## Format War
+
+Format wars aren't a thing exclusive to the movie industry, and Sony is certainly no stranger to them, though they had nothing to do with this one (at least initially, they did end up making their own PBP format for PSN releases).
+
+Back when the first ISO drivers showed up on the console, memory sticks weren't bigger than 2GB, which necessitated the implementation of a space-saving mechanism in the form of a compression format for ISO files.
+
+Compressing an ISO into a ZIP file would not be enough, as you can't do random-access on ZIP files, you have to decompress the entire file before you can use it. This works for classic retro console roms as they are small enough that the entire file can be loaded into RAM, but for a UMD that can reach up to 1.8GB, this was not going to cut it.
+
+It was then that two formats appeared: Booster's CSO and Dark_Alex's DAX formats.
+
+Each format had their own benefit, with DAX considered to be overall faster and having better compression, but CSO being much simpler and more powerful (in a great moment of "forward thinking", CSO could actually work on DVD and Bluray ISOs, while DAX was limited to UMD and Mini-DVD). Also, while the CSO format was standardized to having 2K blocks, it was meant to use any block size, meaning if they had gone with 8K blocks as DAX had done, then CSO would have been as fast as DAX while being even more compressed (due to being an overall more space-efficient format).
+
+A little bit after the creation of CSO and DAX, a third competitor named JSO entered the scene. Developed by Uncle Jam, the format was aiming at using a faster decompression algorithm, LZO in this case, to improve the speed of the format. This never took off however and the format never gained much popularity, even though many PC apps at the time would fully support converting to and from this format. The reason for its failure main have been related to the unoptimized usage of I/O present in drivers of the era, rendering the speedup gained with the faster decompression function relatively unnoticeable. Though the format has seen a ressurection with ARK-4's optimized Inferno 2 driver as it offers the best tradeoff between speed and compression ratio.
+
+Most ISO Drivers (i.e. SE and OE) for a while would implement support for both formats, though eventually Dark_Alex (the most famous PSP CFW developer of all time) would drop support for his own DAX format when the M33 CFW was created.
+
+Interestingly enough, the speed differences between DAX and CSO related to the block size all goes away with a properly I/O optimized driver.
+
+Fast forward to the end of the PRO era and a new fourth format arrives in the scene. Created by Codestation, the ZSO format uses the same exact binary structure of a CSO, with the difference of using the much faster LZ4 algorithm to handle compression. The LZ4 algorithm is the fastest algorithm available, though the speed is traded off with compression ratio, having the worst among the different formats. The format however reached the same dead end that JSO had found in the day: the bottleneck and main issue that slows down CSO is not the compression algorithm, but the huge amount of I/O calls being issued when reading any compressed format. Once this bottleneck was aliviated, the original CSO format became much faster to use and therefore most people decided to stick with it instead of migrating to ZSO. Where ZSO did find more success was in the PSP's sister bigger console, the PS2.
+
+Which algorithm to use nowadays largely depends on the use-case. If speed is your priority then ZSO and JSO are good options, while for space saving you can use CSO or DAX. The format can also depend on the game, with more intensive games benefiting more from faster decompression (such as ZSO with GTA games), while with other games the slower decompression only results in a bit more loading times but no difference in gameplay and thus CSO/DAX works fine (such as the case of Minis).
