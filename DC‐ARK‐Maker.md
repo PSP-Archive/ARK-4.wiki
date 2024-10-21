@@ -1,6 +1,7 @@
 ### DC-ARK-Maker ( MagicMemoryCreator )
 
 <img src=".res/DC-ARK-Maker.png" alt="DC-ARK-Maker" width="300" style="margin-left: 5%;"/>
+Allows to create a Magic Memory Stick using a PC via a fancy GUI. Compatible with Windows, Linux and Mac (Intel or ARM).
 
 
 #### Options breakdown
@@ -11,16 +12,18 @@
 
 3. `1.50 Kernel Addon` : Will enable 1.50 homebrew to be played on PSP 1K's (ONLY!).
 
-4. `Legacy IPL ( 1000s and early 2000s Models ONLY! )` : This will add the classic TM IPL to allow multi booting CFW's. It is **recommended** to leave this disabled. 
+4. `Legacy IPL ( 1000s and early 2000s Models ONLY! )` : This will add the classic TM IPL to allow multi booting CFW's. It is **recommended** to leave this disabled.
 
 
 #### Prerequisites 
 
-1. Download <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">ARK-4</a>
+- Download <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">ARK-4</a>
 
-2. **If you have multiple adapters in your PC please unplug all but 1 to use for this.**
+- Requires Python 3.
 
-3. Your memory stick must be formatted to leave enough space for the boot sector, most original memory sticks already are, but SD cards usually aren't. This can be done with other apps or command line tools. This guide will not cover this (for the moment at least).
+- **If you have multiple adapters in your PC please unplug all but 1 to use for this.**
+
+- Your memory stick must be formatted to leave enough space for the boot sector, most original memory sticks already are, but SD cards usually aren't. This can be done with other apps or command line tools. This guide will not cover this (for the moment at least).
 
 
 #### Setup & Steps
@@ -29,7 +32,7 @@
 
 2. Install `python3` on your PC, make sure you add it to you path.
 
-3. Open a Terminal/PowerShell/Command Prompt as Root/Administrator in the `MagicMemoryCreator` folder (probably will have to cd to the path as admin user)
+3. Open a Terminal/PowerShell/Command Prompt as Root/Administrator in the `MagicMemoryCreator` folder (probably will have to cd to the path as admin user).
 
 4. Depending on your OS this command may change:
 
