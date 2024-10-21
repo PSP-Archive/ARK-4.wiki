@@ -63,7 +63,5 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 13. On compatible models, use the `Advanced VSH Menu` setting `Convert Battery` to create a `Pandora` battery.
 
-14. Using either a `Pandora` or an `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio`.
-
-15. ( If using the 1.50 Kernel Addon ONLY ), once you are in DCARK and selected the `Boot 6.61 ARK from MemoryStick` option, run `ARK 150 Addon Installer` you only have to do this once.
+14. Using either a `Pandora` or a `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio`.
 
