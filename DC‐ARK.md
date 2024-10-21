@@ -64,4 +64,4 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 14. Using either a `Pandora` or a `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio`.
 
 <h3><u>Setup & Install (PC Method)</u></h3>
-Refer to this guide here for the PC method: https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker
+Refer to this guide here for the PC method: <a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker">Magic Memory Creator</a>
