@@ -1,6 +1,7 @@
 ### DC-ARK-Maker ( MagicMemoryCreator )
 
 <img src=".res/DC-ARK-Maker.png" alt="DC-ARK-Maker" width="300" style="margin-left: 5%;"/>
+<br>
 Allows to create a Magic Memory Stick using a PC via a fancy GUI. Compatible with Windows, Linux and Mac (Intel or ARM).
 
 
