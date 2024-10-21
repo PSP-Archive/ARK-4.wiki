@@ -29,11 +29,14 @@ The effect of Vanilla Mode is temporary and goes away on the next game boot or r
 
 <p>
 For any PSP user that has a Permanent installation (i.e. Infinity or cIPL), you always have the option to boot the console in Official Firmware mode, which completely disables all Custom Firmware functionality until the next full reboot.
-Pandora or Baryon Sweeper (for PSP)
+</p>
 
+## Despertar del Cementerio (for PSP)
+
+<p>
 If the console is Bricked and none of the above helps recovering the system, the last resort is to use a Pandora Battery or Baryon Sweeper in combination with a Magic Memory Stick.
 
-You can find steps to install Despertar del Cementerio for Pandora models in this document.
+You can find steps to install Despertar del Cementerio Version 10 for all models in this document.
 
-For Baryon Sweeper users, you can use this tutorial <a href="https://www.psx-place.com/threads/update-baryon-sweeper-unbrick-psp-1000-2000-3000-psp-slim-04g-07g-09g-psp-street-11g-model.32503" target="_blank">here</a>
+If you have previously installed `New cIPL` on your PSP and it's still intact, you will be able to boot into DC10 by holding the `L Trigger` when powering on the device.
 </p>
