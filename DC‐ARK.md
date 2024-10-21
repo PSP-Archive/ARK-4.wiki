@@ -7,14 +7,12 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 <h3><u>Prerequisites</u></h3>
 
- 1. You have to already be running <b>any</b> CFW to install DC-ARK.
+ - You have to have a `Pandora battery` or `Baryon Sweeper` to use this.
 
- 2. You have to have a `Pandora battery` or `Baryon Sweeper` to use this.
-
- 3. You **can** have `6.61 ARK-4 cIPL` with new cIPL to boot into `DC ARK` holding LT
+ - You **can** have `6.61 ARK-4 cIPL` with new cIPL to boot into `DC ARK` holding LT.
 
 
-<h3><u>Setup & Install</u></h3>
+<h3><u>Setup & Install (PSP Method)</u></h3>
 
 <b>** ONLY IF YOU GET IPL OUT OF SPACE DO NUMBER 1 ** </b> Fun fact you should never, but just in case.
 
@@ -65,3 +63,5 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 14. Using either a `Pandora` or a `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio`.
 
+<h3><u>Setup & Install (PC Method)</u></h3>
+Refer to this guide here for the PC method: https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker
