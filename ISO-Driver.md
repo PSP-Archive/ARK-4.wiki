@@ -51,7 +51,7 @@ The Following table shows each format in relation to compression, speed and othe
         <td>Great</td>
         <td>Slow</td>
         <td>Any (2K is Standard)</td>
-        <th>Booster</th>
+        <td>Booster</td>
         <td>Uses same de/compression algorithm as DAX, but a lighter structure. While it supported any block size, the standard was 2K (it was also the only size allowed by compression tools, including the official one) in contrast to DAX's 8K. Traditionally this meant DAX was faster as it had to process less blocks than CSO, but this is no longer true with the new reader, thus they both perform the same regardless of block size. However this also means that standard 2K CSO is bigger than DAX, but CSO compressed using the same 8K block size as DAX actually produces a smaller image. Meaning that an 8K CSO is supperior to DAX in every way (this could be the reason DAX himself dropped support for DAX in favor of CSO, though the M33 driver never supported anything other than 2K CSO).</td>
     </tr>
     <tr>
