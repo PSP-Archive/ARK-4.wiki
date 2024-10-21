@@ -35,7 +35,7 @@ Regarding Compressed ISO formats, the new algorithm is the same for all of them,
 
 The Following table shows each format in relation to compression, speed and other variables, along with commentary.
 
-<table>
+<table style="width:100%">
     <tr style="text-align:center;">
         <th>Format</th>
         <th>Algorithm</th>
