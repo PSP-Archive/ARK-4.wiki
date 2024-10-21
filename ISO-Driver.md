@@ -37,57 +37,39 @@ The Following table shows each format in relation to compression, speed and othe
 
 <table style>
     <tr style="text-align:center;">
-        <th>Format</th>
-        <th>Algorithm</th>
-        <th>Compression Ratio</th>
-        <th>Decompression Speed</th>
-        <th>Block Size</th>
-        <th>Author</th>
+        <th>Format and Author</th>
+        <th>Specs</th>
+        <th>Compression Ratio vs Decompression Speed</th>
         <th>Comments</th>
     </tr>
     <tr>
-        <th>CSO</th>
-        <td>DEFLATE</td>
-        <td>Great</td>
-        <td>Slow</td>
-        <td>Any (2K is Standard)</td>
-        <td>Booster</td>
+        <th>CSO by Booster</th>
+        <td>Supported Algorithm: DEFLATE<br><br>Supported Block Size: Any (2K is Standard)</td>
+        <td>Great compression size, Slow decompression speed</td>
         <td>Uses same de/compression algorithm as DAX, but a lighter structure. While it supported any block size, the standard was 2K (it was also the only size allowed by compression tools, including the official one) in contrast to DAX's 8K. Traditionally this meant DAX was faster as it had to process less blocks than CSO, but this is no longer true with the new reader, thus they both perform the same regardless of block size. However this also means that standard 2K CSO is bigger than DAX, but CSO compressed using the same 8K block size as DAX actually produces a smaller image. Meaning that an 8K CSO is supperior to DAX in every way (this could be the reason DAX himself dropped support for DAX in favor of CSO, though the M33 driver never supported anything other than 2K CSO).</td>
     </tr>
     <tr>
-        <th>DAX</th>
-        <td>DEFLATE</td>
-        <td>Great</td>
-        <td>Slow</td>
-        <td>8K Only</td>
-        <td>Dark_Alex</td>
+        <th>DAX by Dark_Alex</th>
+        <td>Supported Algorithm: DEFLATE<br><br>Supported Block Size: 8K Only</td>
+        <td>Great compression size, Slow decompression speed</td>
         <td>A competing format of CSO, it uses a slightly different structure though the compression algorithm is the same. The original version did not allow for Non-Compressed sectors, a feature added on Version 1, though in a complicated and inefficient way. Though the format used to be faster than CSO, this was merely due to unoptimized IO access in the older drivers. Eventually support for the format was dropped with the M33 CFW.</td>
     </tr>
     <tr>
-        <th>JSO</th>
-        <td>LZO or DEFLATE</td>
-        <td>Average</td>
-        <td>Good</td>
-        <td>Any</td>
-        <td>Uncle Jam</td>
+        <th>JSO by Uncle Jam</th>
+        <td>Supported Algorithm: LZO or DEFLATE<br><br>Supported Block Size: Any</td>
+        <td>Average compression size, Fast decompression speed</td>
         <td>This format was created long ago as a response to the slow nature of unoptimized cso/dax readers of the time and combined technical aspects of both CSO and DAX while also adding its own unique features. It attempted to improve speed by adding support for LZO de/compression format, however this had relatively bad results since the main issue with speed on those old drivers was the heavily unoptimized IO calls. It supported either LZO or DEFLATE, but both couldn't be used at the same time on a single file.</td>
     </tr>
     <tr>
-        <th>ZSO</th>
-        <td>LZ4</td>
-        <td>Worst</td>
-        <td>Best</td>
-        <td>Any (2K is Standard)</td>
-        <td>Codestation</td>
+        <th>ZSO by Codestation</th>
+        <td>Supported Algorithm: LZ4<br><br>Supported Block Size: Any (2K is Standard)</td>
+        <td>Worst compression size, Fastest decompression speed</td>
         <td>This format was created as another late attempt at improving compressed ISO speeds, this time using the incredibly fast LZ4 de/compression algorithm. It was soon after discovered that it wasn't just the compression algorithm that affected the speed of CSO, but the main bottleneck was in the incredibly huge amount of IO calls being done for every single data request by the game (as opposed to a single IO call per data request on ISO). This meant that now standard CSO performs well enough for most cases.</td>
     </tr>
     <tr>
-        <th>CSOv2</th>
-        <td>LZ4 and DEFLATE</td>
-        <td>Good</td>
-        <td>Good</td>
-        <td>Any (8K is Standard)</td>
-        <td>UnknownBrackets</td>
+        <th>CSOv2 by UnknownBrackets</th>
+        <td>Supported Algorithm: LZ4 and DEFLATE<br><br>Supported Block Size: Any (8K is Standard)</td>
+        <td>Good compression size, Good decompression speed</td>
         <td>An attempt at combining the good compression ratio of CSO with the great decompression speed of ZSO, it also has some technical aspects from JSO (such as multiple algorithm support and detection of non-compressed blocks). In this format each block is compressed with either algorithm, meaning that both algorithms are used at the same time throught the file.</td>
     </tr>
 </table>
