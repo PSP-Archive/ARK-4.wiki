@@ -90,7 +90,8 @@ A little bit after the creation of CSO and DAX, a third competitor named JSO ent
 
 Most ISO Drivers (i.e. SE and OE) for a while would implement support for both formats, though eventually Dark_Alex (the most famous PSP CFW developer of all time) would drop support for his own DAX format when the M33 CFW was created.
 
-Interestingly enough, the speed differences between DAX and CSO related to the block size all goes away with a properly I/O optimized driver.
+Because DAX offered faster speeds and better compression than standard CSO files, even though it went unsupported the format went on to gain a sort of niche following and an aura of being the "superior even if not popular format", pretty similar to what happened to Betamax.
+Interestingly enough, the speed differences between DAX and CSO related to the block size all goes away with a properly I/O optimized driver, and a CSO file created using 8K blocks will provide better compression ratio than DAX.
 
 Fast forward to the end of the PRO era and a new fourth format arrives in the scene. Created by Codestation, the ZSO format uses the same exact binary structure of a CSO, with the difference of using the much faster LZ4 algorithm to handle compression. The LZ4 algorithm is the fastest algorithm available, though the speed is traded off with compression ratio, having the worst among the different formats. The format however reached the same dead end that JSO had found in the day: the bottleneck and main issue that slows down CSO is not the compression algorithm, but the huge amount of I/O calls being issued when reading any compressed format. Once this bottleneck was aliviated, the original CSO format became much faster to use and therefore most people decided to stick with it instead of migrating to ZSO. Where ZSO did find more success was in the PSP's sister bigger console, the PS2.
 
