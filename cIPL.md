@@ -1,6 +1,6 @@
 <p>ARK_cIPL: Works on every retail model (1K, 2K, 3K, Go and Street), testkits/CEX2DEX with 6.60 Testing Tool Firmware, and DTP-T1000 devkit models on 6.60 Development Tool Firmware<br>
 
-<b>Note: For new cIPL 6.61 is required. Classic cIPL works on both 6.60 and 6.61 on supported models.</b>
+<b>Note: For new cIPL 6.60 or 6.61 is required works on all PSP models. Classic cIPL works on both 6.60 and 6.61 on supported models.</b>
 
 <p><b>What is cIPL?</b>
 <br />
