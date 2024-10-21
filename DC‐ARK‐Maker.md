@@ -20,6 +20,8 @@
 
 2. **If you have multiple adapters in your PC please unplug all but 1 to use for this.**
 
+3. Your memory stick must be formatted to leave enough space for the boot sector, most original memory sticks already are, but SD cards usually aren't. This can be done with other apps or command line tools. This guide will not cover this (for the moment at least).
+
 
 #### Setup & Steps
 
