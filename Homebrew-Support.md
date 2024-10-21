@@ -2,9 +2,9 @@ ARK-4 has full support for launching unsigned homebrew, either directly from the
 All usermode homebrew since FW `3.71` onwards work fine, while kernelmode homebrew might require a `6.60` or `6.61` build.
 
 
-## Legacy install paths and naming
+## Legacy ePSP install paths and naming
 
-Homebrew must be installed on `/PSP/GAME/` to be launchable by the XMB and Custom Launcher, however the Custom Launcher also adds support for using `/PSP/APPS/` and `/PSP/VHBL/` as folders to store your homebrew, this is done for backwards compatibility with homebrew installed using the TN-CEF, ARK-2 and VHBL formats, this includes using `wmenu.bin`, `VBOOT.PBP` and `FBOOT.PBP` as alternatives to `EBOOT.PBP`.
+Homebrew must be installed on `/PSP/GAME/` to be launchable by the XMB and Custom Launcher, however the Custom Launcher also adds support for using `/PSP/APPS/` and `/PSP/VHBL/` as folders to store your homebrew, this is done for backwards compatibility with homebrew installed using the TN-CEF, ARK-2 or VHBL formats, this includes using `wmenu.bin`, `VBOOT.PBP` and `FBOOT.PBP` as alternatives to `EBOOT.PBP`.
 
 
 ## Legacy 1.50 Homebrew
