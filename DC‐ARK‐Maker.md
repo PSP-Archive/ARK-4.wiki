@@ -31,7 +31,7 @@ Allows to create a Magic Memory Stick using a PC via a fancy GUI. Compatible wit
 
 1. Extract `MagicMemoryCreator` folder from `ARK4.zip`
 
-2. Install `python3` on your PC, make sure you add it to you path.
+2. Install `python3` on your PC, make sure you add it to your path.
 
 3. Open a Terminal/PowerShell/Command Prompt as Root/Administrator in the `MagicMemoryCreator` folder (probably will have to cd to the path as admin user).
 
