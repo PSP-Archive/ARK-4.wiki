@@ -39,7 +39,7 @@ The patch to re-enable CDDA has been added into ARK's `PopCorn` module (the cust
 ## Custom Config
 
 The PS1 emulator for PSP/Vita (POPS) allows for custom configuration to be injected in the structure of the PBP, allowing per-game fixes.
-With ARK you can implement these custom patches in a single external file `CONFIG.PBP`, stored alongside the `EBOOT.PBP` without the need to be injected into it as the CFW will do that for you on-the-fly.
+With ARK you can implement these custom patches in a single external file `CONFIG.BIN`, stored alongside the `EBOOT.PBP` without the need to be injected into it as the CFW will do that for you on-the-fly.
 
 For more information on research into POPS configuration files: https://gbatemp.net/threads/pops-on-psp-vita-config-research.607286/
 
