@@ -1,8 +1,8 @@
-### PSP 1K Retail to Testing Tools
+### PSP 1K Retail to Testing Tool
 
 ##### Prerequisites / Notes
 
-- Know that there are multiple paths to take this is more of a soft tutorial. If you know a better way to do some steps by all means go ahead.
+- You need a 1K model PSP.
 
 ### Setup
 
