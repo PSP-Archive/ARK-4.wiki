@@ -16,7 +16,7 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 <b>** ONLY IF YOU GET IPL OUT OF SPACE DO NUMBER 1 ** </b> Fun fact you should never, but just in case.
 
-1. <b>OPTIONAL</b> The Memory Stick need to have enough space for the boot sector. You can use <a href="https://dlhb.gamebrew.org/psphomebrew/psptool.7z">PSP Tool</a> to do so.
+1. <b>OPTIONAL</b> The Memory Stick need to have enough space for the boot sector. You can use <a href="https://github.com/krazynez/psptool/releases/download/v169/psptool.zip">PSP Tool</a> to do so.
 
     <b>Note:</b> DC-ARK will error on writing ipl if you do not have enough space then this step will be <b>REQUIRED</b>
 
