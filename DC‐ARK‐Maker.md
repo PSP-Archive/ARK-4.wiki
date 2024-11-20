@@ -13,7 +13,7 @@ Allows to create a Magic Memory Stick using a PC via a fancy GUI. Compatible wit
 
 3. `1.50 Kernel Addon` : Will enable 1.50 homebrew to be played on PSP 1K's (ONLY!).
 
-4. `Legacy IPL ( 1000s and early 2000s Models ONLY! )` : This will add the classic TM IPL to allow multi booting CFW's. It is **recommended** to leave this disabled.
+4. `Legacy IPL ( 1000s and early 2000s Models ONLY! )` : This will add the classic TM IPL to allow multi booting CFW's. It is recommended to leave this **disabled**.
 
 
 #### Prerequisites 
