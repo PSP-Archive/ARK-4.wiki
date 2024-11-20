@@ -2,21 +2,21 @@
 <b>What are TM and DC?<br>
 Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to redirect flash access to ms allowing firmwares to be loaded off the Memory Stick.
 <br>
-<b>Despertar del Cementerio:</b> Uses Time Machine to load CFW off the Memory Stick, provides an interface that allows for various actions to be performed including flashing ARK CFW/OFW.
+<b>Despertar del Cementerio:</b> Software for recovering from bricks. Uses Time Machine to load CFW off the Memory Stick, provides an interface that allows for various actions to be performed including flashing ARK CFW/OFW, backing up and restoring nand and booting CFW from memory stick.
 </p>
 
 <h3><u>Prerequisites</u></h3>
 
- - You have to have a `Pandora battery` or `Baryon Sweeper` to use this.
+ - You have to have a `Pandora Battery` or `Baryon Sweeper` to use this.
 
- - You **can** have `6.61 ARK-4 cIPL` with new cIPL to boot into `DC ARK` holding LT.
+ - You **can** have `6.61 ARK-4 cIPL` with new cIPL to boot into `DC ARK` by holding LT.
 
 
 <h3><u>Setup & Install (PSP Method)</u></h3>
 
-<b>** ONLY IF YOU GET IPL OUT OF SPACE DO NUMBER 1 ** </b> Fun fact you should never, but just in case.
+<b>** ONLY IF YOU GET IPL OUT OF SPACE DO NUMBER 1 ** </b>.
 
-1. <b>OPTIONAL</b> The Memory Stick need to have enough space for the boot sector. You can use <a href="https://github.com/krazynez/psptool/releases/download/v169/psptool.zip">PSP Tool</a> to do so.
+1. <b>OPTIONAL</b> The Memory Stick need to have enough space for the boot sector. This is usually the case for legit memory sticks, but not such case for genericly-formatted SD cards. You can use <a href="https://github.com/krazynez/psptool/releases/download/v169/psptool.zip">PSP Tool</a> to do so. There are ways to do this on PC via command line but we won't be covering that.
 
     <b>Note:</b> DC-ARK will error on writing ipl if you do not have enough space then this step will be <b>REQUIRED</b>
 
@@ -24,7 +24,7 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
  
     1. Once you are in PSP Tool, click <code>Memory Stick Options</code>.
     2. <code>Format Memory Stick</code>.
-    3. <code>Yes</code>. 
+    3. <code>Yes</code>.
 
 2. Open ARK4.zip unless already opened.
 
