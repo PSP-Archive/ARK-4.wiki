@@ -1,5 +1,5 @@
 <p>
-<b>What is Time Machine and DdC?<br>
+<b>What are TM and DC?<br>
 Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to redirect flash access to ms allowing firmwares to be loaded off the Memory Stick.
 <br>
 <b>Despertar del Cementerio:</b> Uses Time Machine to load CFW off the Memory Stick, provides an interface that allows for various actions to be performed including flashing ARK CFW/OFW.
