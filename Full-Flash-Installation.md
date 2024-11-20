@@ -1,6 +1,6 @@
 <p>Allows ARK-4 to be ran entirely from flash, allowing you to remove the entire <code>ARK_01234</code> folder and/or the Memory Stick&#8482;</p>
 
-<p>Most of the installed files will be small CFW modules that can fit in flash0 such as the VSH Menu, XMB Control, etc. Update server file will be stored in <code>flash1:/UPDATER.TXT</code>, and the current settings file will be copied to `flash1:/SETTINGS.TXT`.</p>
+<p>Most of the installed files will be small CFW modules that can fit in flash0 such as the VSH Menu, XMB Control, etc. Update server file will be stored in <code>flash1:/UPDATER.TXT</code>, and the current settings file will be copied to <code>flash1:/SETTINGS.TXT</code>.</p>
 
 <p>Not all extra files can be installed to flash due to limited space, this means that the fancy Custom Launcher is now replaced with the much simpler `PRO Shell` and there are no translations available.</p>
 
