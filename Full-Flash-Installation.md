@@ -2,11 +2,11 @@
 
 <p>Most of the installed files will be small CFW modules that can fit in flash0 such as the VSH Menu, XMB Control, etc. Update server file will be stored in <code>flash1:/UPDATER.TXT</code>, and the current settings file will be copied to <code>flash1:/SETTINGS.TXT</code>.</p>
 
-<p>Not all extra files can be installed to flash due to limited space, this means that the fancy Custom Launcher is now replaced with the much simpler `PRO Shell` and there are no translations available.</p>
+<p>Not all extra files can be installed to flash due to limited space, this means that the fancy Custom Launcher is now replaced with the much simpler <code>PRO Shell</code> and there are no translations available.</p>
 
-<p>Though it's a Full Flash Installation, CFW Settings and other CFW files are installed in <code>??0:/SEPLUGINS/</code> whenever one is available (which is used as the default ARK path when no <code>SAVEDATA</code> folder is available). This means that ARK will still prioritize using the memory stick for certain things like settings.</p>
+<p>Though it's a Full Flash Installation, CFW Settings and other CFW files are installed in <code>SEPLUGINS</code> whenever one is available (which is used as the default ARK path when no <code>ARK_01234</code> savedata folder is available). This means that ARK will still prioritize using the memory stick for certain things like settings.</p>
 
-<p>If you run ARK Updater, the <code>ARK_01234</code> folder will be re-created and ARK will go back to using the files stored in this savedata folder as long as it's available. If the memory stick is removed or the savedata folder deleted then ARK will go back to `Classic` mode.</p>
+<p>If you run ARK Updater, the <code>ARK_01234</code> folder will be re-created and ARK will go back to using the files stored in this savedata folder as long as it's available. If the memory stick is removed or the savedata folder deleted then ARK will go back to using files installed in flash.</p>
 
 <h3><u>Prerequisites</u></h3>
 
