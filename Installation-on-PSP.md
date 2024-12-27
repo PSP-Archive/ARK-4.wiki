@@ -9,17 +9,11 @@
 
 3. Connect PSP to PC
 
-4. Copy ARK_01234
+4. Copy `ARK_01234` to `/PSP/SAVEDATA/` on the memory stick.
 
-    1. If using a PSP GO to `ef0:/PSP/SAVEDATA/`
+5. Copy `ARK_Loader` to `/PSP/GAME/` on the memory stick
 
-    2. If using **ANY** other PSP or GO's internal storage is not working: `ms0:/PSP/SAVEDATA/`
-
-5. Copy ARK_Loader
-
-    1. If using a PSP GO to `ef0:/PSP/GAME/`
-
-    2. If using **ANY** other PSP or GO's internal storage is not working: `ms0:/PSP/GAME/`
+    2. `PSP Go` users can use either internal or external memory, just make sure the savedata and loaders are on the same device.
 
 6. Properly unmount PSP from PC first, then on the PSP disconnect from USB Mode.
 
