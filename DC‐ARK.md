@@ -32,13 +32,6 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
     1. PSP GO users Download [Sony PSP Update 6.61](http://du01.psp.update.playstation.org/update/psp/image2/us/2014_1212_fd0f7d0798b4f6e6d32ef95836740527/EBOOT.PBP) here.
 
-
-    3a. If using a PSP 1K (1000) you can use 1.50 Kernel Addon Installer as well within the zip `PSP/ARK_150Addon` this will require 1.50 OFW. Place `ARK_150Addon` folder in `??0:/PSP/GAME/`
-
-    3b. Download [Sony PSP Update 1.50](https://archive.org/download/psp_ofw_firmwares/PSP/150.PBP) here
-
-    3c. Place `150.PBP` on the root of th  memory stick.
-
 4. Rename it to `661.PBP`
 
     1. PSP GO users rename it to `661GO.PBP`
