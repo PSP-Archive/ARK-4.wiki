@@ -15,18 +15,23 @@
         <th>Availability</th>
     </tr>
     <tr>
+        <td>L+R+Down+Select</td>
+        <td>Fast exit to VSH</td>
+        <td>Anytime</td>
+    </tr>
+    <tr>
         <td>L+R+Down+Start</td>
-        <td>Custom Launcher</td>
+        <td>Fast exit to Custom Launcher</td>
         <td>Anytime</td>
     </tr>
     <tr>
         <td>L2+R2+Down+Start</td>
-        <td>Custom Launcher</td>
+        <td>Fast exit to Custom Launcher</td>
         <td>Anytime (ARK-X)</td>
     </tr>
     <tr>
         <td>L1+R1+Down+Start</td>
-        <td>Custom Launcher</td>
+        <td>Fast exit to Custom Launcher</td>
         <td>Anytime (ARK-X VitaTV)</td>
     </tr>
     <tr>
