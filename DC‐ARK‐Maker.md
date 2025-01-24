@@ -61,7 +61,7 @@ Allows to create a Magic Memory Stick using a PC via a fancy GUI. Compatible wit
 
 10. If you have a `GO` select `PSP GO Model (ONLY!)` now.
 
-11. If you have a `1K (1000)` you can select the `1.50 Kernel Addon` Option. This will enable 1.50 Homebrew to work within DCARK. This is optional and not required for DCARK to work itself, only for 1.50 Homebrew within DCARK.
+11. If you have a `1K (1000)` you can select the `1.50 Kernel Addon` Option. This will enable 1.50 Homebrew/Boot into 1.50 ARK-4 CFW to work within DCARK. This is optional and not required for DCARK to work itself, only for 1.50 Homebrew within DCARK. Or booting into 1.50 CFW.
 
 12. Click `Run` Button it will show like this:
 
