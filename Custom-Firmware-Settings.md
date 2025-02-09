@@ -21,7 +21,7 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Sets the CPU to 133MHz and the BUS to 66MHz.</td>
 </tr>
 <tr>
-    <td>Balanced Energy Mode</td>
+    <td>Balanced Clock Speed</td>
     <td>Forces the CPU clock to 222MHz and the BUS to 111MHz.</td>
 </tr>
 <tr>
