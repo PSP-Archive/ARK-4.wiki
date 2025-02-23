@@ -25,6 +25,7 @@ After lots of work getting the same `ARK` binaries to properly work on both PSP 
     <li><code>davee</code> for his modern iplsdk compatible with all models.</li>
     <li><code>balika011</code> for DC9 and New cIPL implementations up to 3g devices.</li>
     <li><code>TheFl0w</code> (aka. Total_Noob) for his advancements and research in CFW development and overall contributions to the scene.</li>
+    <li><code>Moment</code>for his WPA2 patches that allowed the PSP to be back online.</li>
     <li><code>Codestation</code> for his incredible work improving CSO speeds and creating the ZSO format.</li>
     <li><code>pyroesp</code> for his excellent work improving VSH Menu and refactoring code.</li>
     <li><code>TheSubPlayer</code> for all the wonderful themes made for the custom launcher.</li>
