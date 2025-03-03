@@ -54,7 +54,7 @@
     </tr>
     <tr>
         <td>vPSP</td>
-        <td>Adrenaline-patched PS Vita's emulated PSP. The Adrenaline patches makes it behave more similar to a real PSP, hence a true Virtual PSP.</td>
+        <td>Adrenaline-patched pspemu with mixed PSP/PS1 mode. The Adrenaline patches makes it behave more similar to a real PSP, hence a true Virtual PSP.</td>
     </tr>
     <tr>
         <td>POPS</td>
