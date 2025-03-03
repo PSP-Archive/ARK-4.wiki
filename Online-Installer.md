@@ -19,3 +19,8 @@ Great step by step guide
 <img width="500" src=".res/screenshots/lucid_site.jpg" alt="Lucid Site">
 
 <img width="500" src=".res/screenshots/lucid_site_2.jpg" alt="Lucid Site">
+
+
+<p><h3>ARK-4 Assistant PC GUI</h3></p>
+
+https://www.reddit.com/r/psphacks/comments/1iz26qy/release_ark4_assistant_install_ark4_with_ease/
