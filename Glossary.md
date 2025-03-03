@@ -38,7 +38,7 @@
     </tr>
     <tr>
         <td>pspemu</td>
-        <td>PlayStation Portable Emulator (PS Vita)</td>
+        <td>PlayStation Portable Emulator (PS Vita). Uses real PSP hardware for CPU and GPU with peripherals being HLE.</td>
     </tr>
     <tr>
         <td>CEF (eCFW)</td>
@@ -46,11 +46,11 @@
     </tr>
     <tr>
         <td>ePSP</td>
-        <td>PS Vita's emulated PSP. Uses real PSP hardware for CPU and GPU with peripherals being HLE.</td>
+        <td>PS Vita's stock pspemu in PSP mode.</td>
     </tr>
     <tr>
         <td>ePSX</td>
-        <td>PS Vita's emulated PS1. Uses a modified version of POPS running on the Vita's built-in PSP hardware with sound emulation and screen upscaling handled by the native Vita hardware/software. It uses the same pspemu as ePSP, with a flag that changes its behavior when playing PS1 games.</td>
+        <td>PS Vita's stock pspemu in PS1 mode. Uses a modified version of POPS running on the Vita's built-in PSP hardware with sound emulation and screen upscaling handled by the native Vita hardware/software. It uses the same pspemu as ePSP, with a flag that changes its behavior when playing PS1 games.</td>
     </tr>
     <tr>
         <td>vPSP</td>
