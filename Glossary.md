@@ -89,7 +89,19 @@
         <td>Qt Content Manager Assistant</td>
     </tr>
     <tr>
+        <td>ms0</td>
+        <td>Standard PSP Memory Stick.</td>
+    </tr>
+    <tr>
+        <td>ef0</td>
+        <td>PSP-Go Internal Memory Card.</td>
+    </tr>
+    <tr>
         <td>??0</td>
         <td>question marks could mean <code>ms</code> or <code>ef</code> depending on PSP model.</td>
+    </tr>
+    <tr>
+        <td>ux0</td>
+        <td>Standard PS Vita Memory Stick.</td>
     </tr>
 </table>
