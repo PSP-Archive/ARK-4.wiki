@@ -55,6 +55,7 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 13. On compatible models, use the `Advanced VSH Menu` setting `Convert Battery` to create a `Pandora` battery.
 
 14. Using either a `Pandora` or a `Baryon Sweeper` with your newly created <code>Magic Memory Stick&#8482;</code> to boot into `Despetar del Cementerio`.
+    You can also boot into `DCARK` with new cIPL installed on your device by holding Left Trigger on booting.
 
 <h3><u>Setup & Install (PC Method)</u></h3>
 Refer to this guide here for the PC method: <a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK%E2%80%90Maker">Magic Memory Creator</a>
