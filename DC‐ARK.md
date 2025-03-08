@@ -40,7 +40,7 @@ Time Machine:</b> Loads cIPL off the Memory stick. Patches official firmware to 
 
 6. Put the `661.PBP` or `661GO.PBP` on the root of the Memory Stick.
 
-7. Extract `DC-ARK` from within the PSP folder of ARK4.zip to `ms0:/PSP/GAME/` 
+7. Extract `ARK_DC` from within the PSP folder of ARK4.zip to `ms0:/PSP/GAME/` 
 
 8. Safely unmount PSP from PC
 
