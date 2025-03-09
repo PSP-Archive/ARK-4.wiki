@@ -68,7 +68,9 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>Different PSP Firmware versions had different compatibility with PS1 games. Popsloader was created so you can load older versions of the PS1 emulator, which is necessary for some games to load or work properly.</p>
 <p>This plugin should be enabled for <code>POPS</code> (aka <code>PS1</code>) mode.</p>
 
-<p>If using PopsLoader, it is recommneded to also install the <a href="https://github.com/ticky/cdda_enabler/releases/latest">CDDA Enabler</a> plugin.</p> 
+<p>If using PopsLoader, it is recommneded to also install the <a href="https://github.com/ticky/cdda_enabler/releases/latest">CDDA Enabler</a> plugin.</p>
+
+<p>When using ARK it doesn't matter if you download v3 or v4i, since the main differences between the two is that v4i added support for 6.61 and ME CFW, however none of these are really necessary since ARK will already patch 6.60 plugins to work on 6.61 and it also uses the PRO API instead of ME.</p>
 
 <p><a href="https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/popsloader/popsloader_v3.tar.gz">Download PopsLoader V3 Here</a></p> 
 <p><a href="https://archive.org/download/popsloader-v-4i/Popsloader_v4i.7z">Download PopsLoader V4i Here</a></p> 
@@ -95,7 +97,7 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p><a href="https://archive.org/download/gtavcscheatdevice/gtavcscheatdevice.rar">Download GTA VCS cheatdevice Here</a></p> 
 <p><a href="https://github.com/Freakler/CheatDeviceRemastered/releases/latest">Download CheatDeviceRemastered Here</a></p> 
 
-<p>This plugin can be enabled for <code>GAME</code> mode, however you should really specify by </code>GAME ID</code>or any other runlevel.</p>
+<p>This plugin can be enabled for <code>GAME</code> mode, however you should really specify by </code>GAME ID</code>.</p>
 
 ## CWCheat
 <p>A cheat device compatible with every game. Requires an updated cheat database to recognize most games.</p>
