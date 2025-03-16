@@ -151,5 +151,6 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 ## ZeroVSH Patcher
 <p>A very powerful plugin that allows unlocking certain XMB features, most noticeable is being able to use PSP Go clock and calendar on non-Go models.</p>
 <p>Can only be enabled on XMB, does not work on Custom Launcher.</p>
+<p>Some features are not available to 1K users.</p>
 <p>This plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
 <p><a href="https://github.com/NightStar3/zerovsh-patcher/releases">Download ZeroVSH Patcher Here</a></p>
