@@ -154,3 +154,7 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>Some features are not available to 1K users.</p>
 <p>This plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
 <p><a href="https://github.com/NightStar3/zerovsh-patcher/releases">Download ZeroVSH Patcher Here</a></p>
+
+## Adrenaline USB Enabler
+Some PSP games have special USB connection with PS2 and/or PS3 games. This plugin fixes any issues when doing this connection on a PS Vita.
+https://github.com/isage/adrenaline_usb_enabler/tree/master
