@@ -28,7 +28,7 @@ The effect of Vanilla Mode is temporary and goes away on the next game boot or r
 ## Official Firmware (for PSP Permanent Installations)
 
 <p>
-For any PSP user that has a Permanent installation (i.e. Infinity or cIPL), you always have the option to boot the console in Official Firmware mode, which completely disables all Custom Firmware functionality until the next full reboot.
+For any PSP user that has a Permanent installation (i.e. Infinity or cIPL), you always have the option to boot the console in Official Firmware mode, which completely disables all Custom Firmware functionality until the next full reboot. This can be done by holding Home button while powering on the console.
 </p>
 
 ## Despertar del Cementerio (for PSP)
