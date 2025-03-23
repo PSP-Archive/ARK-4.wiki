@@ -1,5 +1,10 @@
 <h1 style="text-align:center;">ARK-4 PSP Installation Walk-through</h1>
 
+<p>
+For an easy-to-use App that will let you install ARK from PC: https://www.reddit.com/r/psphacks/comments/1iz26qy/release_ark4_assistant_install_ark4_with_ease/
+</p>
+
+Otherwise for manual installation:
 
 1. Download latest release <a href="https://github.com/PSP-Archive/ARK-4/releases/latest">here</a>
 
