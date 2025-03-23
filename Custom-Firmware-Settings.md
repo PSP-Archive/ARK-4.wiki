@@ -29,8 +29,8 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Boot into Custom Launcher (ARK Menu) instead of XMB.</td>
 </tr>
 
-<tr> <td>Force Extra Memory</td>
-    <td>Enables high memory on all models besides 1K.</td>
+<tr> <td>Use Extra Memory</td>
+    <td>Enables extra memory on all models besides 1K. By default it is set to "Auto", meaning that it will only be enabled on certain homebrew that require it, but will be disabled otherwise (i.e retail PSP games). When set to "Forced" it will be enforced on every homebrew and retail PSP games. Extra RAM is never enabled on PS1 or XMB.</td>
 </tr>
 <tr>
     <td>Memory Stick Speedup</td>
@@ -43,7 +43,7 @@ However if you prefer you can also manually handle the settings yourself.
 
 <tr>
     <td>Skip Sony Logos</td>
-    <td>Skips Coldboot and Gameboot logos</td>
+    <td>Skips Coldboot and/or Gameboot logos</td>
 </tr>
 <tr>
     <td>Hide PIC0 and PIC1</td>
