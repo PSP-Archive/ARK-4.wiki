@@ -96,6 +96,7 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Enables old plugins support on PSP Go (redirects ms0 to ef0)</td>
 </tr>
 </table>
+Note: PSP Go `Pause Feature` will be automatically `disabled` when either `Extra RAM` or `Inferno Cache` are `enabled`.
 
 ### Game Section
 
