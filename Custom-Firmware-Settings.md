@@ -30,7 +30,7 @@ However if you prefer you can also manually handle the settings yourself.
 </tr>
 
 <tr> <td>Use Extra Memory</td>
-    <td>Enables extra memory on all models besides 1K. By default it is set to "Auto", meaning that it will only be enabled on certain homebrew that require it, but will be disabled otherwise (i.e retail PSP games). When set to "Forced" it will be enforced on every homebrew and retail PSP games. Extra RAM is never enabled on PS1 or XMB.</td>
+    <td>Enables extra memory on all models besides 1K. By default it is set to "Auto", meaning that it will only be enabled on certain homebrew (in EBOOT format) that require it, but will be disabled otherwise (i.e retail PSP games). When set to "Forced" it will be enforced on every homebrew and retail PSP games. Extra RAM is never enabled on PS1 or XMB.</td>
 </tr>
 <tr>
     <td>Memory Stick Speedup</td>
