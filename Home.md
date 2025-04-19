@@ -53,6 +53,13 @@
         <td>6</td>
     </tr>
     <tr style="text-align:center;">
+        <td>PSP</td>
+        <td>DC</td>
+        <td>Time Machine</td>
+        <td>Yes</td>
+        <td>None</td>
+    </tr>
+    <tr style="text-align:center;">
         <td>Vita</td>
         <td>Standalone (ePSP)</td>
         <td>ChovySign+PBOOT</td>
