@@ -54,21 +54,21 @@
     </tr>
     <tr style="text-align:center;">
         <td>Vita</td>
-        <td>Standalone ePSP</td>
+        <td>Standalone (ePSP)</td>
         <td>PBOOT/ChovySign</td>
         <td>Yes</td>
         <td>None</td>
     </tr>
     <tr style="text-align:center;">
         <td>Vita</td>
-        <td>Standalone ePSX</td>
+        <td>Standalone (ePSX)</td>
         <td>ChovySign</td>
         <td>Yes</td>
         <td>None</td>
     </tr>
     <tr style="text-align:center;">
         <td>Vita</td>
-        <td>Hybrid</td>
+        <td>Hybrid (vPSP)</td>
         <td>Adrenaline</td>
         <td>Yes</td>
         <td>None</td>
