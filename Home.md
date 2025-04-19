@@ -55,14 +55,14 @@
     <tr style="text-align:center;">
         <td>Vita</td>
         <td>Standalone (ePSP)</td>
-        <td>PBOOT/ChovySign</td>
+        <td>PBOOT+ChovySign</td>
         <td>Yes</td>
         <td>None</td>
     </tr>
     <tr style="text-align:center;">
         <td>Vita</td>
         <td>Standalone (ePSX)</td>
-        <td>ChovySign</td>
+        <td>ps1cfw_enabler+ChovySign</td>
         <td>Yes</td>
         <td>None</td>
     </tr>
