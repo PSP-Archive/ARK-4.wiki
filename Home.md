@@ -7,6 +7,77 @@
 <p style="font-weight:bold; text-decoration: underline; text-align:center; color: blue;">Join the <a style="color: blue;" href="https://discord.gg/bePrj9W">PSP Homebrew Community Discord</a></p>
 <p style="font-size: 14px; text-align: center;">We are located in the <u>#ark-cfw channel</u></p>
 
+# Installation Types
+
+<table>
+    <tr style="text-align:center;">
+        <th>Device</th>
+        <th>Type</th>
+        <th>Loader</th>
+        <th>ARK_01234</th>
+        <th>Files on Flash</th>
+    </tr>
+    <tr style="text-align:center;">
+        <td>PSP</td>
+        <td>Live</td>
+        <td>FinalSpeed</td>
+        <td>Yes</td>
+        <td>6</td>
+    </tr>
+    <tr style="text-align:center;">
+        <td>PSP</td>
+        <td>Standard</td>
+        <td>cIPL</td>
+        <td>Yes</td>
+        <td>6</td>
+    </tr>
+    <tr style="text-align:center;">
+        <td>PSP</td>
+        <td>Full</td>
+        <td>cIPL</td>
+        <td>Yes</td>
+        <td>11</td>
+    </tr>
+    <tr style="text-align:center;">
+        <td>PSP</td>
+        <td>Classic</td>
+        <td>cIPL</td>
+        <td>No</td>
+        <td>11</td>
+    </tr>
+    <tr style="text-align:center;">
+        <td>PSP</td>
+        <td>Light</td>
+        <td>cIPL</td>
+        <td>No</td>
+        <td>6</td>
+    </tr>
+    <tr style="text-align:center;">
+        <td>Vita</td>
+        <td>Standalone ePSP</td>
+        <td>PBOOT/ChovySign</td>
+        <td>Yes</td>
+        <td>None</td>
+    </tr>
+    <tr style="text-align:center;">
+        <td>Vita</td>
+        <td>Standalone ePSX</td>
+        <td>ChovySign</td>
+        <td>Yes</td>
+        <td>None</td>
+    </tr>
+    <tr style="text-align:center;">
+        <td>Vita</td>
+        <td>Hybrid</td>
+        <td>Adrenaline</td>
+        <td>Yes</td>
+        <td>None</td>
+    </tr>
+</table>
+
+
+# Key Combos
+
 <table>
     <p><em>Some combos only work with permanent CFW</em></p>
     <tr style="text-align:center;">
