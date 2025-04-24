@@ -1,3 +1,7 @@
+## Leda
+<p>Allows running various 1.50 homebrew (both user and kernel) directly from the XMB (or Launcher). Compatibility is not 100% but pretty close.</p>
+<p>Comes pre-installed and pre-configured in ARK's savedata folder (ARK_01234).</p>
+
 ## CXMB
 <p>One of the most important plugins for customization. With this plugin you can install custom XMB themes made by the community.</p>
 <p>It can only be installed on the XMB, it doesn't work on Custom Launcher (which uses its own separate themes).</p>
@@ -56,12 +60,6 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>FuSa SD is a plugin that allows you to play PSP games on any TV over any cables, all works at a full-screen aspect ratio.</p>
 <p>This plugin should be enabled for <code>GAME</code> mode <b>ONLY</b>.</p>
 <p><a href="https://archive.org/download/fusa_sd_for_63X/fusa_sd_for_63X.zip">Download FusA SD Here</a></p>
-
-## Leda
-<p>Allows running various 1.50 homebrew (both user and kernel) directly from the XMB (or Launcher). Compatibility is not 100% but pretty close.</p>
-<p>Install it as a <code>homebrew</code> plugin. Works as a <code>game</code> plugin too but its only real usage is with homebrew.</p>
-<p>This plugin should be enabled for <code>HOMEBREW</code> mode <b>ONLY</b>.</p>
-<p><a href="https://archive.org/download/ledapsp.7z/ledapsp.7z">Download LEDA Here</a></p> 
 
 
 ## PopsLoader V3 and V4i
