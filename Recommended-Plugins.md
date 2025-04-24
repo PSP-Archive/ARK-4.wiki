@@ -156,4 +156,4 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 ## Adrenaline USB Enabler
 <p>Some PSP games have special USB connection with PS2 and/or PS3 games.</p>
 <p>This plugin fixes any issues when doing this connection on a PS Vita.</p>
-<p></p>https://github.com/isage/adrenaline_usb_enabler/tree/master
+<p><a href="https://github.com/isage/adrenaline_usb_enabler/tree/master">Download Adrenaline USB Enabler Here</a></p>
