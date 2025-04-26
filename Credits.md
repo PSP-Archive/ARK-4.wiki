@@ -16,7 +16,7 @@ After lots of work getting the same `ARK` binaries to properly work on both PSP 
 
 <ul>
     <li><code>Team PRO</code> (the original developers of ARK): Coldbird, hrimfaxi (aka. Liquid Snake) and Neur0n.</li>
-    <li>The <code>Ancient Gods</code> of the PSP Scene: mathieulth, davee, Proxima, zecoxao, among other tinkerers.</li>
+    <li>The <code>Ancient Gods</code> of the PSP Scene: Dark_Alex, mathieulth, Proxima, zecoxao, among other tinkerers.</li>
     <li><code>qwikrazor87</code> for being such a genius and all his hard work with kernel exploits and ARK-2.</li>
     <li><code>Acid_Snake</code> for everything that he has done for ARK and continued improving it alone the way, without him the CFW scene would have not had amazing accomplishments as it does now for both the PSP and the Vita.</li>
     <li><code>meetpatty</code> for his excellent work in fixing bugs and adding important features like cIPL and DevKit support as well as porting Time Machine and Despertar del Cementerio. And lets not forget the Kernel 1.50 addon.</li>
@@ -26,6 +26,7 @@ After lots of work getting the same `ARK` binaries to properly work on both PSP 
     <li><code>balika011</code> for DC9 and New cIPL implementations up to 3g devices.</li>
     <li><code>TheFl0w</code> (aka. Total_Noob) for his advancements and research in CFW development and overall contributions to the scene.</li>
     <li><code>Moment</code>for his WPA2 patches that allowed the PSP to be back online.</li>
+    <li><code>lusid1</code> for reversing the proprietary Sony MP4 format that allows UMD Video ISO to be displayed with icons.</li>
     <li><code>Codestation</code> for his incredible work improving CSO speeds and creating the ZSO format.</li>
     <li><code>pyroesp</code> for his excellent work improving VSH Menu and refactoring code.</li>
     <li><code>TheSubPlayer</code> for all the wonderful themes made for the custom launcher.</li>
