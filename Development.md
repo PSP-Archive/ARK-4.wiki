@@ -1,3 +1,21 @@
+## Building/Compiling ARK
+<p>
+
+    Build script will allow you to use the correct SDK that ARK was built with.
+
+- Docker container: `docker pull docker.io/krazynez/ark-4:latest`
+
+<p><b>These are utilized either with cloning the repo or using the Docker container</b></p>
+
+- Release: `./build.sh` 
+- Debug: `./build.sh --debug`
+- Manually: install the oldest possible SDK (ideally the one used to compile M33), then run `make`
+
+Use `-h` or `--help` to show all available flags 
+
+</p>
+
+
 ## Core Custom Firmware Modules
 
 - `SystemControl`: the heart of the Custom Fiwmare. Provides patches for unsigned code execution and the API that serves the rest of the CFW.
