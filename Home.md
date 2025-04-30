@@ -12,13 +12,13 @@
 
 - Heavily optimized `Inferno 2` Driver compatible with all known PSP formats (ISO, CSO, ZSO, JSO, CSOv2 and DAX).
 
-- `Popcorn` controller for custom PS1 games with support for external configuration files and anti-libcrypt protection.
+- `Popcorn` controller for custom PS1 games with support for external configuration files that allows easy fixing of games
 
-- Built-in No-DRM engine `Stargate`, fixes many anti-CFW games. Expandible via other NoDRM plugins.
+- Built-in anti-CFW engine `Stargate`, fixes some protections and bugs in games. Compatible with NoDRM plugins.
 
 - `Plugin` support for PSP games and homebrew, PS1 games and VSH (XMB), including the ability to enable and disable plugins per-game.
 
-- `Region Free` playback of UMD Video on all PSP models. Change the region of your UMD drive on-the-fly.
+- Improved support for `UMD Video` by including UMD region changer for playback of region locked discs and native support of UMD Video ISO in the XMB.
 
 - Compatible with all `PSP` models on firmwares `6.60` and `6.61`.
 
@@ -34,7 +34,7 @@
 
 - Resistant to `bricks`, easy to recover from bad configurations, various recovery methods including being able to load `DC` via `cIPL` without any special device.
 
-- `Custom game launcher` with built-in game categories, file browser, FTP server and client, modernized look and more.
+- `Custom game launcher` with built-in file browser, FTP, plugin installer and more. Useful when the XMB isn't available or lacks a certain feature.
 
 - Built-in extensions allow the CFW to be managed entirely via the `XMB`.
 
