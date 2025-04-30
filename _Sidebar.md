@@ -8,9 +8,9 @@
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Home">Home</a></li>
                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation">Installation</a></li>
                     <ol>
+                        <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Online-Installer">Online ARK-4 Installers</a></li>
                         <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-PSP">Installation on PSP</a></li>
                             <ol>
-                                <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Online-Installer">Online ARK-4 Installer for PSP</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/cIPL">Permanent CFW via cIPL (Recommended)</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Infinity">Permanent CFW via Infinity (deprecated)</a></li>
                                 <li><a href="https://github.com/PSP-Archive/ARK-4/wiki/Full-Flash-Installation">Full Flash Installation</a></li>
