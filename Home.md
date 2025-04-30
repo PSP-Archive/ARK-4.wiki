@@ -42,7 +42,7 @@
 
 - Compatible with `Legacy Homebrew` via eLoader, Leda Plugin or the 1.50 Kernel Addon, including the classic KXploit naming format.
 
-
+- Can Dual-Boot with 1.50 firmware on certain models via the 150 Kernel Addon.
 
 - `OTA` updates. Fully updateable via the internet.
 
