@@ -7,6 +7,45 @@
 <p style="font-weight:bold; text-decoration: underline; text-align:center; color: blue;">Join the <a style="color: blue;" href="https://discord.gg/bePrj9W">PSP Homebrew Community Discord</a></p>
 <p style="font-size: 14px; text-align: center;">We are located in the <u>#ark-cfw channel</u></p>
 
+# Featureset
+- `Core` system for unsigned code execution heavily updated from traditional CFW with robust patching algorithms and improved API.
+
+- Heavily optimized `Inferno 2` Driver compatible with all known PSP formats (ISO, CSO, ZSO, JSO, CSOv2 and DAX).
+
+- `Popcorn` controller for custom PS1 games with support for external configuration files and anti-libcrypt protection.
+
+- Built-in No-DRM engine `Stargate`, fixes many anti-CFW games. Expandible via other NoDRM plugins.
+
+- `Plugin` support for PSP games and homebrew, PS1 games and VSH (XMB), including the ability to enable and disable plugins per-game.
+
+- `Region Free` playback of UMD Video on all PSP models. Change the region of your UMD drive on-the-fly.
+
+- Compatible with all `PSP` models on firmwares `6.60` and `6.61`.
+
+- Compatible with all `PS Vita` models on firmware `2.10` up to `3.74` OFW or Henkaku, including support for the `Adrenaline` pspemu mod.
+
+- Compatible with `6.60 Testing Tool` and `6.60 Development Tool` firmwares for testkit and devkit units (inlcuding `CEX2DEX` converted units).
+
+- Updated `cIPL` compatible with all PSP models, including toolkits, for truely permanent CFW.
+
+- Can be fully installed and booted on memory stick via `Time Machine`.
+
+- Can be used to unbrick any PSP model using `Despertar del Cementerio Version 10` in combination with a `Pandora Battery` or `Baryon Sweeper`.
+
+- Resistant to `bricks`, easy to recover from bad configurations, various recovery methods including being able to load `DC` via `cIPL` without any special device.
+
+- `Custom game launcher` with built-in game categories, file browser, FTP server and client, modernized look and more.
+
+- Built-in extensions allow the CFW to be managed entirely via the `XMB`.
+
+- Compatible with `PRO Online` and `Xlink Kai`.
+
+- Compatible with `Legacy Homebrew` via eLoader, Leda Plugin or the 1.50 Kernel Addon, including the classic KXploit naming format.
+
+
+
+- `OTA` updates. Fully updateable via the internet.
+
 # Installation Types
 
 <table>
