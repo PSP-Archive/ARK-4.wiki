@@ -5,7 +5,7 @@
 
 <h3>Prerequisites</h3>
 
-<ul><li>You will need <a href="https://github.com/TheOfficialFloW/Adrenaline">Adrenaline</a> first</li></ul>
+<ul><li>You will need <a href="https://github.com/TheOfficialFloW/Adrenaline">Adrenaline</a> first, we recommend <a href="https://github.com/isage/Adrenaline">Isage's fork</a>.</li></ul>
 
 
 <hr />
