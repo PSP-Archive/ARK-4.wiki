@@ -12,7 +12,7 @@
 
 - Heavily optimized `Inferno 2` Driver compatible with all known PSP formats (ISO, CSO, ZSO, JSO, CSOv2 and DAX).
 
-- `Popcorn` controller for custom PS1 games with support for external configuration files that allows easy fixing of games
+- `Popcorn` controller for custom PS1 games with support for external configuration files that allows easy fixing of games.
 
 - Built-in anti-CFW engine `Stargate`, fixes some protections and bugs in games. Compatible with NoDRM plugins.
 
