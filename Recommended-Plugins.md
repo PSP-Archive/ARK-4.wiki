@@ -6,6 +6,7 @@
 <p>One of the most important plugins for customization. With this plugin you can install custom XMB themes made by the community.</p>
 <p>It can only be installed on the XMB, it doesn't work on Custom Launcher (which uses its own separate themes).</p>
 <p>This plugin should be enabled for <code>VSH</code> (aka <code>XMB</code>) mode <b>ONLY</b>.</p>
+<p>The plugin must be installed in /seplugins/cxmb/cxmb.prx or else it will refuse to work.</p>
 <p><a href="https://wololo.net/talk/download/file.php?id=3995&sid=e959a08b2f9096913455fac40e7ef84c">Download CXMB Here</a></p> 
 
 ## NPloader mod
