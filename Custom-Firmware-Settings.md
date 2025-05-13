@@ -71,6 +71,14 @@ However if you prefer you can also manually handle the settings yourself.
     <td>Disables the Analog Stick.... yep.</td>
 </tr>
 <tr>
+    <td>VSH Region</td>
+    <td>Changes the region percieved by VSH (the XMB). Allows to unlock region-specific apps and features.</td>
+</tr>
+<tr>
+    <td>UMD Region</td>
+    <td>Changes the region of the UMD drive. Allows to play region locked UMD movies.</td>
+</tr>
+<tr>
     <td>QA Flags</td>
     <td>Tricks the console into thinking it has the `QA Flags` enabled. This makes the `Debug` settings appear in the `XMB`. Though pretty much useless, it still looks cool.</td>
 </tr>
