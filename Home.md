@@ -96,28 +96,28 @@
         <td>DC</td>
         <td>Time Machine</td>
         <td>Yes</td>
-        <td>None</td>
+        <td>-</td>
     </tr>
     <tr style="text-align:center;">
         <td>Vita</td>
         <td>Standalone (ePSP)</td>
         <td>ChovySign+PBOOT</td>
         <td>Yes</td>
-        <td>None</td>
+        <td>-</td>
     </tr>
     <tr style="text-align:center;">
         <td>Vita</td>
         <td>Standalone (ePSX)</td>
         <td>ChovySign+ps1cfw_enabler</td>
         <td>Yes</td>
-        <td>None</td>
+        <td>-</td>
     </tr>
     <tr style="text-align:center;">
         <td>Vita</td>
         <td>Hybrid (vPSP)</td>
         <td>Adrenaline</td>
         <td>Yes</td>
-        <td>None</td>
+        <td>-</td>
     </tr>
 </table>
 
