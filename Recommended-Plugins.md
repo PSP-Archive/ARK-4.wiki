@@ -138,7 +138,7 @@ Custom Home MOD is a modification to the plugin CustomHome, originally developed
 <p>This plugin requires enabling the "Force Extra RAM" setting and cannot be used on 1K models.</p>
 <p>On ARK (and ARK only) this plugin is compatible with the "Inferno Cache" setting.</p>
 <p>This plugin should be enabled for <code>GAME ID</code> or limited testing of <code>GAME</code> mode <b>ONLY</b>.</p>
-<p><a href="https://mega.nz/#!Jz42xYzL!2hrf7iytF4YC4jpQwyLBMyNMXNJXFljTxmdIaXAb80E">Download PRO Online Here</a></p> 
+<p><a href="https://github.com/Kethen/aemu/releases">Download PRO Online Here</a></p> 
 
 ## PSP 3D
 <p>Turn your PSP into a 3DS! This plugin adds Anaglyph 3D to certain compatible games.</p>
