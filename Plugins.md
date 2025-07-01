@@ -42,6 +42,8 @@
 
 13. You can either go to `XMB` or `Recovery Menu` to turn `On/Off` or `Uninstall` the Plugins.
 
+14. Another window will display `Install Path` most people choose the first option.
+
 <br />
 
 
