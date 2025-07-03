@@ -23,6 +23,10 @@
 <p>This plugin should be enabled for both <code>VSH</code> (aka <code>XMB</code>) and <code>GAME</code> mode <b>ONLY</b>.</p>
 <p><a href="https://github.com/lusid1/npdrm_free_mod/releases/download/v7.3/npdrm_free_mod_v7.3.zip">Download npdrm_free Here</a></p>
 
+## RemoteJoyLite
+<p>Allows to stream PSP video on your computer.</p>
+<p>PSP Plugin found <a href="https://github.com/Kethen/RemoteJoyLite/">here</a></p>
+
 ## Custom Home Mod PSP
 <p>CustomHOME, or Custom Home, is a plugin that makes Home menu more convenient, it replaces the classic Home menu for a menu with more functions and is developed by ABCanG (aka abcang1015).
 <p>This plugin should be enabled for <code>GAME</code> mode <b>ONLY</b>.</p>
