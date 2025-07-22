@@ -1,1 +1,1 @@
-<footer>&#127279; 2024 ARK-4 Team</footer>
+<footer>&#127279;<script>document.write(/\d{4}/.exec(Date())[0])</script> ARK-4 Team</footer>
