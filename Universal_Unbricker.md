@@ -2,7 +2,7 @@
 
 #### Prerequisites
 - Download ( as of writing this ) the latest pre-release [here](https://github.com/PSP-Archive/ARK-4/releases/download/v1762574904/ARK-4-v1762574904.zip)
-- Save it somewhere save.
+- Save it somewhere safe.
 
 ### Excuse me wat?
 - Used for people that are on old CFW ( THIS WILL ONLY STILL WORK ON CFW NOT OFW )
