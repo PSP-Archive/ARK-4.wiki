@@ -1,6 +1,7 @@
 # DCARK for old CFW users
 
 #### Prerequisites
+- PSP has to be running CFW, and not in a Bricked state already.
 - Download ( as of writing this ) the latest pre-release [here](https://github.com/PSP-Archive/ARK-4/releases/download/v1762574904/ARK-4-v1762574904.zip)
 - Save it somewhere safe.
 
