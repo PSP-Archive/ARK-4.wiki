@@ -14,7 +14,7 @@
 
 ## Where the fun begins
 - Install [DCARK](https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK) on your already CFW'd PSP.
-- Install **ARK cIPL Installer** from with the PSP folder in the zip you downlaoded in [Prerequisites](#Prerequisites)
+- Install **ARK cIPL Installer** from with the PSP folder in the zip you downloaded in [Prerequisites](#Prerequisites)
     - Side note: If the model says some negative number **DO NOT PROCEED!** Let me know and I will fix it, however I did testing on lower firmwares with all my PSP's with no issues.
 - Once your PSP restarts it will be "bricked". Trying to use 6.61 IPL on another FW will never boot.
 
