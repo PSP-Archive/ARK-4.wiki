@@ -2,6 +2,7 @@
 
 #### Prerequisites
 - PSP has to be running CFW, and not in a Bricked state already.
+- Memory Stick in working order. i.e. Does have formatting issues or errors when loading things.
 - Download the latest release [here](https://github.com/PSP-Archive/ARK-4/releases/latest/download/ARK4.zip)
 - Save it somewhere safe.
 
