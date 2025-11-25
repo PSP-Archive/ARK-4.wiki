@@ -2,7 +2,7 @@
 
 #### Prerequisites
 - PSP has to be running CFW, and not in a Bricked state already.
-- Download ( as of writing this ) the latest pre-release [here](https://github.com/PSP-Archive/ARK-4/releases/download/v1762720018/ARK-4-v1762720018.zip)
+- Download ( as of writing this ) the latest release [here](https://github.com/PSP-Archive/ARK-4/releases/latest/download/ARK4.zip)
 - Save it somewhere safe.
 
 ### Excuse me wat?
