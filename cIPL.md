@@ -11,7 +11,7 @@ New mechanism is the "reset exploit" but as a side effect the pre-ipl is unmappe
 
 <h3><u>Prerequisites</u></h3>
 <ul>
-<li>Remove Infinity if installed with <a href="https://github.com/krazynez/Chronoswitch/releases/latest">ChronoSwitch</a> before proceding</li>
+<li>If Infinity if installed install <a href="https://github.com/PSP-Archive/ARK-4/wiki/DC%E2%80%90ARK">DCARK</a> before proceding</li>
 <li>Please make sure you have done <a href="https://github.com/PSP-Archive/ARK-4/wiki/Installation-on-PSP">these</a> steps before proceding</li>
 </ul>
 
