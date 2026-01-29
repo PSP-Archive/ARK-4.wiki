@@ -20,7 +20,7 @@
 - Once your PSP restarts it will be "bricked". Trying to use 6.61 IPL on another FW will never boot. Don't fret! Move to the next section to continue.
 
 ## The end of the journey
-- Power off your PSP fully.
+- Power off your PSP fully. To verify this, just take the battery out then put it back in.
 - Hold LT ( Left Trigger )
 - Power on still holding LT. Wait for DCARK to load and then release LT.
 - Install 6.61 ARK-4
