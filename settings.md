@@ -25,6 +25,7 @@
  - `noumd`: Disables UMD Drive.
  - `noanalog`: Disables Analog Stick.
  - `qaflags`: Allows the `Debug` settings to appear in the `XMB`.
+ - `wpa2`: Enable wpa2 setting for networking
 
 
 You can use the same runlevels as used in plugins to tell ARK when the settings take effect (all/always, umd, homebrew, game, pops, vsh).
